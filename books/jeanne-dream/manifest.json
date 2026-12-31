@@ -1,0 +1,6602 @@
+{
+ "title": "貞德的幸福破碎幻夢",
+ "subtitle": "9066 貞德・黛德金梅森（幻夢）MR 有聲書",
+ "display_note": "Space 只顯示中文 zh；ja 僅供配音修訂，唔顯示。",
+ "cover": "images/portrait_original.webp",
+ "portraits": [
+  "images/portrait_original.webp",
+  "images/portrait_daily.webp",
+  "images/portrait_5star.webp"
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "title": "枕邊的銀色清晨",
+   "audio": "audio/ch01.mp3",
+   "duration": 573.707,
+   "images": [
+    "images/ch01_1.webp",
+    "images/ch01_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・夢境柔和】近距離平穩呼吸為前景，遠處清晨鳥鳴與窗簾輕拂壓低至耳語以下，帶極淡玻璃泡泡泛音；淡入4秒後持續全章，開頭留1.5秒近乎沉默，只聽呼吸。",
+     "emotion": "夢境環境層",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "貞德是在一陣很輕、很暖的呼吸聲裡醒來的。窗簾縫隙漏進清晨微光，落在粉紅床褥上；她迷迷糊糊睜眼，第一眼看見的不是天花板，而是睡在枕邊的訓練員。",
+     "emotion": "柔和、電影感",
+     "start": 4.5,
+     "end": 27.429,
+     "image": "images/ch01_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……真的在這裡？",
+     "emotion": "氣音、不敢置信",
+     "start": 28.279,
+     "end": 36.364,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要動……貞德連眨眼都捨不得。手……停在這裡就好，碰到你，畫面會不會碎掉？",
+     "emotion": "屏息、哽咽壓抑",
+     "start": 37.314,
+     "end": 59.959,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "唔……貞德……再睡一下……",
+     "emotion": "睡夢囈語、含糊",
+     "start": 60.909,
+     "end": 65.775,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你叫貞德了。睡著也在叫貞德，對不對？",
+     "emotion": "驚喜、小聲",
+     "start": 66.675,
+     "end": 74.195,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你真的在我家過夜了……沒有半夜悄悄走，也沒有留「明天再來看你」的字條。就這樣睡在貞德旁邊，睡得好安心。",
+     "emotion": "貼耳低語、顫抖幸福",
+     "start": 75.045,
+     "end": 102.778,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "以前你每次來孤兒區，總要趕在天黑前回去。說城市裡有工作，還有其他人在等你。",
+     "emotion": "委屈浮現、輕聲",
+     "start": 103.628,
+     "end": 120.618,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德嘴上說沒關係，可是心裡一直想……為什麼不能只陪貞德一個人？為什麼貞德永遠要排在別人後面？",
+     "emotion": "撒嬌中帶怨",
+     "start": 121.218,
+     "end": 142.308,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不要走……陪我……",
+     "emotion": "夢囈、依賴",
+     "start": 143.058,
+     "end": 145.78,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你說不要走？真的嗎？那貞德不走，貞德哪裡都不去。",
+     "emotion": "眼眶發熱、急切確認",
+     "start": 146.53,
+     "end": 158.668,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默】對白後留2秒沉默：只剩兩人呼吸逐漸同步、被褥細微摩擦；夢境環境層不中斷，鳥鳴在遠處輕輕一聲，時長3秒後回落。",
+     "emotion": "靜默層",
+     "start": 159.068,
+     "end": 162.068,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "今天不一樣哦，你整整一夜都在貞德身邊。晨光的顏色、被窩的溫度、你的呼吸，貞德全都要記住。記得清清楚楚，誰也搶不走。",
+     "emotion": "小聲呢喃、珍惜",
+     "start": 162.418,
+     "end": 191.965,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "呵呵……嗚，不可以哭。哭了眼睛腫起來，訓練員醒來會擔心的。",
+     "emotion": "埋進枕頭偷笑又想哭",
+     "start": 192.615,
+     "end": 209.61,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好，貞德先起來。早餐，愛心早餐……要讓你一睜眼就嚇一跳。",
+     "emotion": "下定決心、輕手輕腳",
+     "start": 210.26,
+     "end": 227.049,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】赤腳踩地毯的悶響一步一步遠離床邊，睡衣布料輕擦，時長5秒；呼吸聲留在後景，空間感由臥室向門口移動；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "動作層",
+     "start": 227.449,
+     "end": 232.449,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德的枕頭……香香的……",
+     "emotion": "翻身夢囈、抱枕",
+     "start": 232.749,
+     "end": 235.802,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那是貞德的枕頭哦。你抱著它，就當抱著貞德吧。再睡一會兒，乖。",
+     "emotion": "捂嘴忍笑、寵溺",
+     "start": 236.552,
+     "end": 253.64,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉場層】房門極輕合上（1秒），臥室呼吸退至門後；廚房清晨涼意以低頻空氣聲與冰箱微鳴接續，夢境柔和環境層保持，留1秒沉默。",
+     "emotion": "轉場層",
+     "start": 253.94,
+     "end": 256.94,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "廚房還帶著清晨的涼意。貞德繫上圍裙站在流理台前深吸一口氣——她每天都在練習，就為了等訓練員在她家醒來的這一天。",
+     "emotion": "溫暖、帶期待",
+     "start": 257.44,
+     "end": 277.286,
+     "image": "images/ch01_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "圍裙，繫好。煎蛋要愛心，吐司要金黃酥脆，牛奶要倒進心形的杯子。一個都不能錯。",
+     "emotion": "打氣、自言自語",
+     "start": 278.036,
+     "end": 298.313,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德練了一遍又一遍哦。蛋破掉就重煎，吐司烤焦就重烤。就是為了今天，親手餵……親手讓你吃下去。",
+     "emotion": "認真、回憶練習",
+     "start": 298.913,
+     "end": 319.18,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】平底鍋油花滋滋作響6秒，鍋鏟輕碰鍋邊兩下；後景保留夢境鳥鳴與極淡泡泡泛音，音量不蓋過下一句自言自語；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "廚房前景層",
+     "start": 319.63,
+     "end": 325.63,
+     "image": "images/ch01_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "蛋黃，乖乖待在中間。不要破，不要跑。像小太陽一樣，完整地臥著，好不好？",
+     "emotion": "盯著煎蛋、緊張",
+     "start": 325.88,
+     "end": 343.853,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "培根捲成玫瑰，草莓切小小的心。嗯，這顆草莓比較甜，留給訓練員。",
+     "emotion": "忙碌、甜蜜",
+     "start": 344.403,
+     "end": 362.291,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "番茄你也來，雕成愛心。不要滾來滾去，沙拉裡也要整整齊齊，大家都愛訓練員。",
+     "emotion": "哄食材般輕聲",
+     "start": 362.841,
+     "end": 379.897,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員吃了這個，會知道貞德有多愛你吧？吃完就更離不開貞德了，對不對？",
+     "emotion": "對早餐自言自語、渴望忐忑",
+     "start": 380.497,
+     "end": 397.041,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "還要再漂亮一點。果醬畫心形，盤子邊用巧克力醬寫小小的字……啊，歪了一點。沒關係，再補一筆。",
+     "emotion": "專注裝飾",
+     "start": 397.741,
+     "end": 422.264,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【細節層】吐司彈起輕響、瓷盤與托盤相碰、牛奶倒入心形杯的細流聲，依序各1秒；其後留1.5秒沉默，讓香氣感沉下來。",
+     "emotion": "廚房細節層",
+     "start": 422.664,
+     "end": 427.164,
+     "image": "images/ch01_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "完成了。粉紅和金黃，滿桌都是愛心。托盤有點重……慢慢走，不能灑，牛奶灑了心形就沒了。",
+     "emotion": "滿意、端托盤",
+     "start": 427.414,
+     "end": 447.275,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "臥室那邊還靜悄悄的。貞德端著托盤站在廚房門口，忽然有點捨不得叫醒訓練員。",
+     "emotion": "遲疑、柔軟",
+     "start": 448.175,
+     "end": 461.216,
+     "image": "images/ch01_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "睡著的訓練員只屬於貞德一個人。醒來的訓練員，就要面對整個世界了……貞德這樣想，是不是很自私？",
+     "emotion": "小聲、獨佔的甜",
+     "start": 462.066,
+     "end": 481.532,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "可是貞德好想看你吃第一口的表情。眼睛會彎起來嗎？會說好吃嗎？會先親貞德，還是先吃煎蛋？",
+     "emotion": "期待、忍不住",
+     "start": 482.332,
+     "end": 504.124,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德……早餐……",
+     "emotion": "門後夢囈、遙遠",
+     "start": 504.774,
+     "end": 507.144,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "聽見了？你連做夢都想吃貞德做的早餐。那貞德更要做得完美才行。",
+     "emotion": "驚喜壓低聲音",
+     "start": 507.894,
+     "end": 521.793,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默】留2.5秒沉默：托盤輕顫的瓷器聲、門後平穩呼吸、遠處鳥鳴；夢境柔和層微微膨脹如泡泡，再緩緩回落，不出現現實雜音。",
+     "emotion": "靜默與夢境層",
+     "start": 522.143,
+     "end": 524.643,
+     "image": "images/ch01_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "再等一下下就好。訓練員，貞德會讓你幸福的。",
+     "emotion": "咬唇、溫柔許諾",
+     "start": 524.993,
+     "end": 535.542,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "等你睜開眼睛，第一句要叫貞德哦。不叫的話，貞德就不給你草莓。……騙你的，全部都給你。",
+     "emotion": "撒嬌預告",
+     "start": 536.192,
+     "end": 552.715,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "因為今天，你在貞德身邊醒來。這就夠了，真的夠了。",
+     "emotion": "幸福得發顫",
+     "start": 553.565,
+     "end": 568.135,
+     "image": "images/ch01_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【收束層】夢境環境層延續：呼吸、鳥鳴、極淡泡泡泛音交疊5秒後淡出，末尾留2秒沉默銜接下一章的驚醒。",
+     "emotion": "章末收束層",
+     "start": 568.685,
+     "end": 573.685,
+     "image": "images/ch01_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "不要離開我的視線",
+   "audio": "audio/ch02.mp3",
+   "duration": 471.007,
+   "images": [
+    "images/ch02_1.webp",
+    "images/ch02_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・夢境柔和】延續上章呼吸與鳥鳴，但前景只剩一人呼吸；被褥摩擦、床墊回彈清晰，淡入3秒，留1秒空缺感沉默。",
+     "emotion": "夢境環境層",
+     "start": 0.0,
+     "end": 3.0,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "訓練員醒來的時候，身邊是空的。被窩還留著餘溫，枕頭上有一根銀色長髮，可貞德不見了。",
+     "emotion": "驚醒、空落",
+     "start": 3.5,
+     "end": 20.55,
+     "image": "images/ch02_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德？貞德！",
+     "emotion": "剛醒、慌張",
+     "start": 21.275,
+     "end": 23.37,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "被窩還是暖的……人呢？剛才明明還在這裡，怎麼一睜眼就不見了？",
+     "emotion": "坐起、藍蝴蝶結歪著",
+     "start": 23.97,
+     "end": 32.473,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】掀被、下床、拖鞋只穿好一隻的拖沓腳步由臥室衝向走廊，時長5秒；鳥鳴被留在窗外，夢境層轉為室內回聲；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "動作層",
+     "start": 32.948,
+     "end": 37.948,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德！你在哪裡？回答我好不好？不要躲起來，拜託你回答我！",
+     "emotion": "走廊呼喊、帶哭腔",
+     "start": 38.173,
+     "end": 45.778,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "浴室沒有……客廳沒有……陽台也沒有。貞德，你到底去哪了？",
+     "emotion": "逐間找、急促",
+     "start": 46.303,
+     "end": 56.15,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "是不是生氣了？是不是覺得我不夠愛你，所以躲起來哭了？昨晚我明明還抱著你睡的……貞德，你出聲好不好？",
+     "emotion": "邊找邊自言自語、恐慌自責",
+     "start": 56.9,
+     "end": 69.115,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "拜託，不要不見……我醒來第一眼沒看見你，心臟都要停了。",
+     "emotion": "哽咽、攥衣角",
+     "start": 69.815,
+     "end": 78.77,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【尋找層】一扇扇門被推開的輕響與空房回音依序3次，每次間隔0.8秒；最後一扇門後留1.5秒沉默，只剩壓抑抽泣。",
+     "emotion": "尋找層",
+     "start": 79.195,
+     "end": 83.195,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "銀白長髮亂糟糟披在肩上，眼眶通紅。這副模樣若讓特雷森的大家看見，誰也不會相信這是舞台上光芒四射的偶像訓練員。",
+     "emotion": "對比、脆弱",
+     "start": 83.695,
+     "end": 100.56,
+     "image": "images/ch02_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德……我不喜歡這樣。醒來找不到你，我什麼都做不了，只能一直喊你的名字。",
+     "emotion": "快哭、哀求",
+     "start": 101.285,
+     "end": 113.235,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉機層】遠處廚房傳來輕哼歌聲與煎蛋滋滋聲，先弱後明，時長4秒；夢境柔和層重新浮現，鳥鳴輕輕回來；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "轉機層",
+     "start": 113.66,
+     "end": 117.66,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "哼歌聲……還有煎蛋的香氣？廚房？貞德在廚房？",
+     "emotion": "愣住、循聲",
+     "start": 117.885,
+     "end": 127.19,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德！",
+     "emotion": "衝過去、急切",
+     "start": 127.89,
+     "end": 128.617,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你醒啦！貞德做了早餐哦！你看，煎蛋是愛心的，吐司也是——欸，你怎麼哭了？",
+     "emotion": "眼睛發亮、端托盤轉身",
+     "start": 129.167,
+     "end": 152.868,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【擁抱層】急促腳步跨近、衣料相撞、托盤瓷器輕晃與牛奶液面搖動聲，時長3秒；隨後留1秒沉默，只聽兩人呼吸。",
+     "emotion": "擁抱層",
+     "start": 153.118,
+     "end": 156.118,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "嚇死我了……我以為你不見了。連人帶托盤抱住你，你才不會又消失。",
+     "emotion": "抱緊、埋頸悶聲",
+     "start": 156.343,
+     "end": 163.833,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，抱太緊了，牛奶要灑出來了哦。可是……貞德好開心，你這麼怕失去貞德。",
+     "emotion": "喘不過氣、心甜",
+     "start": 164.483,
+     "end": 184.483,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "以後不許這樣。醒來第一眼必須讓我看見你，知道嗎？去廚房也要先叫醒我，或者留張字條在枕邊。",
+     "emotion": "堅定、近乎命令的依賴",
+     "start": 185.083,
+     "end": 197.522,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好，貞德答應你。先把托盤放好……來，拍拍背，不哭了。貞德哪裡都不去，永遠在訓練員看得見的地方。",
+     "emotion": "放下托盤、回抱拍背",
+     "start": 198.122,
+     "end": 224.053,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "真的？廚房也不偷偷去？",
+     "emotion": "抽泣未平、確認",
+     "start": 224.653,
+     "end": 228.838,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那早餐驚喜就沒了哦。不然貞德在你手腕上繫一條小繩子，走到哪你都知道，好不好？",
+     "emotion": "寵溺、日常玩笑",
+     "start": 229.388,
+     "end": 244.193,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好。繫緊一點，我才安心。",
+     "emotion": "破涕、撒嬌",
+     "start": 244.743,
+     "end": 249.79,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "兩人在餐桌邊坐下，訓練員看著滿桌愛心驚訝得說不出話：煎蛋是愛心的，吐司是愛心的，連牛奶杯上都浮著心形奶泡。",
+     "emotion": "餐桌、驚訝",
+     "start": 250.615,
+     "end": 267.944,
+     "image": "images/ch02_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "等一下，先親一下。你每天都在練習這個？為了我？圍裙上還沾著麵粉呢。",
+     "emotion": "拿叉子又放下、親臉頰",
+     "start": 268.669,
+     "end": 278.91,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯。蛋破了就重煎，吐司焦了就重烤。貞德想讓你一醒來，就知道貞德有多愛你。",
+     "emotion": "紅臉點頭、小聲",
+     "start": 279.61,
+     "end": 299.792,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好吃。這是我吃過最好吃的早餐。蛋黃軟軟的，草莓也甜，果醬的心形還沒化掉。",
+     "emotion": "咬第一口、眼睛彎起",
+     "start": 300.442,
+     "end": 310.95,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "真的嗎？培根玫瑰呢？番茄愛心呢？牛奶的心形奶泡，喝之前要先看哦。",
+     "emotion": "期待追問",
+     "start": 311.45,
+     "end": 326.063,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "都好吃，都好看。以後每天早上，我都想吃你做的飯。每天，知道嗎？不許偷懶，也不許消失。",
+     "emotion": "一一回應、幸福",
+     "start": 326.613,
+     "end": 340.012,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "每天早上……那貞德每天都比你早起一點點，在你看得見的地方做，好不好？",
+     "emotion": "幸福得發顫",
+     "start": 340.712,
+     "end": 356.712,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默】餐具輕放、椅子微移，留1.5秒沉默；夢境柔和層只剩鳥鳴與呼吸，營造靠近前的停頓。",
+     "emotion": "親吻前靜默層",
+     "start": 357.287,
+     "end": 358.787,
+     "image": "images/ch02_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "過來一點。草莓果醬的味道，要分你一半。",
+     "emotion": "拉近、帶草莓果醬味的吻",
+     "start": 359.012,
+     "end": 364.198,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "唔……訓練員突然親貞德，貞德心臟好吵。不要放手，衣袖借貞德抓一下。",
+     "emotion": "僵住後閉眼、抓衣袖",
+     "start": 364.748,
+     "end": 382.833,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "抓緊一點。我也抓著你，我們誰都不消失。",
+     "emotion": "低笑、額頭相抵",
+     "start": 383.433,
+     "end": 389.6,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德・心聲",
+     "zh": "原來訓練員也會害怕失去我，也會哭著找我。她和我一樣的銀髮、我最喜歡的藍蝴蝶結……好像她正是我理想中投射出的模樣，一點點變成我的一部分，與我融為一體。",
+     "emotion": "甜蜜、奇異滿足",
+     "start": 390.3,
+     "end": 425.357,
+     "image": "images/ch02_2.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德不用再等，也不用再猜了。你就在這裡，只看著貞德一個人，對不對？",
+     "emotion": "靠著訓練員輕聲確認、獨佔安寧",
+     "start": 426.207,
+     "end": 445.663,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "那再吃一口吐司給我看。你光看著我笑，自己都沒吃。",
+     "emotion": "抱緊、日常確認",
+     "start": 446.363,
+     "end": 454.994,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那訓練員餵貞德。啊——要帶果醬心形的那一口哦。",
+     "emotion": "撒嬌、張嘴",
+     "start": 455.594,
+     "end": 465.45,
+     "image": "images/ch02_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【收束層】陽光感以柔和鳥鳴與餐具輕響鋪底5秒，兩人笑聲漸弱；夢境環境層不斷，末尾留2秒沉默，交疊的手停在光裡。",
+     "emotion": "章末收束層",
+     "start": 465.825,
+     "end": 470.825,
+     "image": "images/ch02_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "秋海棠與第一次的邀請",
+   "audio": "audio/ch03.mp3",
+   "duration": 557.238,
+   "images": [
+    "images/ch03_1.webp",
+    "images/ch03_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・夢境柔和】花園晨光：遠鳥、葉片沙沙、細水珠滴落為三層，音量柔和如隔著薄紗；淡入4秒，留1秒沉默後腳步踏上石徑。",
+     "emotion": "夢境環境層",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "吃完早餐，訓練員牽著貞德的手到花園散步。孤兒區大宅的花園是貞德一手照料的，秋海棠開得正盛，粉紅與白色的花瓣層層疊疊。",
+     "emotion": "花園、晨光",
+     "start": 4.5,
+     "end": 26.138,
+     "image": "images/ch03_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "這邊，這邊。石頭路有點滑，訓練員抓緊貞德的手。秋海棠昨天澆過水，今天開得最漂亮。",
+     "emotion": "牽手、介紹花園",
+     "start": 26.838,
+     "end": 47.254,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "抓緊了。你每天都來澆水嗎？葉子上一點灰都沒有。",
+     "emotion": "牽緊、日常",
+     "start": 47.704,
+     "end": 54.212,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯，早上澆一次，傍晚看一次。你看，這是最漂亮的一朵，貞德種的哦。訓練員喜歡嗎？",
+     "emotion": "蹲下撥葉、獻寶",
+     "start": 54.762,
+     "end": 79.861,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "喜歡。可是我剛才一直在看你，差點錯過花。",
+     "emotion": "不看花、只看她",
+     "start": 80.361,
+     "end": 86.688,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓、訓練員為什麼一直看著貞德？花明明比較漂亮……你這樣看，貞德都不知道手要放哪裡了。",
+     "emotion": "回頭撞進目光、臉紅",
+     "start": 87.188,
+     "end": 108.009,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "花再漂亮，也比不上你。來，這朵小秋海棠別在髮間，剛剛好。",
+     "emotion": "蹲下、別花入髮",
+     "start": 108.609,
+     "end": 118.062,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【細節層】指尖擦過耳廓的衣料與髮絲細響、葉片輕晃，時長2秒；其後留1.5秒沉默，只剩花園鳥鳴與兩人呼吸。",
+     "emotion": "細節層",
+     "start": 118.362,
+     "end": 120.362,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員知道秋海棠的花語嗎？它又叫相思草哦。",
+     "emotion": "耳熱、小聲問花語",
+     "start": 120.662,
+     "end": 131.872,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "相思草？那花語是什麼，說給我聽。",
+     "emotion": "好奇、靠近",
+     "start": 132.522,
+     "end": 137.057,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "相思、苦戀，還有呵護、親切與溫和。有一點淡淡的憂愁，又一直眷戀著……像貞德這些年獨自等你的心。",
+     "emotion": "輕聲、珍惜",
+     "start": 137.607,
+     "end": 163.037,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德・心聲",
+     "zh": "難怪夢裡的花園開滿了它。相思、苦戀、呵護——每一朵都像在提醒我，這份幸福帶著虛幻的影子，可我還是捨不得移開眼睛。",
+     "emotion": "夢境意象、憂愁",
+     "start": 163.737,
+     "end": 189.002,
+     "image": "images/ch03_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "剛才找不到你的時候，我真的怕極了。貞德，你對我來說就是這麼重要，重要到我一秒鐘都不想讓你離開我的視線。",
+     "emotion": "認真、握手",
+     "start": 189.602,
+     "end": 201.401,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "一秒鐘都不想？那貞德去澆水，你也要站在旁邊看？貞德換衣服，你也要……",
+     "emotion": "心跳如鼓、確認",
+     "start": 201.901,
+     "end": 214.413,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "澆水我陪你，換衣服我幫你挑。反正今天我的眼睛，只放在你身上。",
+     "emotion": "笑、堅定撒嬌",
+     "start": 215.013,
+     "end": 223.612,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "心跳得好快……以前一個人等的夜晚，還有哭著看你離開，好像都是為了今天。訓練員，你說貞德重要，貞德聽見了哦。",
+     "emotion": "哽咽說出口、等待值得",
+     "start": 224.162,
+     "end": 252.277,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "兩個人在長椅上坐了很久。訓練員靠在貞德肩上曬太陽，十指交扣不肯鬆開；貞德一動也不敢動，生怕驚擾這份安寧。",
+     "emotion": "長椅、安寧",
+     "start": 253.227,
+     "end": 273.446,
+     "image": "images/ch03_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，肩膀會不會太硬？貞德再坐低一點，你靠得舒服一點。",
+     "emotion": "僵著肩、小聲",
+     "start": 274.246,
+     "end": 289.894,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這樣剛好。太陽暖暖的，你身上有秋海棠和早餐的味道。不要動，我想這樣待久一點。",
+     "emotion": "曬太陽、滿足",
+     "start": 290.544,
+     "end": 301.757,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那午餐吃什麼？貞德可以做你喜歡的。下午再去花園，貞德教你認每一朵花，好不好？",
+     "emotion": "日常閒聊、幸福",
+     "start": 302.207,
+     "end": 319.007,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我們去市區吧。就我們兩個，去逛街、吃好吃的，像普通的情侶一樣。",
+     "emotion": "忽然抬頭、眼睛亮晶晶",
+     "start": 319.507,
+     "end": 329.162,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默】邀請後留2.5秒沉默：鳥鳴一聲、葉片沙沙、貞德屏住呼吸；夢境柔和層不退，突出她的不敢置信。",
+     "emotion": "靜默層",
+     "start": 329.462,
+     "end": 331.962,
+     "image": "images/ch03_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "去……市區？人很多、很熱鬧的那個市區？",
+     "emotion": "愣住、半天出聲",
+     "start": 332.162,
+     "end": 341.827,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "以前你帶貞德出門，總挑沒什麼人的時候，走偏僻的路。貞德知道，你怕貞德在人前失控，也怕別人看見貞德沉重的模樣。貞德一直沒說破，可是委屈真的有吞進肚子裡哦。",
+     "emotion": "終於說出口的舊委屈、輕聲",
+     "start": 342.477,
+     "end": 380.447,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "對呀，市區。逛櫥窗，買小蛋糕，坐電車。你想先吃甜的，還是先看衣服？",
+     "emotion": "輕鬆自然、追問",
+     "start": 380.997,
+     "end": 392.796,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "真的嗎？真的可以嗎？貞德可以跟訓練員一起去市區嗎？不會給訓練員添麻煩嗎？",
+     "emotion": "眼淚湧上、跳起抱脖",
+     "start": 393.396,
+     "end": 412.041,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "傻瓜，怎麼會是麻煩。你是我的妻子，我想牽著你的手走在陽光下，讓所有人都知道。",
+     "emotion": "擦淚、親額頭",
+     "start": 412.641,
+     "end": 423.781,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "牽手走在陽光下？人很多的地方也可以牽？有人看，也可以不放開？",
+     "emotion": "又哭又笑、確認細節",
+     "start": 424.231,
+     "end": 439.596,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不放開。走吧，去換衣服，今天我們要玩個痛快。你穿那件裙襬會飛起來的，我幫你別好秋海棠。",
+     "emotion": "堅定、日常安排",
+     "start": 440.096,
+     "end": 452.993,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好！貞德換最漂亮的衣服。訓練員也要打扮，我們要像情侶一樣，誰看都知道。",
+     "emotion": "用力點頭、拉手跑",
+     "start": 453.493,
+     "end": 470.784,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【奔跑層】裙襬掠過秋海棠花叢的沙沙聲、石徑上輕快腳步與笑聲由近及遠，時長5秒；花園環境層保留，鳥鳴被笑聲輕輕蓋過；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "奔跑層",
+     "start": 470.959,
+     "end": 475.959,
+     "image": "images/ch03_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "貞德拉著訓練員的手往屋裡跑，裙襬在秋海棠花叢邊揚起，像一隻快樂的蝴蝶。",
+     "emotion": "快樂、如蝶",
+     "start": 476.459,
+     "end": 488.924,
+     "image": "images/ch03_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "慢一點，別摔著。花還在你頭髮上呢，跑丟了我再給你別一朵。",
+     "emotion": "被拉著跑、笑",
+     "start": 489.624,
+     "end": 498.073,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那貞德要別兩朵，一邊一朵。市區的人看見，就知道貞德是被愛著的。",
+     "emotion": "回頭笑、撒嬌",
+     "start": 498.523,
+     "end": 512.219,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好，兩朵。左邊相思，右邊呵護，中間是我牽著的你。",
+     "emotion": "寵溺、承諾",
+     "start": 512.669,
+     "end": 521.268,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，今天真的不是夢嗎？如果是夢，貞德也不要醒。",
+     "emotion": "幸福確認",
+     "start": 521.718,
+     "end": 533.558,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不是夢。手這麼暖，怎麼會是夢。走，換衣服去。",
+     "emotion": "握緊手、溫柔",
+     "start": 534.058,
+     "end": 542.348,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那貞德幫你挑蝴蝶結，藍色的，和貞德最喜歡的一樣。",
+     "emotion": "甜蜜日常",
+     "start": 542.898,
+     "end": 552.871,
+     "image": "images/ch03_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【收束層】屋門開啟、笑聲進入室內，花園鳥鳴與葉聲在後景延續4秒後淡出；末尾留1.5秒沉默，夢境柔和層轉向電車節奏。",
+     "emotion": "章末收束層",
+     "start": 553.221,
+     "end": 557.221,
+     "image": "images/ch03_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "街道上也要吻我",
+   "audio": "audio/ch04.mp3",
+   "duration": 528.7,
+   "images": [
+    "images/ch04_1.webp",
+    "images/ch04_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・夢境柔和】電車規律行駛聲為底層，車廂空調與遠處乘客低語壓得很輕，窗外風聲帶花穗搖晃的沙沙；淡入4秒，節奏如搖籃，不出現刺耳煞車；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "夢境環境層",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "去市區的電車上，貞德靠窗坐著，窗外是成排紫藤花架，淡紫花穗垂下來輕輕搖晃。車廂裡有不少乘客，有人認出了訓練員，竊竊私語往這邊看。",
+     "emotion": "電車、紫藤",
+     "start": 4.5,
+     "end": 30.597,
+     "image": "images/ch04_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員你看，紫藤開滿了。淡紫色的，一串一串垂下來，好像在跟電車一起走。",
+     "emotion": "靠窗、指紫藤",
+     "start": 31.272,
+     "end": 47.368,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "看見了。可是你坐那麼靠窗，我的手都快搆不到你了。過來一點，靠著我。",
+     "emotion": "攬腰、理所當然",
+     "start": 47.768,
+     "end": 56.793,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "乘客甲",
+     "zh": "欸，那不是訓練員嗎？旁邊那個銀髮的女生是誰？",
+     "emotion": "竊竊私語",
+     "start": 57.218,
+     "end": 62.882,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "乘客乙",
+     "zh": "抱得好緊哦……是戀人嗎？",
+     "emotion": "壓低聲音",
+     "start": 63.307,
+     "end": 66.006,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，大家在看哦。他們在猜貞德是誰。貞德要不要坐遠一點點？",
+     "emotion": "聽見議論、縮了縮",
+     "start": 66.556,
+     "end": 80.476,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "怎麼了？靠著我，不用管別人。今天你是我的妻子，我是你的訓練員，誰看都沒關係。",
+     "emotion": "下巴擱頭頂、帶笑",
+     "start": 80.926,
+     "end": 93.578,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，紫藤的花語是沉迷的愛、醉人的戀情，還有依依不捨的思念哦。花穗一串串垂下來，好像在說，對你的執著，就是最幸福的。貞德的愛有多沉，紫藤就開得多滿。",
+     "emotion": "望著紫藤說給訓練員聽、執著",
+     "start": 94.078,
+     "end": 129.15,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那貞德真的靠過去了哦。靠在肩窩裡，可以嗎？手指也借貞德玩一下。",
+     "emotion": "試探蹭懷裡",
+     "start": 129.55,
+     "end": 141.284,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "可以。手指給你，肩膀給你，整個人都給你。你再蹭，我就把你圈得更緊。",
+     "emotion": "抱更緊、寵溺",
+     "start": 141.734,
+     "end": 150.354,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那貞德要吃糖。訓練員餵貞德，啊——要甜的那顆，不要酸的。",
+     "emotion": "仰頭撒嬌、要糖",
+     "start": 150.754,
+     "end": 165.175,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "張嘴。甜的給你，酸的我吃。吃完不許咬我的手指，聽見沒有？",
+     "emotion": "餵糖、日常玩笑",
+     "start": 165.575,
+     "end": 173.972,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，真的可以這樣嗎？大家都在看哦。他們會不會覺得貞德很奇怪，會不會說訓練員的壞話？",
+     "emotion": "含糖、小聲確認",
+     "start": 174.572,
+     "end": 194.881,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "讓他們看。我愛你，這件事不需要躲躲藏藏。誰敢說你奇怪，我第一個不答應。",
+     "emotion": "捏臉頰、堅定",
+     "start": 195.481,
+     "end": 206.469,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗚……貞德不知道是想哭還是想笑。被光明正大地愛著，原來是這種感覺。",
+     "emotion": "埋胸口、肩抖",
+     "start": 206.919,
+     "end": 221.49,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德不用再做藏在孤兒區裡的秘密了，也不用羨慕別人。電車一晃一晃的，貞德幸福得快要融化了。",
+     "emotion": "靠肩小聲、幸福得發顫",
+     "start": 222.09,
+     "end": 239.807,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【到站層】電車減速的柔和嗡鳴、到站提示音壓低、車門開啟氣聲，依序時長5秒；乘客腳步與市區街道聲由遠及近接續，夢境層不斷；下一句對白前留0.8秒沉默，夢境柔和環境層不中斷。",
+     "emotion": "電車到站層",
+     "start": 240.182,
+     "end": 245.182,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "電車到站，兩人牽手走下月台。市區街道熱鬧非凡，商店櫥窗映著兩人緊緊相依的身影。",
+     "emotion": "市區街道",
+     "start": 245.682,
+     "end": 260.579,
+     "image": "images/ch04_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員你看，玻璃裡的我們靠得好近。貞德有一個願望……可以說嗎？說了不許笑貞德貪心。",
+     "emotion": "看櫥窗、停步拉袖",
+     "start": 261.254,
+     "end": 284.059,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "說吧。你的願望，我哪次沒有聽？",
+     "emotion": "停下、溫柔",
+     "start": 284.609,
+     "end": 290.094,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "可以在這裡，親貞德一下嗎？讓大家都看見的那種。在街道中央，像情侶一樣。",
+     "emotion": "鼓起勇氣、小聲",
+     "start": 290.694,
+     "end": 306.566,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默】願望後留2秒沉默：街道人聲退至後景，只剩衣袖被輕拉的細響與貞德屏息；夢境柔和層微微收緊。",
+     "emotion": "靜默層",
+     "start": 306.991,
+     "end": 308.991,
+     "image": "images/ch04_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "啊……貞德是不是太貪心了？訓練員為難的話，不用也可以。貞德只是說說，真的只是說說。",
+     "emotion": "後悔、怕為難",
+     "start": 309.166,
+     "end": 331.411,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "傻瓜，想親就親，在哪裡都可以。你是我的妻子，我吻你天經地義。臉抬起來，看著我。",
+     "emotion": "愣後笑、捧臉",
+     "start": 331.961,
+     "end": 344.73,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "真的在這裡？人來人往的地方？貞德心臟好吵，大家會聽見的。",
+     "emotion": "臉紅、確認",
+     "start": 345.18,
+     "end": 357.628,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "聽見就聽見。讓他們知道，貞德是被愛著的。",
+     "emotion": "低頭前、低語",
+     "start": 358.128,
+     "end": 363.826,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景轉換】街道人聲、遠處車流與櫥窗音樂退至後景，呼吸與衣料聲浮到前景，時長3秒；吻落下前留1秒近乎沉默。",
+     "emotion": "街道吻前層",
+     "start": 364.151,
+     "end": 367.151,
+     "image": "images/ch04_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "她在人來人往的街道中央，低頭吻住了貞德。周圍響起驚呼和議論，有人舉起手機，有人捂著嘴瞪大眼睛。",
+     "emotion": "街道中央的吻",
+     "start": 367.651,
+     "end": 386.356,
+     "image": "images/ch04_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "乘客甲",
+     "zh": "哇……真的親了！在街道中央！",
+     "emotion": "驚呼",
+     "start": 387.006,
+     "end": 390.408,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "乘客乙",
+     "zh": "好大膽……可是看起來好幸福哦。",
+     "emotion": "捂嘴、羨慕",
+     "start": 390.808,
+     "end": 393.87,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "唔……訓練員，不要停太快。貞德也要回應你，笨拙一點也沒關係嗎？",
+     "emotion": "環脖回應、帶淚",
+     "start": 394.42,
+     "end": 409.805,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "沒關係，怎麼回應都可以。眼淚掉下來了，鹹鹹的。開心還哭，傻瓜。",
+     "emotion": "吻後喘息、擦淚",
+     "start": 410.455,
+     "end": 420.72,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "因為太甜了嘛。眼淚落在唇間，鹹鹹的，卻甜得要命。訓練員，再牽緊一點，貞德腿軟了。",
+     "emotion": "臉頰紅透、幸福",
+     "start": 421.12,
+     "end": 443.072,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "牽緊了。走吧，前面有小蛋糕店。你剛才說要吃甜的，現在還吃得下嗎？",
+     "emotion": "牽手往前、坦然",
+     "start": 443.472,
+     "end": 453.841,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "吃得下。貞德要草莓蛋糕，你餵第一口。還有，剛才親過的地方，等一下還要再親。",
+     "emotion": "跟著走、撒嬌日常",
+     "start": 454.291,
+     "end": 474.462,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好，第一口我餵，吻也補給你。今天你的願望，一個一個實現。",
+     "emotion": "笑、承諾",
+     "start": 474.862,
+     "end": 485.445,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "大家看見了嗎？訓練員是貞德的，貞德也是訓練員的。從今以後，再也沒有人能把我們分開了。",
+     "emotion": "望著街道小聲宣告、獨佔",
+     "start": 485.995,
+     "end": 507.136,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "街道上也要吻我，訓練員真的做到了。貞德今天，是全世界最幸福的人。",
+     "emotion": "靠肩、小聲滿足",
+     "start": 507.936,
+     "end": 523.158,
+     "image": "images/ch04_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【收束層】街道人聲與遠處紫藤花穗沙沙交疊，兩人腳步聲漸遠，時長5秒；夢境柔和層保留淡泡泡泛音，末尾留2秒沉默。",
+     "emotion": "章末收束層",
+     "start": 523.633,
+     "end": 528.633,
+     "image": "images/ch04_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "第五章・我只需要貞德一個",
+   "audio": "audio/ch05.mp3",
+   "duration": 375.874,
+   "images": [
+    "images/ch05_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：校園午後環境底噪；層次：遠處學生談笑＋近處鞋底擦過石板＋紫藤葉穗輕晃的沙沙聲，訓練員與貞德腳步居中；時長：4秒漸入；沉默：入場前留0.8秒靜默，只剩一串花穗擦過風聲】",
+     "emotion": "場景建立・情景提示",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "特雷森學園門口，紫藤花架垂滿淡紫花穗。紫藤是沉迷的愛、醉人的戀情與依依不捨的思念——為愛而生的執著纏綿垂落，像在說，對你的執著，是最幸福的。",
+     "emotion": "溫柔敘述・穏やかな語り",
+     "start": 4.5,
+     "end": 29.925,
+     "image": "images/ch05_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……貞德真的可以進去嗎？今天人好多哦。",
+     "emotion": "緊張撒嬌・緊張して甘える",
+     "start": 30.525,
+     "end": 42.631,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "可以。手給我，牽緊一點，別走丟了。",
+     "emotion": "篤定安撫・きっぱりと宥める",
+     "start": 43.181,
+     "end": 48.452,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "這樣牽著……大家都看得見哦？",
+     "emotion": "小聲確認・小声で確認",
+     "start": 49.002,
+     "end": 55.626,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "看見就看見。我牽我妻子，有什麼好躲的？",
+     "emotion": "爽朗笑意・朗らかな笑い",
+     "start": 56.276,
+     "end": 61.942,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：學生腳步由遠及近的包圍感；層次：左、右、後三方小跑腳步＋書包扣環輕響＋衣料摩擦，中央保留兩人呼吸；時長：3秒；沉默：腳步停下後留0.5秒空白，突出第一聲呼喊】",
+     "emotion": "人群接近・群衆の接近",
+     "start": 62.242,
+     "end": 65.242,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "賽馬娘A",
+     "zh": "訓練員！你回來啦！今天的訓練菜單是什麼呀？",
+     "emotion": "雀躍・弾む声",
+     "start": 65.367,
+     "end": 69.996,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賽馬娘B",
+     "zh": "訓練員，上次比賽錄像我看了三遍！你陪我復盤好不好？",
+     "emotion": "搶話興奮・競うように興奮",
+     "start": 70.321,
+     "end": 76.476,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賽馬娘C",
+     "zh": "訓練員，陪我去買胡蘿蔔汁嘛，就一下下，拜託啦。",
+     "emotion": "撒嬌央求・甘えてねだる",
+     "start": 76.801,
+     "end": 81.249,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……她們都靠過來了。",
+     "emotion": "不安低語・不安な小声",
+     "start": 81.699,
+     "end": 90.229,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "又是這樣……每次都是這樣。貞德只能站在旁邊，看著你被大家圍住，對每一個人笑。",
+     "emotion": "壓低聲音自言自語、嫉妒壓抑",
+     "start": 90.779,
+     "end": 106.014,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，靠過來一點。站我前面。",
+     "emotion": "察覺安撫・気づいて宥める",
+     "start": 106.514,
+     "end": 110.974,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "前面……？貞德會擋住大家的。",
+     "emotion": "怯生生・おずおずと",
+     "start": 111.374,
+     "end": 118.393,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不會。你就站在這裡，誰也不用讓。",
+     "emotion": "溫柔堅定・優しくきっぱり",
+     "start": 118.893,
+     "end": 123.716,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賽馬娘A",
+     "zh": "欸？訓練員，你怎麼把她推到前面來了？",
+     "emotion": "疑惑・戸惑い",
+     "start": 124.091,
+     "end": 128.507,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：人群聲浪驟降的抽真空感；層次：談笑逐層退遠＋一聲衣袖抬起的摩擦＋紫藤花瓣落在肩上的極輕觸聲；時長：2.5秒；沉默：宣告前完整1.2秒沉默，只留貞德急促呼吸】",
+     "emotion": "宣告前靜場・宣言前の静まり",
+     "start": 128.757,
+     "end": 131.257,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "各位，先安靜一下，聽我說。",
+     "emotion": "平靜宣告・静かな宣言",
+     "start": 131.457,
+     "end": 135.16,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "從今天起，請不要再這樣圍著我了。我有貞德在身邊，就不需要其他任何人了。",
+     "emotion": "不容置疑・譲らない決意",
+     "start": 135.61,
+     "end": 143.601,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賽馬娘B",
+     "zh": "訓練員，你在說什麼呀？那我們的訓練怎麼辦？",
+     "emotion": "難以置信・信じられない",
+     "start": 143.976,
+     "end": 149.032,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "訓練會有其他人接手，不用擔心。",
+     "emotion": "平靜交代・落ち着いた説明",
+     "start": 149.432,
+     "end": 154.17,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我以後只照顧貞德一個人，只陪貞德一個人。她的事，就是我全部的事。",
+     "emotion": "專注深情・一途な愛情",
+     "start": 154.57,
+     "end": 163.574,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……真的嗎？真的只要貞德一個，就夠了嗎？",
+     "emotion": "顫抖確認・震える確認",
+     "start": 163.974,
+     "end": 175.494,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那……那些孩子呢？魔法少女呢？還有……妻子們呢？",
+     "emotion": "小心翼翼追問・恐る恐る問う",
+     "start": 175.994,
+     "end": 188.869,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "夠了。貞德一個，就夠了。",
+     "emotion": "溫柔笑答・優しい笑顔で",
+     "start": 189.419,
+     "end": 193.463,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "等到了……貞德等這句話，等了好久好久。不是排在別人後面，也不是分到一點點，是唯一，對不對？",
+     "emotion": "顫聲說出口、狂喜哽咽",
+     "start": 193.913,
+     "end": 217.473,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：壓抑抽泣的群像哭聲，非齊哭；層次：左側賽馬娘A捂嘴斷續抽噎、右後方賽馬娘C鼻音濃重的吸氣、遠處一人轉身跑開的腳步漸遠，中央貞德衣料被攥緊聲；時長：5秒；沉默：哭聲間留兩處0.6秒換氣空白，不用音樂蓋過】",
+     "emotion": "人群哭聲分層・群衆の泣き声の層",
+     "start": 217.923,
+     "end": 222.923,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "賽馬娘C",
+     "zh": "訓練員……你不要我們了嗎……？",
+     "emotion": "哽咽挽留・咽びながら引き止める",
+     "start": 223.048,
+     "end": 227.218,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "對不起。但我的心，已經決定了。",
+     "emotion": "平靜疏離・静かに距離を置く",
+     "start": 227.768,
+     "end": 232.538,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，抱抱。貞德站不穩了，心跳得好快。",
+     "emotion": "破涕撒嬌・泣き笑いで甘える",
+     "start": 232.888,
+     "end": 246.626,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：貞德專屬破涕為笑——先一聲短促哽咽、再漏出氣音輕笑，訓練員則是低低的爽朗短笑，兩款不重疊；層次：衣料相貼＋手掌輕拍背部三下＋花穗沙沙；時長：3.5秒；沉默：笑聲後留0.7秒安靜擁抱】",
+     "emotion": "擁抱與笑聲・抱擁と笑い声",
+     "start": 246.826,
+     "end": 250.326,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好，抱緊。頭靠過來，我摸摸。",
+     "emotion": "寵溺低語・溺愛の小声",
+     "start": 250.526,
+     "end": 256.768,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯……訓練員的手，好暖。貞德不想放開了。",
+     "emotion": "幸福呢喃・幸せな囁き",
+     "start": 257.318,
+     "end": 271.089,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "人群自動讓開一條路。紫藤花穗垂在她們頭頂，一串串纏綿不散——這場夢用她的執著織成，她走到哪裡，沉迷的愛就垂到哪裡。",
+     "emotion": "夢境裂縫暗示・夢の綻びの暗示",
+     "start": 272.039,
+     "end": 291.269,
+     "image": "images/ch05_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "接下來，我還有一個驚喜要給你。",
+     "emotion": "神秘預告・意味ありげな予告",
+     "start": 291.919,
+     "end": 295.792,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "驚喜？是什麼呀？貞德猜不到。",
+     "emotion": "好奇緊張・好奇心と緊張",
+     "start": 296.192,
+     "end": 305.664,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "一個讓你等了很久的驚喜。往禮堂走，牽好我。",
+     "emotion": "含笑引導・笑って導く",
+     "start": 306.064,
+     "end": 311.869,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "禮堂……會有很多人嗎？貞德會怕。",
+     "emotion": "怯怯確認・恐る恐る確認",
+     "start": 312.269,
+     "end": 322.573,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "有我在，怕什麼？準備好接受大家的祝福了嗎？",
+     "emotion": "篤定承諾・確かな約束",
+     "start": 323.123,
+     "end": 329.962,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "陽光落在兩人相同的銀髮上，藍蝴蝶結與她的喜好嚴絲合縫。夢裡的訓練員本就是她理想的投射——她渴望的不只是被愛，而是與她融為一體、再也分不開。",
+     "emotion": "虛幻暗示・虚幻の暗示",
+     "start": 330.912,
+     "end": 354.406,
+     "image": "images/ch05_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "只要訓練員在身邊，貞德什麼都不怕。就算全世界都看著，貞德也要站在你身邊。因為你說，貞德一個就夠了。",
+     "emotion": "牽緊手說出口、幸福決意",
+     "start": 355.006,
+     "end": 375.582,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "第六章・講台上的唯一妻子",
+   "audio": "audio/ch06.mp3",
+   "duration": 337.607,
+   "images": [
+    "images/ch06_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：大禮堂室內迴響；層次：數百人低聲交談的嗡鳴＋椅子輕碰＋高跟鞋與皮鞋交替踏上講台木地板，聚光燈電流極輕底噪；時長：4秒；沉默：兩人站定後嗡鳴壓低，留1秒空白】",
+     "emotion": "禮堂入場・講堂入場",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "禮堂裡坐滿了人。賽馬娘、魔法少女，還有訓練員的妻子們，全被召集到這裡，交頭接耳，猜測發生了什麼事。",
+     "emotion": "莊重敘述・厳かな語り",
+     "start": 4.5,
+     "end": 21.071,
+     "image": "images/ch06_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……好多人。貞德的手心全是汗。",
+     "emotion": "緊張低語・緊張した小声",
+     "start": 21.821,
+     "end": 33.213,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我擦擦。來，手給我，握著就不抖了。",
+     "emotion": "安撫日常・日常の宥め",
+     "start": 33.813,
+     "end": 39.362,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯……不要放開哦，一秒都不要。",
+     "emotion": "撒嬌依賴・甘えて頼る",
+     "start": 39.712,
+     "end": 46.805,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "妻子A",
+     "zh": "到底什麼事啊？還把我們全叫來……",
+     "emotion": "低聲猜測・小声の推測",
+     "start": 47.23,
+     "end": 50.942,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "妻子B",
+     "zh": "她牽著貞德上台……我有不好的預感。",
+     "emotion": "不安附和・不安な相槌",
+     "start": 51.417,
+     "end": 55.127,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：麥克風拿起的金屬輕碰＋一聲短促回授嘯叫隨即壓下；層次：近處衣袖摩擦、遠處人群倒吸氣；時長：2秒；沉默：嘯叫後0.9秒全場靜默】",
+     "emotion": "麥克風試音・マイクテスト",
+     "start": 55.427,
+     "end": 57.427,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "今天把大家找來，是要宣布一件重要的事。",
+     "emotion": "清晰宣告・明瞭な宣言",
+     "start": 57.627,
+     "end": 62.205,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "從今以後，貞德・黛德金梅森是我唯一的妻子。永遠的、唯一的妻子。",
+     "emotion": "莊重宣告・厳かな宣言",
+     "start": 62.705,
+     "end": 72.232,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "過去的婚姻，全部作廢。我已經和她們離婚了。",
+     "emotion": "決絕補充・決然とした補足",
+     "start": 72.732,
+     "end": 80.197,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：宣告後死寂；層次：僅剩空調低鳴＋一支筆滾落座椅的細響＋貞德屏息；時長：3秒；沉默：完整2秒無人聲、無音樂，之後才爆發哭聲】",
+     "emotion": "死寂・死の静寂",
+     "start": 80.497,
+     "end": 83.497,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "妻子A",
+     "zh": "為什麼……？我們做錯了什麼？",
+     "emotion": "顫抖質問・震える問い",
+     "start": 83.622,
+     "end": 87.342,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賽馬娘A",
+     "zh": "離婚……？訓練員，你是認真的嗎？",
+     "emotion": "不可置信・信じられない",
+     "start": 87.817,
+     "end": 91.091,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不是誰的錯。只是我終於明白，我的心只能給一個人。",
+     "emotion": "平靜回應・静かな応答",
+     "start": 91.591,
+     "end": 99.988,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "那個人，就是貞德。",
+     "emotion": "深情落點・愛情の結び",
+     "start": 100.388,
+     "end": 102.64,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "唯一……你當著所有人的面說唯一。貞德不用再躲在孤兒區，也不用等你來看我了，對不對？",
+     "emotion": "在講台上顫聲、震撼狂喜",
+     "start": 103.04,
+     "end": 120.459,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：多款哭聲交錯不齊；層次：妻子A捂臉悶哭的斷續嗚咽、妻子B強忍到漏出的尖細抽泣、賽馬娘們此起彼落的鼻音與衣料窸窣，講台上兩人呼吸保持清晰居中；時長：6秒漸弱；沉默：哭聲高點後留0.8秒抽噎間隙】",
+     "emotion": "台下哭聲爆發・客席の泣き声",
+     "start": 120.809,
+     "end": 126.809,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……貞德好開心，真的好開心。",
+     "emotion": "哽咽撒嬌・咽びながら甘える",
+     "start": 126.909,
+     "end": 137.565,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德等這一天等了好久好久，還以為永遠等不到了。",
+     "emotion": "哭訴等待・待ち続けた訴え",
+     "start": 138.065,
+     "end": 149.12,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "等到了。以後不用再等了，嗯？",
+     "emotion": "溫柔擁抱・優しい抱擁",
+     "start": 149.57,
+     "end": 153.891,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯……抱緊一點，再緊一點。大家都在看也沒關係。",
+     "emotion": "埋懷撒嬌・胸に顔を埋めて甘える",
+     "start": 154.291,
+     "end": 164.873,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：貞德埋在懷裡的悶悶哭笑——嗚咽裡夾銀鈴般短笑，與台下哭聲質地完全分開；層次：手掌一下一下拍背的柔軟節奏＋衣料摩擦＋麥克風邊緣極輕碰聲；時長：4秒；沉默：拍背節奏間留呼吸空白，不加配樂】",
+     "emotion": "貞德哭笑與拍背・ジャンヌの泣き笑いと背中を叩く音",
+     "start": 165.173,
+     "end": 169.173,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "妻子B",
+     "zh": "既然是訓練員的選擇……我們、只能接受了……",
+     "emotion": "強顏接受・無理に笑って受け入れる",
+     "start": 169.298,
+     "end": 173.628,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德沒有贏了的感覺，只有好安寧。訓練員是貞德的了，完完全全、徹徹底底，是貞德的了。",
+     "emotion": "埋在懷裡悶聲、安寧落定",
+     "start": 174.128,
+     "end": 195.654,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，看著我。從今以後，我們住在一起。",
+     "emotion": "捧臉承諾・顔を包んで約束",
+     "start": 196.004,
+     "end": 201.307,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "住在一起？每天都在一起嗎？",
+     "emotion": "驚喜確認・喜びの確認",
+     "start": 201.657,
+     "end": 207.587,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "每天一起醒來、一起吃飯、一起睡覺。早餐吃你做的，晚上我抱著你睡。",
+     "emotion": "日常承諾・日常の約束",
+     "start": 207.987,
+     "end": 218.165,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "真的？那貞德明天做愛心煎蛋，訓練員要吃完哦？",
+     "emotion": "幸福追問・幸せな問い返し",
+     "start": 218.515,
+     "end": 229.235,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "吃完。連盤子都舔乾淨，行了吧？",
+     "emotion": "含笑應允・笑って承諾",
+     "start": 229.635,
+     "end": 234.394,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：額頭輕吻的柔軟觸聲居中特寫；層次：唇瓣離開額頭的極輕聲＋貞德倒吸氣＋台下壓低的驚呼與抽泣退到遠景；時長：2.5秒；沉默：吻後1秒靜默，只剩貞德顫抖呼吸】",
+     "emotion": "額頭吻與人群低鳴・額へのキスと群衆のざわめき",
+     "start": 234.694,
+     "end": 237.194,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你是我唯一的妻子。這件事，我會讓全世界都知道。",
+     "emotion": "公開承諾・公の約束",
+     "start": 237.344,
+     "end": 243.383,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……貞德抓緊了哦。不許反悔，絕對不許。",
+     "emotion": "抓緊衣襟・服を掴んで",
+     "start": 243.783,
+     "end": 258.034,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不反悔。走吧，我們回家。",
+     "emotion": "篤定回應・確かな返事",
+     "start": 258.534,
+     "end": 262.461,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "她牽著貞德穿過人群，沒有回頭看一眼身後的哭聲。腳步輕飄飄的，像踩在雲端——幸福來得太完整，完整得不像現實。",
+     "emotion": "退場敘述・退場の語り",
+     "start": 263.261,
+     "end": 281.997,
+     "image": "images/ch06_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德永遠愛你。貞德會用一輩子來愛你。",
+     "emotion": "靠肩表白・肩に寄り添って告白",
+     "start": 282.647,
+     "end": 292.589,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "讓你永遠不會後悔今天的選擇，好不好？",
+     "emotion": "小心確認・恐る恐る確認",
+     "start": 292.939,
+     "end": 299.477,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好。手握緊了，別鬆開。",
+     "emotion": "握緊回應・握り返して",
+     "start": 299.877,
+     "end": 304.444,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你的手和貞德一樣暖，頭髮也和貞德一樣長。好像我們正一點點融在一起，再也分不開了。",
+     "emotion": "握手輕聲、投射融化感",
+     "start": 304.944,
+     "end": 321.552,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "講堂的哭聲被關在門後。門外夕陽正好，紫藤的影子落在兩人交疊的手上，纏綿得像一句不肯鬆口的誓言。",
+     "emotion": "餘韻敘述・余韻の語り",
+     "start": 322.352,
+     "end": 337.11,
+     "image": "images/ch06_1.webp",
+     "kind": "narration"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "第七章・紫藤河畔的黃昏",
+   "audio": "audio/ch07.mp3",
+   "duration": 356.192,
+   "images": [
+    "images/ch07_1.webp",
+    "images/ch07_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：紫藤河畔黃昏外景；層次：河水緩流＋晚風穿過花穗的簌簌聲＋遠處白鷺振翅＋草地被踩的柔軟聲；時長：4秒漸入；沉默：開場0.7秒只留河水，再入笑聲】",
+     "emotion": "河畔黃昏環境・川辺の黄昏環境",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "夕陽把天空染成蜜糖色，校園外的河畔種滿紫藤，花穗垂到水面，整條河漾著細碎的紫光。電車窗外、街道、河畔——她走到哪裡，沉迷的愛就垂到哪裡。",
+     "emotion": "詩意敘述・詩的な語り",
+     "start": 4.5,
+     "end": 29.295,
+     "image": "images/ch07_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，快點快點！這裡好漂亮！",
+     "emotion": "清脆呼喚・澄んだ呼び声",
+     "start": 30.02,
+     "end": 39.812,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：貞德奔跑中的銀鈴式清脆笑，短促上揚、帶喘息，與訓練員的低笑分款；層次：裙襬飛揚的衣料聲＋草地小跑腳步＋髮絲擦過肩頭；時長：3秒；沉默：笑聲落點後留0.5秒風聲】",
+     "emotion": "貞德銀鈴笑聲・ジャンヌの鈴のような笑い",
+     "start": 40.012,
+     "end": 43.012,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，慢一點，別摔著。看路。",
+     "emotion": "擔心叮囑・心配して注意",
+     "start": 43.237,
+     "end": 48.476,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "才不會摔呢。訓練員來追貞德呀，追到就給你抱。",
+     "emotion": "調皮回應・いたずらっぽく",
+     "start": 49.026,
+     "end": 61.037,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好啊，這可是你說的。別跑太遠！",
+     "emotion": "含笑追趕・笑って追う",
+     "start": 61.537,
+     "end": 65.389,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：兩人草地追逐；層次：前後錯開的腳步＋衣料摩擦＋白鷺群被驚起的振翅由近及遠＋河水底噪不變；時長：4秒；沉默：振翅遠去後留0.6秒喘息空白】",
+     "emotion": "追逐與白鷺・追いかけっこと白鷺",
+     "start": 65.639,
+     "end": 69.639,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你剛來櫻境時渾身是傷，眼睛空空的。現在會跑會跳、會撒嬌大笑，眼睛裡全是星星。貞德，你真的變了好多。",
+     "emotion": "望著貞德說出口、心疼回憶",
+     "start": 69.864,
+     "end": 85.066,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "呼……跑累了。訓練員，躺下來嘛。",
+     "emotion": "喘氣邀請・息を切らして誘う",
+     "start": 85.616,
+     "end": 95.077,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "躺這裡？草地上？",
+     "emotion": "疑惑笑問・戸惑って笑う",
+     "start": 95.677,
+     "end": 98.324,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯。貞德想在這裡，讓大家看看我們有多相愛。",
+     "emotion": "狡黠撒嬌・悪戯っぽく甘える",
+     "start": 98.949,
+     "end": 111.685,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：被拉倒在草地的柔軟倒臥；層次：衣料與草葉摩擦＋銀髮鋪散的細沙聲＋一聲短促驚呼轉笑；時長：2.5秒；沉默：躺定後0.8秒只剩呼吸與河水】",
+     "emotion": "倒臥草地・草地に倒れる",
+     "start": 111.96,
+     "end": 114.46,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "在、在這裡嗎？這可是河畔，會有人經過的……",
+     "emotion": "羞澀遲疑・恥ずかしそうに躊躇",
+     "start": 114.685,
+     "end": 119.988,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "經過就經過。訓練員，你臉好紅。",
+     "emotion": "俯身低語・俯いて囁く",
+     "start": 120.788,
+     "end": 129.684,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "是夕陽照的……你別靠這麼近，心跳都被你聽見了。",
+     "emotion": "羞窘辯解・照れて言い訳",
+     "start": 130.334,
+     "end": 136.715,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你好漂亮。貞德可以親你嗎？",
+     "emotion": "心動表白・ときめいて告白",
+     "start": 137.365,
+     "end": 147.807,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：近距離呼吸特寫；層次：兩人呼吸交錯＋紫藤花瓣簌簌落下＋遠處行人腳步識趣繞遠；時長：3秒；沉默：回答前完整1秒沉默，只留心跳般的呼吸節奏】",
+     "emotion": "親吻前靜默・キス前の静寂",
+     "start": 148.132,
+     "end": 151.132,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "……可以。過來。",
+     "emotion": "小聲允許・小声で許す",
+     "start": 151.357,
+     "end": 153.215,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你的頭髮鋪在草地上，和貞德的混在一起，分不清哪一縷是誰的。好像我們本來就是一個人。",
+     "emotion": "躺在草地輕聲、幸福心跳",
+     "start": 153.89,
+     "end": 168.951,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：克制的輕吻聲組，sexy-but-not-explicit；層次：額頭一吻、眼瞼一吻、鼻尖一吻、唇上久停，間隔以呼吸與衣料輕響連接，花瓣落肩；時長：6秒；沉默：每吻之間留0.6-0.9秒空白，末吻後1.2秒靜默】",
+     "emotion": "輕吻連綴・軽いキスの連なり",
+     "start": 169.226,
+     "end": 175.226,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員的額頭、眼睛、鼻子……全都是貞德的。",
+     "emotion": "吻後呢喃・キスの後の囁き",
+     "start": 175.551,
+     "end": 187.103,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貪心鬼。腰被你坐住了，我都起不來了。",
+     "emotion": "羞赧回應・照れて応える",
+     "start": 187.853,
+     "end": 192.655,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那就不起來。貞德的裙子鋪開了，像不像一朵花？",
+     "emotion": "撒嬌耍賴・甘えてごねる",
+     "start": 193.155,
+     "end": 203.0,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "像。最漂亮的那朵，壓在我身上不肯走。",
+     "emotion": "寵溺笑答・溺愛して笑う",
+     "start": 203.55,
+     "end": 209.397,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德好愛你。好愛好愛。",
+     "emotion": "埋頸表白・首筋に顔を埋めて告白",
+     "start": 209.947,
+     "end": 219.889,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我也愛你。永遠在一起，好不好？",
+     "emotion": "耳邊承諾・耳元での約束",
+     "start": 220.389,
+     "end": 225.404,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "永遠？明天、後天、明年，都在一起？",
+     "emotion": "幸福確認・幸せな確認",
+     "start": 225.954,
+     "end": 238.466,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "都在一起。醒來是我，睡前也是我。",
+     "emotion": "逐一應允・一つずつ承諾",
+     "start": 239.016,
+     "end": 244.212,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：晚風河面與花瓣雨；層次：風拂河面細浪＋花瓣落在交疊身影上的簌簌聲＋遠處行人放輕腳步繞開；時長：4秒；沉默：風聲間留1秒安寧空白】",
+     "emotion": "晚風花瓣與遠行人・夕風と花びらと遠くの人",
+     "start": 244.537,
+     "end": 248.537,
+     "image": "images/ch07_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "夕陽一點點沉下去，河面紫光變成深藍，第一顆星星亮起。紫藤的花穗在暮色裡垂得更低，沉迷的愛從不退場，只換一種顏色繼續纏綿。",
+     "emotion": "暮色敘述・夕暮れの語り",
+     "start": 249.037,
+     "end": 268.915,
+     "image": "images/ch07_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員的頭髮，捲在手指上好好玩。不要剪哦。",
+     "emotion": "捲髮呢喃・髪を巻いて囁く",
+     "start": 269.74,
+     "end": 279.265,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不剪。你喜歡的樣子，我都留著。",
+     "emotion": "日常笑答・日常の笑い",
+     "start": 279.915,
+     "end": 284.664,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你說貞德喜歡的樣子，你都留著。銀髮、藍蝴蝶結，全是貞德喜歡的。我們會融為一體，再也不分開，對不對？",
+     "emotion": "捲著頭髮說出口、投射滿足",
+     "start": 285.214,
+     "end": 305.15,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德好幸福。幸福得想哭了，怎麼辦？",
+     "emotion": "幸福嘆息・幸せなため息",
+     "start": 305.65,
+     "end": 317.362,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：貞德幸福到哽咽的細小哭笑，鼻音輕顫後化作滿足嘆息，與前段銀鈴笑分款；層次：訓練員手掌順背＋衣料輕響＋河水底噪；時長：3秒；沉默：嘆息後留0.9秒靜默擁抱】",
+     "emotion": "幸福哽咽笑・幸せな咽び笑い",
+     "start": 317.687,
+     "end": 320.687,
+     "image": "images/ch07_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "那就靠著我哭一會兒。我抱著，不走。",
+     "emotion": "溫柔收束・優しい締め",
+     "start": 320.912,
+     "end": 326.855,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯……訓練員的懷裡，最安全了。",
+     "emotion": "安心呢喃・安心した囁き",
+     "start": 327.605,
+     "end": 337.823,
+     "image": "images/ch07_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "如果幸福有形狀，一定就是現在這個樣子——只是她沒發現，這形狀的每一寸，都恰好是她夢想中自己的模樣。",
+     "emotion": "幸福形狀・幸せの形",
+     "start": 338.948,
+     "end": 355.52,
+     "image": "images/ch07_2.webp",
+     "kind": "narration"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "第八章・廣場直播的婚禮",
+   "audio": "audio/ch08.mp3",
+   "duration": 402.874,
+   "images": [
+    "images/ch08_1.webp",
+    "images/ch08_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：黃昏紫藤森林步行；層次：兩人並肩腳步＋花穗擦過肩頭的沙沙聲＋遠處城市車流低鳴＋衣袖相蹭；時長：4秒；沉默：腳步停下前留0.7秒空白】",
+     "emotion": "紫藤森林小徑・藤の森の小径",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "回孤兒區的路上，兩人手牽手穿過紫藤森林，黃昏的光在小徑灑滿碎金。沉迷的愛一路垂送她們回家，纏綿得無處不在。",
+     "emotion": "歸途敘述・帰り道の語り",
+     "start": 4.5,
+     "end": 22.511,
+     "image": "images/ch08_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德今天好幸福。路再長一點就好了。",
+     "emotion": "靠肩撒嬌・肩に寄り添って甘える",
+     "start": 23.136,
+     "end": 32.736,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，停一下，看著我。",
+     "emotion": "停步認真・止まって真剣に",
+     "start": 33.136,
+     "end": 37.159,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "怎麼了？貞德做錯什麼了嗎？",
+     "emotion": "緊張確認・緊張した確認",
+     "start": 37.609,
+     "end": 45.151,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "沒有。只是想告訴你，不會變回去的。",
+     "emotion": "篤定保證・確かな保証",
+     "start": 45.651,
+     "end": 50.538,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "明天，我要給你一場全世界都看得見的婚禮。",
+     "emotion": "婚禮預告・結婚式の予告",
+     "start": 51.038,
+     "end": 55.477,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "婚禮？真的婚禮？穿婚紗的那種？",
+     "emotion": "驚喜追問・喜びの問い返し",
+     "start": 55.877,
+     "end": 65.295,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "穿婚紗，戴戒指，當著全世界的面。",
+     "emotion": "含笑確認・笑って確認",
+     "start": 65.745,
+     "end": 70.664,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "婚禮……貞德穿婚紗向你求婚那天，你只是無奈地答應。明天，你真的要親手給貞德一場真正的婚禮嗎？",
+     "emotion": "不敢置信地確認、夢想成真",
+     "start": 71.114,
+     "end": 93.024,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：時間轉場——森林風聲交叉淡化為廣場人聲與音響底噪；層次：人群歡呼遠景＋直播攝影機機械輕響＋紫藤拱門花穗風聲殘留；時長：4秒交叉淡化；沉默：轉場中點留0.8秒近乎靜默的白光感】",
+     "emotion": "轉場婚禮廣場・結婚式広場への転換",
+     "start": 93.399,
+     "end": 97.399,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "廣場人山人海，紫藤搭成拱門，黃玫瑰鋪滿紅毯兩側。黃玫瑰在賓客眼中是珍重與祝福；可送給戀人，它卻是道歉、請求原諒、退去的愛與嫉妒，甚至是虛假的愛。貞德只看見滿場金黃，沒看見夢早把真相鋪在紅毯兩側。",
+     "emotion": "黃玫瑰真相・黄バラの真実",
+     "start": 97.899,
+     "end": 132.977,
+     "image": "images/ch08_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……好多人，螢幕好大。貞德的臉都在上面了。",
+     "emotion": "緊張低語・緊張した小声",
+     "start": 133.752,
+     "end": 145.784,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "漂亮著呢。頭紗歪了，我幫你扶正。別抖，手給我。",
+     "emotion": "安撫日常・日常の宥め",
+     "start": 146.434,
+     "end": 153.913,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員也好漂亮。銀髮和貞德一樣，好像一對人偶。",
+     "emotion": "撒嬌確認・甘えて確認",
+     "start": 154.313,
+     "end": 164.414,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "司儀",
+     "zh": "請兩位新人宣誓。",
+     "emotion": "莊重主持・厳かな司会",
+     "start": 164.864,
+     "end": 167.544,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：廣場聲浪壓至低鳴；層次：人群屏息＋音響輕微電流＋婚紗蕾絲摩擦＋戒指盒絨布開啟的極輕聲；時長：3秒；沉默：司儀話後1.1秒沉默】",
+     "emotion": "宣誓前靜場・誓い前の静まり",
+     "start": 167.869,
+     "end": 170.869,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我，宮脇櫻，宣誓貞德・黛德金梅森是我此生唯一的合法妻子。",
+     "emotion": "莊重宣誓・厳かな誓い",
+     "start": 171.094,
+     "end": 180.578,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "過去的一切婚姻均屬無效。從今往後，我的心、我的人、我的全部，都只屬於貞德一個人。",
+     "emotion": "決絕宣誓・決然とした誓い",
+     "start": 181.128,
+     "end": 191.285,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：混亂群像聲，非齊聲；層次：左側放聲大哭的破音、右側尖叫不敢相信、中央零星真心掌聲、直播彈幕提示音細碎如雨，兩人呼吸居中清晰；時長：5秒；沉默：混亂高點後抽掉人聲0.7秒，只留掌聲餘響】",
+     "emotion": "台下混亂分層・客席の混乱の層",
+     "start": 191.61,
+     "end": 196.61,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德也宣誓……永遠愛訓練員，只愛訓練員一個人。",
+     "emotion": "顫抖宣誓・震える誓い",
+     "start": 196.785,
+     "end": 208.379,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不管發生什麼事，貞德都不離開。訓練員也不許離開哦。",
+     "emotion": "哽咽補充・咽びながら補う",
+     "start": 208.929,
+     "end": 220.264,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不離開。來，手伸出來，戒指給你戴上。",
+     "emotion": "溫柔應誓・優しく誓う",
+     "start": 220.764,
+     "end": 225.939,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：戒指滑上無名指的金屬與肌膚細響特寫，隨即煙火升空爆開；層次：近處戒指輕觸＋貞德倒吸氣，遠景煙火層層綻放＋人群歡呼哭聲混雜；時長：5秒；沉默：戒指戴定瞬間留0.8秒靜默，再入煙火】",
+     "emotion": "戒指與煙火・指輪と花火",
+     "start": 226.214,
+     "end": 231.214,
+     "image": "images/ch08_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "戒指……好重。貞德的手在抖，訓練員握住它。",
+     "emotion": "幸福哽咽・幸せで咽ぶ",
+     "start": 231.339,
+     "end": 243.574,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "握住了。現在，全世界都知道你是我的妻子了。開心嗎？",
+     "emotion": "低語安撫・囁いて宥める",
+     "start": 244.124,
+     "end": 251.955,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "開心。貞德是全世界最幸福的人。",
+     "emotion": "軟聲回答・柔らかい声で",
+     "start": 252.505,
+     "end": 259.374,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：克制的婚禮輕吻，sexy-but-not-explicit；層次：唇瓣輕觸居中＋頭紗蕾絲摩擦＋台下哭聲歡呼退遠＋煙火餘響；時長：3.5秒；沉默：吻後1秒靜默，只剩貞德細小哽咽笑】",
+     "emotion": "婚禮吻・結婚式のキス",
+     "start": 259.599,
+     "end": 263.099,
+     "image": "images/ch08_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "戒指在貞德手上，訓練員在貞德懷裡。頭髮貼著頭髮，心跳貼著心跳。貞德想就這樣和你融為一體，永遠不要分開。",
+     "emotion": "婚禮擁抱中呢喃、融為一體渴望",
+     "start": 263.374,
+     "end": 286.649,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：車廂內景轉場；層次：引擎低鳴＋車輪規律聲＋窗外城市燈火掠過的風聲＋衣料相依摩擦；時長：4秒；沉默：車聲間留0.6秒安靜，突出傻笑】",
+     "emotion": "回程車內・帰りの車内",
+     "start": 287.024,
+     "end": 291.024,
+     "image": "images/ch08_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嘿嘿……戒指還在。貞德摸一下，再摸一下。",
+     "emotion": "盯戒傻笑・指輪を見てにやける",
+     "start": 291.149,
+     "end": 305.677,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "摸多少次都在。靠過來，頭放我肩上。",
+     "emotion": "寵溺笑問・溺愛して笑う",
+     "start": 306.177,
+     "end": 311.928,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯。明天早餐，貞德做愛心煎蛋和草莓吐司，好不好？",
+     "emotion": "日常撒嬌・日常の甘え",
+     "start": 312.328,
+     "end": 324.584,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "好。晚上抱著你睡，早上吃你做的。我們的幸福才剛開始呢。",
+     "emotion": "日常應允・日常の承諾",
+     "start": 325.034,
+     "end": 334.156,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……貞德有點睏了。不要鬆手哦。",
+     "emotion": "睏意呢喃・眠そうな囁き",
+     "start": 334.706,
+     "end": 345.586,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "睡吧，我抱著。醒來第一眼，還是我。",
+     "emotion": "哄睡低語・寝かしつける小声",
+     "start": 346.286,
+     "end": 353.103,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "如果這是一場夢，就讓貞德永遠不要醒來……秋海棠、紫藤、黃玫瑰，全都好漂亮，全都是幸福的證明。",
+     "emotion": "半夢半醒呢喃、許願不醒",
+     "start": 353.703,
+     "end": 373.053,
+     "image": "images/ch08_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "秋海棠的相思、紫藤的沉迷、黃玫瑰對戀人的道歉與退去的虛假愛——三種花都帶著虛幻的影子，一路把線索放在她眼前，她卻一次次把它們看成幸福的證明。",
+     "emotion": "真相收束・真実の締め",
+     "start": 374.128,
+     "end": 398.272,
+     "image": "images/ch08_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE｜款式：貞德呼吸漸緩入睡；層次：車輪規律聲漸遠＋衣料輕響＋一聲滿足的細小嘆息笑，非哭非大笑；時長：4秒漸弱；沉默：結尾完整1.5秒沉默，只留極遠城市燈火般的低鳴】",
+     "emotion": "入睡收尾・眠りへの締め",
+     "start": 398.772,
+     "end": 402.772,
+     "image": "images/ch08_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "第九章・鏡子裡的哭聲",
+   "audio": "audio/ch09.mp3",
+   "duration": 421.696,
+   "images": [
+    "images/ch09_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・3秒】廣場婚禮的歡呼與煙火由遠而近的車聲蓋過，車門輕響，鑰匙轉動，玄關燈亮起的細聲；熱鬧在門關上的一瞬被切斷，只剩屋內暖黃的安靜。",
+     "emotion": "轉場・余韻（転換・余韻）",
+     "start": 0.0,
+     "end": 3.0,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "回到家，貞德站在穿衣鏡前，捨不得脫下婚紗。",
+     "emotion": "幸福・沉浸（幸福・陶酔）",
+     "start": 3.5,
+     "end": 12.082,
+     "image": "images/ch09_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你看，頭紗還沒有歪。貞德再轉一圈，好不好？",
+     "emotion": "雀躍・撒嬌（はしゃぐ・甘え）",
+     "start": 12.832,
+     "end": 27.008,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "好，慢慢轉。裙襬那麼長，別絆到腳。",
+     "emotion": "寵溺・溫柔（溺愛・優しい）",
+     "start": 27.708,
+     "end": 34.227,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你扶著貞德嘛。哎呀，戒指在燈下面好亮。",
+     "emotion": "得意・甜蜜（得意げ・甘い）",
+     "start": 34.877,
+     "end": 45.597,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "亮就多看一會兒。口渴嗎？我去倒水。",
+     "emotion": "體貼・日常（気遣い・日常）",
+     "start": 46.247,
+     "end": 53.555,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要走遠哦，就在客廳。貞德看著鏡子等你。",
+     "emotion": "依賴・不安底色（依存・不安の影）",
+     "start": 54.355,
+     "end": 65.4,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【近景・2秒】婚紗蕾絲輕擦地板，頭紗滑過銀髮；客廳電視低聲重播婚禮，掌聲被牆壁濾得薄薄一層。",
+     "emotion": "安穩・夢境（安らぎ・夢）",
+     "start": 65.85,
+     "end": 67.85,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德是訓練員的妻子了，唯一的妻子。貞德好幸福。",
+     "emotion": "幸福・自語（幸福・独り言）",
+     "start": 68.1,
+     "end": 78.511,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德・心聲",
+     "zh": "夢裡開滿秋海棠、紫藤和黃玫瑰，偏偏從來沒有櫻花。可是沒關係，只要訓練員在，什麼花都不重要。",
+     "emotion": "滿足・忽略異樣（満足・違和感を見過ごす）",
+     "start": 79.311,
+     "end": 99.414,
+     "image": "images/ch09_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【異變・4秒】電視掌聲忽然抽遠，鏡面深處傳來壓抑的哭聲，混著雨打石子路的聲音，像隔著一層水；隨即靜默1秒。",
+     "emotion": "詭異・寒意（不気味・寒気）",
+     "start": 99.914,
+     "end": 103.914,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "……咦？誰在哭？訓練員，是電視的聲音嗎？",
+     "emotion": "疑惑・警覺（疑問・警戒）",
+     "start": 104.214,
+     "end": 115.232,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "電視在放婚禮回放呢。怎麼了，臉色這麼白？",
+     "emotion": "關切・平常（心配・普段通り）",
+     "start": 116.032,
+     "end": 122.861,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "鏡子裡面……剛才有一個女孩跪在花園裡，哭得好大聲。",
+     "emotion": "恐懼・顫抖（恐怖・震え）",
+     "start": 123.611,
+     "end": 138.136,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "還有一個人跑掉了，紫色頭髮的，頭也不回。",
+     "emotion": "恐懼・急促（恐怖・焦り）",
+     "start": 138.886,
+     "end": 150.683,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作・2秒】貞德猛地回頭，婚紗裙襬掃過地板；身後只有暖燈與空房間，連呼吸聲都顯得太清楚。",
+     "emotion": "驚慌・空落（慌て・虚しさ）",
+     "start": 151.033,
+     "end": 153.033,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "沒有人……可是貞德明明看見了。那個女孩的頭髮，跟貞德一樣是銀色的。",
+     "emotion": "混亂・否認（混乱・否定）",
+     "start": 153.333,
+     "end": 168.416,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "暴雨、花園、跪在地上喊到喉嚨破掉的貞德，還有跑遠的紫色背影……不要想起來，求求你，不要讓貞德想起來。",
+     "emotion": "抱頭自言自語、痛苦抗拒",
+     "start": 169.166,
+     "end": 193.736,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "純美雨的幻術已撐到極限。為了安撫暴走的貞德，她傾盡魔力編織這場兩三個月的幻夢，如今現實的碎片正從裂縫滲進來。",
+     "emotion": "沉重・揭示（重い・開示）",
+     "start": 194.686,
+     "end": 213.556,
+     "image": "images/ch09_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員！訓練員，你在哪裡？貞德好怕！",
+     "emotion": "恐慌・呼喊（パニック・叫び）",
+     "start": 214.306,
+     "end": 226.401,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【奔跑・3秒】赤腳與裙襬絆在一起，踉蹌撞到門框，頭紗扯動髮絲；哭聲在走廊裡放大，又被客廳的電視聲接住。",
+     "emotion": "慌亂・失衡（慌乱・よろめき）",
+     "start": 226.776,
+     "end": 229.776,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "我在這裡。慢一點，別摔著，來，手給我。",
+     "emotion": "安撫・接住（なだめる・受け止める）",
+     "start": 230.076,
+     "end": 236.648,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "抱緊一點，再緊一點。貞德剛才以為你跑掉了。",
+     "emotion": "哭泣・依賴（泣く・依存）",
+     "start": 237.398,
+     "end": 252.093,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "我哪裡都不去。先坐下，水還溫著，喝一小口，好嗎？",
+     "emotion": "溫柔・日常照顧（優しい・日常の世話）",
+     "start": 252.843,
+     "end": 260.642,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要水。訓練員，你先回答貞德，那是不是真的？",
+     "emotion": "急切・追問（切迫・問い詰める）",
+     "start": 261.342,
+     "end": 272.745,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "什麼是不是真的？慢慢說，我聽著。",
+     "emotion": "耐心・安撫（忍耐・なだめる）",
+     "start": 273.495,
+     "end": 278.872,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "鏡子裡哭的那個人，是貞德嗎？跑掉的那個人，是訓練員嗎？",
+     "emotion": "顫抖・求證（震え・確認）",
+     "start": 279.622,
+     "end": 288.747,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "傻瓜，你只是太累了。今天又哭又笑的，看錯了而已。",
+     "emotion": "篤定・哄慰（断言・あやす）",
+     "start": 289.497,
+     "end": 297.606,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "可是訓練員的頭髮，明明應該是紫色的呀。",
+     "emotion": "遲疑・裂縫（ためらい・亀裂）",
+     "start": 298.356,
+     "end": 309.491,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・2.5秒】電視裡的婚禮掌聲恰好停頓，屋內只剩兩人的呼吸；訓練員拍背的手慢了半拍。",
+     "emotion": "不安・停滯（不安・停滞）",
+     "start": 309.841,
+     "end": 312.341,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "紫色也好，銀色也好，我都是你的訓練員，對不對？",
+     "emotion": "迴避・溫柔（回避・優しい）",
+     "start": 312.641,
+     "end": 318.104,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "對……對的。訓練員不會不要貞德，對不對？",
+     "emotion": "求保證・脆弱（保証を求める・脆い）",
+     "start": 318.854,
+     "end": 330.139,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "對，永遠不會。來，靠著我，眼睛閉一會兒。",
+     "emotion": "保證・哄睡（保証・寝かしつける）",
+     "start": 330.989,
+     "end": 339.012,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你說永遠了。只要你一直這樣說，鏡子裡的哭聲就會走開，對不對？貞德什麼都不問了。",
+     "emotion": "靠著訓練員自我安慰、逃避",
+     "start": 339.762,
+     "end": 358.034,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【層次・3秒】沙發輕陷，婚紗蕾絲摩擦衣料，心跳由急促漸慢；遠處鏡面極輕地響了一聲，像冰面裂開第一道紋。",
+     "emotion": "表面安穩・暗裂（表向きの安らぎ・隠れた亀裂）",
+     "start": 358.434,
+     "end": 361.434,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你的心跳好穩。貞德聽著就想睡了。",
+     "emotion": "疲倦・安心（疲れ・安心）",
+     "start": 361.734,
+     "end": 372.112,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "那就睡吧。醒來我還在這裡，第一眼就看見我。",
+     "emotion": "寵溺・承諾（溺愛・約束）",
+     "start": 372.762,
+     "end": 379.441,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯……不許偷偷去倒水哦。要去也要帶著貞德。",
+     "emotion": "撒嬌・佔有（甘え・独占）",
+     "start": 380.091,
+     "end": 391.355,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "夢裡的訓練員本就是貞德理想的投射：銀髮與她相同，衣著全是她喜歡的樣子。她渴望的不只是被愛，而是與訓練員融為一體。投射太完美，完美得經不起一句追問。",
+     "emotion": "宿命・預示（宿命・予兆）",
+     "start": 392.405,
+     "end": 417.169,
+     "image": "images/ch09_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・4秒】心跳聲漸漸放大，蓋過電視與屋內暖意；最後一下心跳落空，留下2秒近乎真空的沉默，銜接下一章沙發上的對話。",
+     "emotion": "懸念・崩塌前兆（懸念・崩壊の前兆）",
+     "start": 417.669,
+     "end": 421.669,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "第十章・不要消失",
+   "audio": "audio/ch10.mp3",
+   "duration": 321.153,
+   "images": [
+    "images/ch10_1.webp",
+    "images/ch10_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【承接・3秒】上一章落空的心跳重新響起，卻比剛才慢；沙發布料輕響，電視婚禮回放的歡呼隔著一層霧，忽遠忽近。",
+     "emotion": "不穩・夢境鬆動（不安定・夢の緩み）",
+     "start": 0.0,
+     "end": 3.0,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "好一點了嗎？還怕不怕？",
+     "emotion": "關切・輕聲（心配・小声）",
+     "start": 3.35,
+     "end": 6.68,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好一點了。訓練員抱著，貞德就不怕。",
+     "emotion": "依賴・緩和（依存・和らぐ）",
+     "start": 7.53,
+     "end": 16.788,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "那我們把頭紗摘下來，頭髮都壓亂了。",
+     "emotion": "日常・照顧（日常・世話）",
+     "start": 17.538,
+     "end": 22.532,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要摘。摘下來，今天就結束了。",
+     "emotion": "抗拒・珍惜（拒む・惜しむ）",
+     "start": 23.332,
+     "end": 30.852,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "明天還可以再戴呀。我陪你戴一整天。",
+     "emotion": "哄慰・輕鬆（あやす・軽やか）",
+     "start": 31.602,
+     "end": 36.212,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "真的？那早餐也一樣，貞德做愛心煎蛋，你要全部吃完。",
+     "emotion": "期待・日常（期待・日常）",
+     "start": 36.962,
+     "end": 49.239,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "全部吃完，一口都不剩。",
+     "emotion": "篤定・寵溺（断言・溺愛）",
+     "start": 50.089,
+     "end": 53.781,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德・心聲",
+     "zh": "她什麼都答應，什麼都恰好是貞德想要的。恰好得……讓人心裡發慌。",
+     "emotion": "異樣・不安（違和感・不安）",
+     "start": 54.781,
+     "end": 70.496,
+     "image": "images/ch10_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・2秒】對話停住，電視聲像被抽走空氣，只剩貞德指尖摩挲戒指的細響。",
+     "emotion": "遲疑・凝滯（ためらい・滞り）",
+     "start": 71.096,
+     "end": 73.096,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德可以問一個問題嗎？只問一個。",
+     "emotion": "小心翼翼・試探（慎重・探る）",
+     "start": 73.446,
+     "end": 82.182,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "問吧。你的問題，我都回答。",
+     "emotion": "溫柔・保證（優しい・保証）",
+     "start": 83.032,
+     "end": 87.333,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你的頭髮，為什麼會變成和貞德一樣的銀色？",
+     "emotion": "追問・顫抖（問い・震え）",
+     "start": 88.183,
+     "end": 95.248,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "還有衣服、藍色蝴蝶結，為什麼全都是貞德最喜歡的樣子？",
+     "emotion": "追問・加速（問い・加速）",
+     "start": 96.048,
+     "end": 106.469,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員以前不是這樣的吧？你自己喜歡什麼？舞台呢？其他人呢？",
+     "emotion": "連珠追問・恐慌（矢継ぎ早・パニック）",
+     "start": 107.219,
+     "end": 120.809,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【凍結・3秒】拍背的手停在半空，電視畫面卡住，歡呼拖成一條細線後消失；3秒內沒有任何回答。",
+     "emotion": "崩塌起點・窒息（崩壊の始まり・息苦しさ）",
+     "start": 121.309,
+     "end": 124.309,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "我喜歡……我喜歡貞德喜歡的。",
+     "emotion": "空洞・遲緩（空虚・遅い）",
+     "start": 124.809,
+     "end": 129.464,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "那你自己的呢？訓練員，你笑一下呀，怎麼不笑了？",
+     "emotion": "恐慌・搖晃（パニック・揺する）",
+     "start": 130.464,
+     "end": 144.014,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "投射沒有自己的答案。她是貞德渴望的形狀，一旦被追問「你自己是誰」，便再也維持不住。",
+     "emotion": "揭示・殘酷（開示・残酷）",
+     "start": 145.014,
+     "end": 160.487,
+     "image": "images/ch10_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【崩塌第一層・4秒】燈光先變薄，沙發輪廓像水中倒影晃動；婚紗照玻璃發出細碎裂聲，電視歡呼倒放般縮回黑暗。",
+     "emotion": "崩塌・失真（崩壊・歪み）",
+     "start": 160.987,
+     "end": 164.987,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員？你怎麼變透明了？不要，貞德不問了！",
+     "emotion": "尖叫・悔恨（悲鳴・後悔）",
+     "start": 165.287,
+     "end": 176.217,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德什麼都不問了，你變回來，好不好？",
+     "emotion": "哀求・哭喊（懇願・泣き叫ぶ）",
+     "start": 176.942,
+     "end": 186.332,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "貞德……別哭……",
+     "emotion": "虛弱・消散（弱々しい・消えゆく）",
+     "start": 187.332,
+     "end": 190.162,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【崩塌第二層・5秒】衣料摩擦聲化作光點的細響，抱住的手只抓到空氣；沙發、牆壁、燈一層層剝落，空間由溫暖客廳塌成無邊黑暗，回聲越來越長。",
+     "emotion": "崩塌・空曠（崩壊・空虚）",
+     "start": 190.912,
+     "end": 195.912,
+     "image": "images/ch10_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "回來！把訓練員還給貞德！",
+     "emotion": "撕心裂肺・哭喊（引き裂かれる・泣き叫ぶ）",
+     "start": 196.212,
+     "end": 201.492,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德好不容易才等到今天，不要把幸福拿走！",
+     "emotion": "絕望・抗議（絶望・抗議）",
+     "start": 202.267,
+     "end": 209.877,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "是貞德問錯了嗎？只要貞德不問，你是不是就會留下來？求求你，讓貞德把話收回去，好不好？",
+     "emotion": "哭著哀求、自責",
+     "start": 210.602,
+     "end": 227.502,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【近景・3秒】一隻幾乎透明的手擦過貞德臉頰，淚被抹開；指尖溫度停留不到1秒，隨後光點如倒著下的雪，無聲散開。",
+     "emotion": "告別・消散（別れ・消失）",
+     "start": 228.002,
+     "end": 231.002,
+     "image": "images/ch10_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員（幻夢）",
+     "zh": "對不起。",
+     "emotion": "歉意・氣音（謝罪・かすれ声）",
+     "start": 231.502,
+     "end": 232.627,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要說對不起！說你不走，說你還在！",
+     "emotion": "崩潰・否認（崩壊・否定）",
+     "start": 233.602,
+     "end": 242.452,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・4秒】最後的光點熄滅，所有聲音被黑暗吞掉；4秒完全靜默，只在末尾留一聲壓抑的抽噎。",
+     "emotion": "真空・喪失（真空・喪失）",
+     "start": 242.827,
+     "end": 246.827,
+     "image": "images/ch10_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "婚紗不見了，戒指不見了，客廳也不見了。貞德蜷縮在虛空裡，連哭聲都傳不出去。",
+     "emotion": "空無・沉降（虚無・沈む）",
+     "start": 247.327,
+     "end": 256.954,
+     "image": "images/ch10_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……不要丟下貞德……",
+     "emotion": "氣音・衰弱（かすれ声・衰弱）",
+     "start": 257.904,
+     "end": 263.269,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德會乖的。貞德什麼都聽你的，真的。",
+     "emotion": "哀求・討好（懇願・取り入る）",
+     "start": 264.269,
+     "end": 272.644,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你回來抱抱貞德，好不好？一下就好。",
+     "emotion": "哀求・渺小（懇願・小さな願い）",
+     "start": 273.394,
+     "end": 281.484,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【回聲・5秒】呼喊在無牆的黑暗裡一圈圈擴散，沒有回音；呼吸由急促變成斷續，衣料與地板的摩擦也漸漸消失。",
+     "emotion": "孤絕・無回應（孤絶・無反応）",
+     "start": 281.984,
+     "end": 286.984,
+     "image": "images/ch10_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "為什麼沒有人回答？訓練員，你剛才還說，醒來第一眼就會看見你的。",
+     "emotion": "向黑暗呼喊、茫然心碎",
+     "start": 287.284,
+     "end": 299.184,
+     "image": "images/ch10_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "黑暗吞沒了一切。完美的投射經不起追問，幸福也在一句「你自己喜歡什麼」裡，碎得乾乾淨淨。",
+     "emotion": "終結・殘酷（終結・残酷）",
+     "start": 300.284,
+     "end": 314.626,
+     "image": "images/ch10_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・6秒】虛空的靜默拉長，遠處忽然傳來一聲現實的時鐘滴答，乾、冷、近；第二聲滴答落下時，黑暗切換成臥室的夜。",
+     "emotion": "轉場・現實侵入（転換・現実の侵入）",
+     "start": 315.126,
+     "end": 321.126,
+     "image": "images/ch10_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "第十一章・星空下的粉紅床",
+   "audio": "audio/ch11.mp3",
+   "duration": 323.267,
+   "images": [
+    "images/ch11_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【現實開場・5秒】時鐘滴答規律而冰冷，窗外夜風輕碰玻璃；沒有電視、沒有掌聲、沒有另一人的呼吸，房間空得能聽見被子摩擦聲。",
+     "emotion": "空曠・靜默（空虚・静寂）",
+     "start": 0.0,
+     "end": 5.0,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "貞德睜開眼睛，窗外是深邃夜空，星星靜靜閃爍。她躺在粉紅色的床褥上，房間裡只有她一個人。",
+     "emotion": "清醒・孤單（覚醒・孤独）",
+     "start": 5.5,
+     "end": 20.013,
+     "image": "images/ch11_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……？",
+     "emotion": "試探・氣音（探る・かすれ声）",
+     "start": 20.938,
+     "end": 22.868,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・3秒】呼喚落進空房間，3秒無人回答；只有時鐘滴答兩聲，像在替現實點名。",
+     "emotion": "無回應・冷清（無反応・冷たい）",
+     "start": 23.618,
+     "end": 26.618,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你去倒水了嗎？貞德說過，要帶著貞德一起去的。",
+     "emotion": "自語・否認（独り言・否定）",
+     "start": 26.943,
+     "end": 34.506,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德醒了。第一眼沒有看見你哦。",
+     "emotion": "委屈・試探（拗ねる・探る）",
+     "start": 35.306,
+     "end": 46.071,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作・3秒】她慢慢坐起，被子滑落，床墊輕響；赤腳碰到冰涼地板，倒抽一口氣。",
+     "emotion": "寒冷・現實感（寒さ・現実感）",
+     "start": 46.546,
+     "end": 49.546,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好冷。婚紗呢？貞德的戒指呢？",
+     "emotion": "茫然・尋找（茫然・探す）",
+     "start": 49.871,
+     "end": 57.21,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "無名指光禿禿的，可是戒指的重量還在。剛才明明什麼都有，現在什麼都沒有了……",
+     "emotion": "看著手指自言自語、落差心痛",
+     "start": 57.96,
+     "end": 73.98,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【近景・2秒】眼淚一滴滴砸在被子上，聲音小得幾乎聽不見；遠處沒有鄰居聲，沒有路人聲。",
+     "emotion": "孤寂・細微（孤独・微細）",
+     "start": 74.455,
+     "end": 76.455,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "原來……是夢啊。",
+     "emotion": "平靜得可怕・空洞（恐ろしいほど平静・空虚）",
+     "start": 76.78,
+     "end": 82.105,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "她想起來了：花園裡跪地哭喊、訓練員頭也不回跑掉、魔力失控暴雨淹城，然後純美雨編織幻夢，讓她在夢裡被專屬地愛著。",
+     "emotion": "回憶・沉重（回想・重い）",
+     "start": 83.08,
+     "end": 105.44,
+     "image": "images/ch11_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "兩三個月……貞德幸福了兩三個月，全是假的？",
+     "emotion": "難以置信・顫抖（信じられない・震え）",
+     "start": 106.265,
+     "end": 118.375,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "哭著找貞德的訓練員是假的，街道上親貞德的也是假的？",
+     "emotion": "追問・崩潰前兆（問い・崩壊の兆し）",
+     "start": 119.175,
+     "end": 127.03,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "講台上說唯一妻子，廣場上結婚……全部都沒有發生？",
+     "emotion": "絕望・確認（絶望・確認）",
+     "start": 127.88,
+     "end": 142.445,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【窗外・4秒】夜風吹動現實的櫻樹枝，枯枝輕敲窗框；夢裡從未出現的櫻花不在季節裡，只有枝影落在窗簾上。",
+     "emotion": "現實標記・蕭瑟（現実の印・寂しい）",
+     "start": 143.07,
+     "end": 147.07,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "夢裡有秋海棠、紫藤、黃玫瑰，就是沒有櫻花。現實的窗外有櫻樹，可是沒有訓練員。",
+     "emotion": "對窗外櫻樹說出口、對照心碎",
+     "start": 147.445,
+     "end": 167.705,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "為什麼要讓貞德做這種夢？",
+     "emotion": "哽咽・質問黑暗（嗚咽・闇への問い）",
+     "start": 168.455,
+     "end": 171.55,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "讓貞德嘗到幸福，再全部拿走，這樣比較好玩嗎？",
+     "emotion": "憤怒與悲傷・哭腔（怒りと悲しみ・泣き声）",
+     "start": 172.3,
+     "end": 179.45,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・3秒】質問沒有回答，冰箱遠遠低鳴一聲又停；大宅的空曠把她的呼吸放大。",
+     "emotion": "無人問津・空曠（誰もいない・空虚）",
+     "start": 179.925,
+     "end": 182.925,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "今晚是一年的最後一夜，遠方城市正倒數跨年；可孤兒區四野無人，沒有鄰居、沒有路人、沒有慶祝聲，只有大宅的燈孤零零亮著。",
+     "emotion": "對比・孤絕（対比・孤絶）",
+     "start": 183.425,
+     "end": 204.53,
+     "image": "images/ch11_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "外面好安靜。跨年不是應該很熱鬧嗎？",
+     "emotion": "茫然・孤單（茫然・孤独）",
+     "start": 205.355,
+     "end": 216.992,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德不要醒來。讓貞德回去，好不好？",
+     "emotion": "哀求・抓髮（懇願・髪を掴む）",
+     "start": 217.692,
+     "end": 225.192,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德這次不問了。頭髮銀色也好，衣服也好，貞德什麼都不問。",
+     "emotion": "悔恨・交易式哀求（後悔・取引のような懇願）",
+     "start": 225.942,
+     "end": 235.942,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作・3秒】她扶牆站起，睡衣摩擦牆面，腳步在冰涼地板上一下下挪動；走廊燈一盞盞亮起，照出孤單的影子。",
+     "emotion": "脆弱・前行（脆い・進む）",
+     "start": 236.367,
+     "end": 239.367,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "也許訓練員在客廳呢？也許有一部分是真的呢？",
+     "emotion": "希望・自欺（希望・自己欺瞞）",
+     "start": 239.692,
+     "end": 248.897,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "她知道貞德醒了，正在趕來，對不對？",
+     "emotion": "祈禱・顫抖（祈り・震え）",
+     "start": 249.647,
+     "end": 256.602,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "拜託，你要在客廳。只要你在，貞德什麼都可以原諒，什麼都可以重新開始。",
+     "emotion": "邊走邊祈禱、孤注一擲",
+     "start": 257.352,
+     "end": 271.475,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【走廊・5秒】腳步聲在空走廊回響，經過一扇扇關著的門；每一步都停半秒，像怕驚動不存在的人。",
+     "emotion": "懸念・空曠（懸念・空虚）",
+     "start": 271.85,
+     "end": 276.85,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員？貞德過來了哦。你躲起來了嗎？",
+     "emotion": "試探・勉強輕快（探る・無理に明るく）",
+     "start": 277.175,
+     "end": 285.836,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默・2.5秒】走廊盡頭無人應聲，櫻樹枝影在窗外晃了一下，風聲掠過便消失。",
+     "emotion": "落空・寒意（落胆・寒気）",
+     "start": 286.261,
+     "end": 288.761,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要躲了。貞德會害怕的，快出來。",
+     "emotion": "委屈・哭腔（拗ねる・泣き声）",
+     "start": 289.136,
+     "end": 297.586,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好，貞德自己開門。開門就看見你了，對不對？",
+     "emotion": "自我打氣・顫抖（自分を励ます・震え）",
+     "start": 298.386,
+     "end": 307.186,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【門前・4秒】手停在門把上，呼吸屏住；屋內極輕的泡泡碰撞聲傳來，細得像幻聽，隨即歸於寂靜。",
+     "emotion": "懸念・預示（懸念・予兆）",
+     "start": 307.611,
+     "end": 311.611,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "……有聲音。訓練員，是你嗎？",
+     "emotion": "希望重燃・急切（希望・切迫）",
+     "start": 311.886,
+     "end": 319.545,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・3秒】門把轉動的金屬聲放大，門軸輕響；客廳的寂靜湧出來，與走廊的回聲相撞，銜接滿屋泡泡的微光。",
+     "emotion": "轉場・揭曉前（転換・明かされる直前）",
+     "start": 320.22,
+     "end": 323.22,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "第十二章・泡泡照片與倒數舞台",
+   "audio": "audio/ch12.mp3",
+   "duration": 287.347,
+   "images": [
+    "images/ch12_1.webp",
+    "images/ch12_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【客廳・5秒】門開後沒有人聲，只有滿屋泡泡輕輕碰撞的細響，薄膜在燈下閃爍；空房間的回聲把每一聲都拖長。",
+     "emotion": "空無・夢幻現實（虚無・夢のような現実）",
+     "start": 0.0,
+     "end": 5.0,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "客廳裡空無一人，只有漂浮半空的泡泡照片：牽手的、擁抱的、一起吃飯的，還有兩人私下舉行小小婚禮的那張。",
+     "emotion": "揭示・心痛（開示・胸の痛み）",
+     "start": 5.5,
+     "end": 25.305,
+     "image": "images/ch12_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……你不在這裡呀。",
+     "emotion": "落空・氣音（落胆・かすれ声）",
+     "start": 26.08,
+     "end": 31.84,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "照片裡的你笑得好溫柔。可是你不說話。",
+     "emotion": "哀傷・凝視（悲しみ・見つめる）",
+     "start": 32.54,
+     "end": 40.16,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【近景・3秒】她伸手，指尖還沒碰到，泡泡便被氣流推開；薄膜七彩光澤一晃，照片裡的笑臉歪曲又恢復。",
+     "emotion": "觸不可及・薄膜（届かない・薄膜）",
+     "start": 40.485,
+     "end": 43.485,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要躲貞德。連泡泡也不要躲，好不好？",
+     "emotion": "哀求・脆弱（懇願・脆い）",
+     "start": 43.61,
+     "end": 51.445,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "這些泡泡，是貞德想你想得受不了時，一個一個凝出來的。今晚醒來後更多了，多到貞德自己都數不清。",
+     "emotion": "對泡泡說出口、孤獨自述",
+     "start": 51.945,
+     "end": 68.777,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【外溢・4秒】窗縫與門縫傳來夜風，幾顆泡泡被帶出大宅，擦過現實的櫻樹枝，往市區方向飄去；屋內的人毫無察覺。",
+     "emotion": "暗流・無人留意預示（暗流・誰も気づかない予兆）",
+     "start": 69.002,
+     "end": 73.002,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "有些泡泡早已順著夜風飄向市區。她渾然不覺，市區的人也多半只當普通泡泡或跨年裝飾，掠過便忘。",
+     "emotion": "對比・無人留意（対比・誰も気づかない）",
+     "start": 73.502,
+     "end": 90.351,
+     "image": "images/ch12_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你在哪裡？回答貞德一下嘛。",
+     "emotion": "呼喚・回聲（呼びかけ・残響）",
+     "start": 91.026,
+     "end": 99.474,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・4秒】空客廳的回聲被遠方舞台的低音鼓點接住，泡泡碰撞聲漸變成粉絲拍手，寂靜切換成燈火輝煌的喧鬧。",
+     "emotion": "轉場・強烈對比（転換・強い対比）",
+     "start": 99.749,
+     "end": 103.749,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "城市另一端的跨年舞台上，燈火輝煌，人聲鼎沸。真正的訓練員站在中央，漸層淺紫色長髮在聚光燈下閃爍。",
+     "emotion": "現實・璀璨（現実・華やか）",
+     "start": 104.249,
+     "end": 122.345,
+     "image": "images/ch12_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "大家，聽得到嗎？最後一首了，陪我一起倒數，好不好？",
+     "emotion": "偶像・燦爛（アイドル・輝く）",
+     "start": 123.02,
+     "end": 128.742,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "群眾",
+     "zh": "好！訓練員，新年快樂！",
+     "emotion": "歡呼・熱烈（歓声・熱烈）",
+     "start": 129.217,
+     "end": 131.883,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "謝謝你們。今晚能和大家一起跨年，我真的很幸福。",
+     "emotion": "幸福・舞台（幸福・舞台）",
+     "start": 132.208,
+     "end": 136.788,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "妻子們",
+     "zh": "訓練員，麥克風拿反了啦，哈哈。",
+     "emotion": "日常打趣・親近（日常の冗談・親密）",
+     "start": 137.213,
+     "end": 139.944,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "哎？真的嗎？難怪聲音怪怪的。好了，這樣對了吧？",
+     "emotion": "慌張可愛・日常（慌てて可愛い・日常）",
+     "start": 140.344,
+     "end": 146.434,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "群眾",
+     "zh": "對了對了！再唱一次！",
+     "emotion": "起鬨・歡樂（囃す・楽しい）",
+     "start": 146.909,
+     "end": 149.181,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【舞台層次・5秒】音樂、掌聲、煙火在上空綻開，巨型螢幕倒數數字跳動；人群上方，幾顆泡泡悄悄飄過，沒人抬頭留意。",
+     "emotion": "熱鬧・無人留意（賑わい・誰も気づかない）",
+     "start": 149.331,
+     "end": 154.331,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "大家，新年快樂！新的一年，也要讓支持我的人幸福！",
+     "emotion": "宣言・沉浸（宣言・陶酔）",
+     "start": 154.506,
+     "end": 160.686,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・4秒】煙火爆響在最高點被抽走，掌聲像退潮般遠去；切回孤兒區，只剩泡泡碰撞與時鐘滴答，靜得刺耳。",
+     "emotion": "對比・空曠靜默（対比・空虚な静寂）",
+     "start": 160.886,
+     "end": 164.886,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "好安靜。這裡連跨年的聲音都傳不到。",
+     "emotion": "孤單・自語（孤独・独り言）",
+     "start": 165.061,
+     "end": 171.856,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "沒有鄰居，沒有人慶祝。只有貞德和照片。",
+     "emotion": "陳述・心碎（陳述・心が砕ける）",
+     "start": 172.306,
+     "end": 181.826,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作・3秒】她抱著私下婚禮的照片坐在冰涼地板上，衣料摩擦，泡泡在身邊一顆顆升起。",
+     "emotion": "孤絕・重複生成（孤絶・繰り返し）",
+     "start": 182.151,
+     "end": 185.151,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員說過會來的，說過不會丟下貞德的。",
+     "emotion": "念誦・自我安慰（繰り返す・自己慰め）",
+     "start": 185.326,
+     "end": 192.248,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "夢裡你說永遠不會不要貞德。現實裡，你連貞德醒了都不知道。訓練員，哪一句才是真的？",
+     "emotion": "對照片發問、混亂痛苦",
+     "start": 192.648,
+     "end": 211.463,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【時鐘・3秒】牆上時鐘指針一格格逼近午夜，滴答聲在空客廳裡異常清楚；遠方倒數聲傳不到這裡。",
+     "emotion": "逼近・孤絕（迫る・孤絶）",
+     "start": 211.738,
+     "end": 214.738,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "打電話吧。聽見她的聲音，貞德就不怕了。",
+     "emotion": "決意・顫抖（決意・震え）",
+     "start": 214.913,
+     "end": 222.748,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【手機・3秒】手指顫抖著按下背得滾瓜爛熟的號碼，按鍵聲細小急促，聽筒貼上耳朵，呼吸屏住。",
+     "emotion": "緊張・祈禱（緊張・祈り）",
+     "start": 222.973,
+     "end": 225.973,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "拜託，接電話。拜託，拜託……",
+     "emotion": "祈禱・氣音（祈り・かすれ声）",
+     "start": 226.248,
+     "end": 234.675,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【等待音・6秒】等待音一聲，又一聲，在空客廳裡規律響起；每響一次，泡泡便輕碰一下，像替她數著落空。",
+     "emotion": "等待・下沉（待つ・沈む）",
+     "start": 235.15,
+     "end": 241.15,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德醒了。貞德做了好長好長的夢。",
+     "emotion": "對無人接聽自語・哽咽（出ない電話への独り言・嗚咽）",
+     "start": 241.375,
+     "end": 251.42,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "夢裡你只愛貞德一個人，我們還結婚了。貞德想告訴你。",
+     "emotion": "傾訴・哭腔（訴える・泣き声）",
+     "start": 251.97,
+     "end": 262.675,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【提示音・4秒】等待音停下，冰冷提示音響起，隨後是無邊寂靜；手機螢幕的光映著淚，泡泡仍在窗縫外往市區飄。",
+     "emotion": "落空・冰冷（落胆・冷たい）",
+     "start": 263.0,
+     "end": 267.0,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "……沒有接。",
+     "emotion": "茫然・空洞（茫然・空虚）",
+     "start": 267.175,
+     "end": 268.845,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "也許你在忙，也許下一通就接了。只要一直打，總會接起其中一通吧？",
+     "emotion": "重撥時自言自語、希望執著",
+     "start": 269.52,
+     "end": 281.915,
+     "image": "images/ch12_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・5秒】她再次按下重撥，等待音重新響起；聲音與遠方舞台倒數的鼓點短暫重疊，隨即只剩孤兒區的空曠回聲，銜接下一章。",
+     "emotion": "執著・轉場（執着・転換）",
+     "start": 282.29,
+     "end": 287.29,
+     "image": "images/ch12_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "第十三章・五百通未接來電",
+   "audio": "audio/ch13.mp3",
+   "duration": 449.43,
+   "images": [
+    "images/ch13_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE：現實的客廳，遠景。時鐘滴答兩下；泡泡薄膜輕碰，細響一聲。之後整整三秒沒有任何聲音，連風都沒有。】",
+     "emotion": "空曠死寂",
+     "start": 0.0,
+     "end": 3.0,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "第一通電話沒有接通。貞德坐在冰涼的地板上，背靠沙發，立刻撥了第二通、第三通、第十通。",
+     "emotion": "壓抑平靜",
+     "start": 3.5,
+     "end": 19.875,
+     "image": "images/ch13_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：近景，撥號鍵的輕響；等待音「嘟——嘟——」兩聲，間隔均勻得殘忍；無人接聽，提示音短促切斷。沉默一秒，立刻再撥。】",
+     "emotion": "機械節奏",
+     "start": 20.375,
+     "end": 23.875,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你在忙嗎？",
+     "emotion": "小心翼翼",
+     "start": 24.225,
+     "end": 29.644,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德醒了。貞德做了一個好長好長的夢，現在……醒了。",
+     "emotion": "強忍哭意",
+     "start": 30.494,
+     "end": 45.434,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "夢裡你只愛貞德一個人。早上你還抱著貞德，不讓貞德離開你的視線。",
+     "emotion": "夢囈般甜蜜",
+     "start": 46.334,
+     "end": 62.206,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "我們還結婚了哦。在廣場上，好多好多人看著，你親手幫貞德戴戒指。",
+     "emotion": "哽咽",
+     "start": 63.006,
+     "end": 79.471,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：等待音三聲，第三聲拖長；貞德屏住呼吸。提示音響起，呼吸一下子洩掉。泡泡在旁邊「啵」地輕響一聲。】",
+     "emotion": "等待落空",
+     "start": 79.971,
+     "end": 83.471,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你吃飯了嗎？今晚是不是又只吃一點點？",
+     "emotion": "日常試探",
+     "start": 83.821,
+     "end": 92.855,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德還沒吃。廚房好安靜，貞德一個人……不想開火。",
+     "emotion": "自言自語",
+     "start": 93.655,
+     "end": 106.114,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，為什麼夢裡的你會哭著找貞德，現實裡卻是貞德一直找你？",
+     "emotion": "對電話留言、心碎自問",
+     "start": 107.014,
+     "end": 124.049,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "拜託，接電話好不好？只要聽見你的聲音，貞德就什麼都不怕了。",
+     "emotion": "懇求",
+     "start": 124.949,
+     "end": 138.122,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：蒙太奇。撥號、等待音、提示音、沉默——同一組聲音重複三次，每次間隔拉長；時鐘滴答漸漸浮到前景，泡泡輕碰聲越來越密。】",
+     "emotion": "時間流逝",
+     "start": 138.572,
+     "end": 142.072,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：蒙太奇推進到第一百通，離午夜還遠。窗外整整四秒死寂——孤兒區四野無人，沒有歡呼，沒有煙火照進來，市區熱鬧遠得像另一個世界。】",
+     "emotion": "孤絕",
+     "start": 142.072,
+     "end": 146.072,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：窗縫邊，泡泡一個接一個擠出去，薄膜擦過窗框的細響；夜風把它們帶遠，聲音漸弱到消失。室內只剩等待音。】",
+     "emotion": "泡泡遠行",
+     "start": 146.072,
+     "end": 149.572,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "她凝出的泡泡早已飄出孤兒區，往市區去。深夜街上人少，偶有路人瞥見，也只當是普通泡泡或跨年裝飾，掠過便忘。",
+     "emotion": "無人留意",
+     "start": 150.072,
+     "end": 167.988,
+     "image": "images/ch13_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，手機是不是放在包包裡了？還是……沒電了？",
+     "emotion": "疲憊日常",
+     "start": 168.838,
+     "end": 182.363,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "一定是沒電了。你那麼忙，忘記充電也很正常，對不對？",
+     "emotion": "自我安慰",
+     "start": 183.263,
+     "end": 195.146,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "不要想別的，不要想你是不是故意不接。想了，貞德就停不下來了。",
+     "emotion": "握著手機自言自語、不安否認",
+     "start": 195.996,
+     "end": 208.216,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：等待音兩聲，混入貞德壓抑的抽泣；她把手機貼得更緊，衣料摩擦聲清晰。提示音後，沉默四秒，比之前任何一次都長。】",
+     "emotion": "等待音變形",
+     "start": 208.716,
+     "end": 212.216,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德的喉嚨有點痛。一直說話，又沒有喝水……",
+     "emotion": "聲音發啞",
+     "start": 212.566,
+     "end": 222.016,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "等你回來，貞德給你倒水。我們坐沙發上，慢慢說夢裡的事，好不好？",
+     "emotion": "日常絮語",
+     "start": 222.866,
+     "end": 240.008,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，貞德是不是做錯了什麼？是不是貞德太沉重了，所以你才躲著貞德？",
+     "emotion": "哽咽自責",
+     "start": 240.858,
+     "end": 256.238,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "貞德可以改的。貞德少說一點，少哭一點，什麼都可以改，只要你接電話。",
+     "emotion": "哀求保證",
+     "start": 257.088,
+     "end": 271.153,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "可是貞德改不了。貞德給出了全部，就想要全部。這份愛，少一分都不行。",
+     "emotion": "對電話告白、絕望自知",
+     "start": 272.003,
+     "end": 292.058,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：時間壓縮。撥號聲越來越慢，指尖發抖碰錯鍵的雜音；等待音一聲接一聲像敲門，始終無人應門。泡泡生成聲「啵、啵」在背景不斷增加。】",
+     "emotion": "深夜蒙太奇",
+     "start": 292.558,
+     "end": 296.058,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：蒙太奇推進到第三百通，深夜。貞德聲音已啞，抽泣混進等待音；眼淚流進衣領的細微摩擦聲後，撥號聲毫不遲疑地再次響起。】",
+     "emotion": "深夜沉重",
+     "start": 296.058,
+     "end": 299.558,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員……你聽得見嗎？貞德在這裡。貞德一直都在這裡。",
+     "emotion": "氣音",
+     "start": 300.008,
+     "end": 313.49,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你以前說過的，忙完就會來看貞德。貞德記得，每一句都記得。",
+     "emotion": "日常執拗",
+     "start": 314.54,
+     "end": 330.21,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "夢裡你說，不要離開我的視線。貞德答應了。可是現在，是你不在貞德的視線裡啊。",
+     "emotion": "哭笑交雜",
+     "start": 330.91,
+     "end": 351.77,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：時鐘滴答突然清晰，一秒一下，佔滿前景；遠方城市倒數的歡呼被牆壁悶住，幾乎聽不見。貞德的呼吸跟著秒針，一下、一下。】",
+     "emotion": "最後一分鐘前",
+     "start": 352.17,
+     "end": 355.67,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "快十二點了。訓練員，今年快結束了。",
+     "emotion": "屏息祈禱",
+     "start": 356.12,
+     "end": 366.85,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "在今年結束之前，拜託……讓貞德聽見你的聲音。一次就好。",
+     "emotion": "最後懇求",
+     "start": 367.75,
+     "end": 381.222,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：23:59。第四百九十九通撥出——撥號聲、等待音一聲、兩聲，與時鐘滴答交錯成同一個節奏；貞德在心裡跟著數秒，嘴唇無聲顫動。】",
+     "emotion": "第四百九十九通",
+     "start": 381.722,
+     "end": 385.222,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "五十九分了……訓練員，拜託，拜託，拜託……",
+     "emotion": "數秒顫抖",
+     "start": 385.572,
+     "end": 399.867,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：00:00，時針分針重合的輕響。第五百通撥出。等待音響起——一聲，兩聲，三聲——每一聲之間，沉默都比上一聲更長。最後，冰冷的提示音切斷一切。】",
+     "emotion": "第五百通",
+     "start": 400.417,
+     "end": 403.917,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "新的一年開始了。孤兒區依然四野無人，沒有煙火，沒有歡呼。五百通電話，沒有一通被接起。",
+     "emotion": "死寂宣判",
+     "start": 404.417,
+     "end": 420.253,
+     "image": "images/ch13_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：整整五秒死寂。只有泡泡輕碰聲，和貞德僵住的、幾乎聽不見的呼吸。然後手機從指間滑落，砸在地板上，彈跳兩下，停住。】",
+     "emotion": "崩潰前靜默",
+     "start": 420.753,
+     "end": 425.753,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "為什麼！為什麼不接貞德的電話！",
+     "emotion": "撕心裂肺哭喊",
+     "start": 426.053,
+     "end": 432.733,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，你說過不會丟下貞德的！你說過的！你說過的啊……",
+     "emotion": "崩潰質問",
+     "start": 433.508,
+     "end": 445.343,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：哭聲在空客廳裡迴盪，撞牆後碎成回音；泡泡被哭聲震得輕輕碰撞，細響不斷。哭聲漸弱成抽搐般的嗚咽，最後只剩泡泡聲和時鐘聲，交替三秒，淡出。】",
+     "emotion": "哭聲迴盪",
+     "start": 445.918,
+     "end": 449.418,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": "第十四章・未來日期的泡泡",
+   "audio": "audio/ch14.mp3",
+   "duration": 275.15,
+   "images": [
+    "images/ch14_1.webp",
+    "images/ch14_2.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE：後台。遠處觀眾散場的嘈雜被門隔開，悶成低鳴；椅腳、衣架、器材箱的碰撞聲此起彼落，空氣裡是演出後的熱。】",
+     "emotion": "舞台餘熱",
+     "start": 0.0,
+     "end": 3.5,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "跨年演出結束後，訓練員回到後台，累得癱坐在椅子上。妻子們圍著她說笑，工作人員忙著收拾器材。",
+     "emotion": "疲憊鬆弛",
+     "start": 4.0,
+     "end": 19.59,
+     "image": "images/ch14_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "妻子",
+     "zh": "辛苦了，喝口水。你的嗓子都啞了一點。",
+     "emotion": "日常關心",
+     "start": 20.265,
+     "end": 24.009,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "謝謝……我先坐一分鐘。就一分鐘，誰都不要叫我起來。",
+     "emotion": "疲憊撒嬌",
+     "start": 24.459,
+     "end": 29.92,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "工作人員",
+     "zh": "服裝先掛這邊，麥克風給我，謝謝。大家收好就去吃宵夜。",
+     "emotion": "日常忙碌",
+     "start": 30.495,
+     "end": 34.517,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "宵夜我要吃熱的。剛才在台上，我肚子叫了兩次，你們聽見沒有？",
+     "emotion": "日常玩笑",
+     "start": 35.017,
+     "end": 41.097,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "妻子",
+     "zh": "沒聽見，只聽見粉絲喊你的名字。手機在包裡一直震，我幫你拿？",
+     "emotion": "笑著吐槽",
+     "start": 41.672,
+     "end": 47.133,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：笑聲中，手機震動聲從包裡悶悶傳出，一下、一下，停不下來。訓練員接過手機，解鎖聲輕響——然後所有背景聲像被抽走，驟然安靜。】",
+     "emotion": "震動逼近",
+     "start": 47.433,
+     "end": 50.933,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "……五百通？",
+     "emotion": "難以置信",
+     "start": 51.133,
+     "end": 52.125,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "五百通未接來電，全部是貞德……全部是她。",
+     "emotion": "心臟被攥住",
+     "start": 52.85,
+     "end": 58.301,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：指尖滑動通話記錄的細響，一頁、又一頁，全是同一個名字；訓練員的呼吸越來越急，椅子被猛地帶倒，巨響砸在地板上。】",
+     "emotion": "紅色清單",
+     "start": 58.701,
+     "end": 62.201,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德醒了……",
+     "emotion": "臉色慘白",
+     "start": 62.451,
+     "end": 63.921,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "妻子",
+     "zh": "怎麼了？誰的電話？你臉色好差。",
+     "emotion": "驚慌",
+     "start": 64.621,
+     "end": 67.751,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "純美雨的幻術本該維持兩三個月，我以為還有時間。我以為可以慢慢想辦法……",
+     "emotion": "自責急促",
+     "start": 68.301,
+     "end": 77.821,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這一週我忙著跨年演出，一次都沒有去確認。她在一年最後一夜醒來，一通一通打到最後一分鐘……我到底在做什麼？",
+     "emotion": "對妻子說出口、刺痛自責",
+     "start": 78.521,
+     "end": 92.691,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "經紀人",
+     "zh": "等一下，外套！車還沒到，你先把演出服換下來！",
+     "emotion": "挽留",
+     "start": 93.366,
+     "end": 97.12,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "來不及了。我現在就要去孤兒區，現在！",
+     "emotion": "頭也不回",
+     "start": 97.495,
+     "end": 101.015,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：高跟鞋急促敲擊走廊，越來越快；推門聲、夜風灌入，煙火燃盡的氣味裡混著遠處散場的人聲。腳步衝出會場，驟然停住。】",
+     "emotion": "奔跑開始",
+     "start": 101.24,
+     "end": 104.74,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "衝出會場，訓練員正要攔車，卻被眼前的景象驚呆了——街道上空，漂浮著無數泡泡，每個裡面都封著一張照片。",
+     "emotion": "屏息震撼",
+     "start": 105.24,
+     "end": 123.177,
+     "image": "images/ch14_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：泡泡雨的聲音層次：近處薄膜輕碰，遠處細響成片，像無聲的雪落在耳邊；偶爾一個泡泡在路燈邊「啵」地破開，照片的光一閃而逝。】",
+     "emotion": "泡泡雨",
+     "start": 123.677,
+     "end": 127.177,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "它們不是此刻才出現的。早在她還在舞台上時，泡泡已經從孤兒區一路飄進市區，深夜沒太多人留意，偶有路人也只當普通泡泡掠過。只有她，一眼就認出那是貞德的。",
+     "emotion": "早已飄至",
+     "start": 127.677,
+     "end": 153.56,
+     "image": "images/ch14_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "路人",
+     "zh": "哇，泡泡？跨年的裝飾還沒收啊。走啦，車來了。",
+     "emotion": "日常掠過",
+     "start": 154.235,
+     "end": 159.675,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這是……我和貞德。牽手的，擁抱的，一起過生日的……",
+     "emotion": "仰頭失神",
+     "start": 160.225,
+     "end": 167.39,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "二零二七年……二零三零年……二零四零年……",
+     "emotion": "讀出日期顫抖",
+     "start": 168.14,
+     "end": 173.365,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "全是未來的日期……她把往後幾十年都想好了，封進泡泡裡。別人看不見，我卻看得清清楚楚。那是她的愛。",
+     "emotion": "對泡泡說出口、沉重純粹",
+     "start": 174.065,
+     "end": 186.465,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：指尖輕觸泡泡，薄膜微微凹陷的細響；泡泡沒有破，緩緩飄高。訓練員的抽泣壓在喉嚨裡，終於漏出一聲。】",
+     "emotion": "輕觸泡泡",
+     "start": 186.865,
+     "end": 190.365,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德……對不起。這張是二零二七年的春天，你笑得好燦爛。",
+     "emotion": "哽咽道歉",
+     "start": 190.615,
+     "end": 196.94,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這一週我排練、彩排、演出，連一次確認都沒有。你醒來的時候，我在台上笑。",
+     "emotion": "自責日常細節",
+     "start": 197.64,
+     "end": 207.955,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你打了五百通。每一通都是你在黑暗裡伸出的手，我一隻都沒有握住。",
+     "emotion": "痛悔",
+     "start": 208.555,
+     "end": 216.51,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：擦淚的衣料聲後，腳步猛然爆發；高跟鞋跑掉一隻，彈落在路面，她赤著腳繼續跑，腳掌拍擊冰冷地面的聲音越來越急。】",
+     "emotion": "拔腿狂奔",
+     "start": 216.86,
+     "end": 220.36,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，等我！我馬上就到！",
+     "emotion": "邊跑邊喊",
+     "start": 220.51,
+     "end": 223.085,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這次我不會再讓你一個人了！聽見沒有，貞德——！",
+     "emotion": "喘息承諾",
+     "start": 223.46,
+     "end": 226.724,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "越接近孤兒區，街道越空，人聲越遠。到了孤兒區一帶，已經四野無人，沒有慶祝跨年的人，只有泡泡在死寂裡漂浮。",
+     "emotion": "越跑越空",
+     "start": 227.449,
+     "end": 244.618,
+     "image": "images/ch14_2.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：城市聲全退。只剩赤腳奔跑聲、喘息、和泡泡被風帶著輕碰的細響；每跑過一盞路燈，泡泡的聲音就密一層，像在為她指路。】",
+     "emotion": "死寂奔跑",
+     "start": 245.118,
+     "end": 248.618,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "門後等著我的是什麼？她現在是什麼模樣？我不知道。我只知道必須趕到，必須親口說對不起。",
+     "emotion": "奔跑中自言自語、恐懼逼近",
+     "start": 248.768,
+     "end": 257.664,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我來了。你先喝口水，我們慢慢說……我來了。",
+     "emotion": "喘息日常呼喚",
+     "start": 258.214,
+     "end": 264.198,
+     "image": "images/ch14_2.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：腳步衝上台階，石階聲急促；門把被一把抓住，金屬聲清脆。門內泡泡輕碰聲密得像雨。她的手停了一瞬——沉默一秒——然後猛地推開門。】",
+     "emotion": "大宅門前",
+     "start": 264.648,
+     "end": 268.148,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：大宅窗戶透出微弱的光，泡泡在窗內密密漂浮；訓練員衝上台階，一把推開門，門軸聲與泡泡湧出的細響同時爆開。】",
+     "emotion": "懸停收束",
+     "start": 268.148,
+     "end": 271.648,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：門軸輕響，泡泡從門縫湧出，薄膜擦過她的臉頰和髮絲，細響貼著耳邊掠過；室內死寂與泡泡聲同時湧來，畫面停在她僵住的呼吸上，淡出。】",
+     "emotion": "門開泡湧",
+     "start": 271.648,
+     "end": 275.148,
+     "image": "images/ch14_2.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": "第十五章・人偶般的笑容",
+   "audio": "audio/ch15.mp3",
+   "duration": 306.741,
+   "images": [
+    "images/ch15_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE：客廳。泡泡密密麻麻輕碰成一片細雨聲，底下是整整三秒的死寂——沒有哭聲，沒有腳步，只有泡泡不斷生成的「啵、啵」聲。】",
+     "emotion": "門內死寂",
+     "start": 0.0,
+     "end": 3.0,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "門推開的瞬間，訓練員被眼前的景象釘在了原地。客廳裡漂滿了泡泡，密密麻麻，幾乎沒有下腳的地方。",
+     "emotion": "釘在原地",
+     "start": 3.5,
+     "end": 16.146,
+     "image": "images/ch15_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：特寫推進。貞德坐在泡泡之間，空洞的眼睛沒有焦點；僵硬笑容的嘴角紋絲不動，只有雙手機械抬起、合攏，泡泡一個接一個生成。】",
+     "emotion": "人偶描寫",
+     "start": 16.646,
+     "end": 20.146,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：近景。貞德雙手機械地抬起、合攏——泡泡生成的細響，停頓一拍，再抬起、合攏。節奏精確得像鐘錶，沒有一絲變化。】",
+     "emotion": "機械生成",
+     "start": 20.146,
+     "end": 23.646,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德！",
+     "emotion": "衝過去呼喊",
+     "start": 23.921,
+     "end": 24.496,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：腳步踩碎兩個泡泡，輕響接連；膝蓋跪在地板上的悶響，雙手抓住肩膀，衣料被搖晃的摩擦聲。】",
+     "emotion": "跪地搖晃",
+     "start": 24.871,
+     "end": 28.371,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，是我，我來了！你看看我，先看看我，好不好？",
+     "emotion": "焦急日常",
+     "start": 28.646,
+     "end": 34.171,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你冷不冷？手怎麼這麼涼？我們先起來，坐沙發上，喝點熱的……",
+     "emotion": "慌亂絮語",
+     "start": 34.846,
+     "end": 41.686,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "……",
+     "emotion": "空洞無反應",
+     "start": 42.586,
+     "end": 42.776,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：沉默三秒。貞德的目光穿過訓練員，雙手依然抬起、合攏，泡泡照常生成。訓練員的呼吸在靜默裡一點點碎掉。】",
+     "emotion": "無反應靜默",
+     "start": 43.326,
+     "end": 46.326,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，你看不見我嗎？我就在你面前啊。不要像我根本不存在一樣，好不好？",
+     "emotion": "對貞德哭著說出口、恐懼",
+     "start": 46.701,
+     "end": 55.151,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，你清醒一點。你聽得見我的聲音，對不對？眨一下眼也好。",
+     "emotion": "哀求清醒",
+     "start": 56.001,
+     "end": 63.246,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：治癒魔法的柔和鳴響，像遠處的風鈴被輕輕搖動，光芒籠罩的嗡鳴持續五秒——泡泡生成聲毫無變化地穿過它，魔法聲漸弱、消失。】",
+     "emotion": "治癒魔法",
+     "start": 63.721,
+     "end": 68.721,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德。貞德。貞德……是我啊。",
+     "emotion": "一遍遍呼喚",
+     "start": 69.046,
+     "end": 72.982,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你以前最喜歡我叫你了。我叫你，你就笑。現在也笑一笑，好不好？不是這樣笑……",
+     "emotion": "日常哀求",
+     "start": 73.882,
+     "end": 84.307,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "魔法一點回應都沒有……你還在笑，泡泡還往門外溢。就像今晚早已飄到市區的那些一樣。",
+     "emotion": "施法後自言自語、石沉大海",
+     "start": 85.257,
+     "end": 94.793,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：訓練員一把抱住她，衣料與髮絲摩擦，泡泡在兩人之間被擠得輕響連連；她的哭聲終於衝出來，壓在貞德肩上，悶而顫抖。】",
+     "emotion": "崩潰抱住",
+     "start": 95.318,
+     "end": 98.818,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "對不起……對不起……是我不好。",
+     "emotion": "崩潰道歉",
+     "start": 99.143,
+     "end": 102.678,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "是我沒有接你的電話，是我讓你一個人醒來。是我太自私，只顧著舞台，沒有去看你。",
+     "emotion": "痛悔列舉",
+     "start": 103.628,
+     "end": 112.453,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "求求你，醒過來看看我。罵我也好，哭也好，不要這樣笑著不說話。",
+     "emotion": "哀求日常",
+     "start": 113.303,
+     "end": 120.978,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：泡泡生成聲忽然停了一拍。整間客廳只剩訓練員的抽泣，和一個泡泡緩緩飄過耳邊的細響。沉默兩秒。】",
+     "emotion": "動作停頓",
+     "start": 121.453,
+     "end": 124.953,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複細若遊絲",
+     "start": 125.353,
+     "end": 139.158,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "機械重複",
+     "start": 140.058,
+     "end": 153.863,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：雙手重新抬起、合攏，泡泡生成聲恢復精確節奏；一滴眼淚落在訓練員手背上，幾乎無聲。她的哭聲反而更大了。】",
+     "emotion": "眼淚與泡泡",
+     "start": 154.363,
+     "end": 157.863,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員・心聲",
+     "zh": "這不是康復，這是崩壞。她的意識還困在破碎的幻夢裡，用泡泡拚命留住夢裡的幸福。",
+     "emotion": "不是康復",
+     "start": 158.338,
+     "end": 167.646,
+     "image": "images/ch15_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我會試著愛你的。不是夢裡那種假的愛，是真的。",
+     "emotion": "耳邊承諾",
+     "start": 168.496,
+     "end": 173.371,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我會學著面對你的愛，學著接受這份沉重。一天一天，慢慢學。",
+     "emotion": "哽咽學習",
+     "start": 174.171,
+     "end": 182.456,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，你聽見了嗎？我會努力的，所以你也不要放棄，好不好？",
+     "emotion": "懇求不要放棄",
+     "start": 183.256,
+     "end": 190.509,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複不變",
+     "start": 191.384,
+     "end": 205.189,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "訓練員擦掉眼淚，站起身。孤兒區四野無人、無人問津，可泡泡今晚已經飄到了市區；若再任由更多泡泡擴散，遲早會驚動整座城市，必須先攔住它們。",
+     "emotion": "必須攔住",
+     "start": 206.189,
+     "end": 225.811,
+     "image": "images/ch15_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：結界展開——低沉的鳴響從大宅向外擴散，像巨鐘被輕敲後餘音不散；泡泡撞上結界邊緣，輕響一聲，緩緩彈回，不再外溢。】",
+     "emotion": "張開結界",
+     "start": 226.311,
+     "end": 229.811,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "先把泡泡攔在這裡。今晚飄到市區的那些……除了我，好像誰都沒留意。還好，還來得及。",
+     "emotion": "邊施法邊說",
+     "start": 230.136,
+     "end": 239.875,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：回到貞德身邊，握住冰涼的手；補給魔力緩緩注入，溫和的流動聲像溪水繞過石頭，持續不斷，與泡泡生成聲交織成兩條線。】",
+     "emotion": "補給魔力",
+     "start": 240.4,
+     "end": 243.9,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你這樣不停生成泡泡，魔力遲早會耗盡，會死的。我先保住你的命，再慢慢想辦法喚醒你。",
+     "emotion": "保命決心",
+     "start": 244.225,
+     "end": 252.95,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我不走了。今晚就坐在這裡，握著你的手。你生成一個泡泡，我就陪你一會兒。",
+     "emotion": "日常守候",
+     "start": 253.75,
+     "end": 261.462,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複微弱",
+     "start": 262.337,
+     "end": 276.142,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "窗外，新年的第一縷晨光正緩緩升起，照著滿屋的泡泡，和兩個相擁的身影。貞德沒有好起來——只是被結界攔住、被補給魔力續著命，依然人偶般重複著那句話。",
+     "emotion": "晨光未癒",
+     "start": 277.142,
+     "end": 301.159,
+     "image": "images/ch15_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：遠處鳥鳴一聲，隨即被死寂吞沒；泡泡生成聲、補給魔力的溪流聲、訓練員壓抑的呼吸，三層聲音持續五秒，緩緩淡出，不收束。】",
+     "emotion": "晨光靜默",
+     "start": 301.659,
+     "end": 306.659,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "title": "第十六章・只為貞德的演唱會",
+   "audio": "audio/ch16.mp3",
+   "duration": 281.583,
+   "images": [
+    "images/ch16_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【SE：白天的孤兒區。結界的低鳴在遠處若有若無；室內泡泡輕碰，補給魔力的溪流聲持續。窗外沒有人聲，連路過的腳步都沒有，沉默長達四秒。】",
+     "emotion": "日常靜默",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "如果可以重來，訓練員想，她絕對不會只顧著舞台。這一週她忙著排練、彩排、演出，連一次確認都沒有做。",
+     "emotion": "遺憾如刺",
+     "start": 4.5,
+     "end": 18.831,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你醒來的時候我不在，你打電話的時候我一通都沒接。五百通電話，五百次求救，我全部錯過了。",
+     "emotion": "對貞德懺悔、五百次求救",
+     "start": 19.581,
+     "end": 28.396,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "補給魔力維持著貞德的生命，結界擋住了外溢的泡泡，可是貞德的意識依然沒有回來。她每天坐在窗邊，機械地生成泡泡。",
+     "emotion": "意識未回",
+     "start": 29.246,
+     "end": 46.34,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複",
+     "start": 47.24,
+     "end": 61.045,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，喝一口水。慢慢的，我扶著杯子。",
+     "emotion": "日常照顧",
+     "start": 61.845,
+     "end": 67.243,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：杯子輕碰嘴唇，水聲細微；貞德機械地嚥下一口，雙手又抬起來生成泡泡。訓練員把杯子放下，瓷器輕響，嘆息壓得很輕。】",
+     "emotion": "餵水日常",
+     "start": 67.643,
+     "end": 71.143,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "今天天氣很好，窗簾我拉開一點。泡泡在陽光下是彩色的，你以前最喜歡看了。",
+     "emotion": "日常絮語",
+     "start": 71.443,
+     "end": 79.667,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我給你辦一場演唱會好不好？",
+     "emotion": "試探邀請",
+     "start": 80.317,
+     "end": 82.919,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "只為你一個人的演唱會。沒有其他觀眾，沒有其他妻子，只有你坐在第一排，我唱歌給你聽。",
+     "emotion": "只為一人",
+     "start": 83.569,
+     "end": 91.783,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你不是一直想要我只看著你一個人嗎？這次，我真的只看著你。",
+     "emotion": "認真承諾",
+     "start": 92.383,
+     "end": 98.985,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複不變",
+     "start": 99.785,
+     "end": 113.59,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：花園。木板與支架的輕響，燈串一盞盞接上電源的細鳴；她一個人搬椅子、試音，麥克風輕敲兩下，回音在空無一人的花園裡散開。】",
+     "emotion": "搭舞台日常",
+     "start": 114.09,
+     "end": 117.59,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "她說到做到。孤兒區依然四野無人，沒有觀眾會路過，沒有鄰居會圍觀；大宅花園裡搭起小小的舞台，紫藤花架下掛滿燈串，煙火是她親手為貞德一個人準備的。",
+     "emotion": "無人花園",
+     "start": 118.09,
+     "end": 139.526,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "來，坐這裡。椅子我擦過了，毯子蓋腿上，晚上涼。",
+     "emotion": "安置日常",
+     "start": 140.326,
+     "end": 146.48,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：螢光棒被塞進貞德手裡，塑膠輕響；她的手指機械地合攏握住，另一隻手仍緩緩生成泡泡。夜風吹過紫藤花穗，沙沙作響。】",
+     "emotion": "螢光棒",
+     "start": 146.88,
+     "end": 150.38,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "咳咳。那麼，今晚的觀眾只有一位。貞德小姐，準備好了嗎？",
+     "emotion": "開場日常",
+     "start": 150.68,
+     "end": 156.75,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：伴奏緩緩響起，鋼琴先行，弦樂輕輕墊底；音量不大，只夠填滿這座無人的花園。泡泡輕碰聲在音樂縫隙裡若隱若現。】",
+     "emotion": "音樂響起",
+     "start": 157.2,
+     "end": 160.7,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：歌聲進入伴奏。這首歌她在最大舞台面對幾萬粉絲唱過無數遍；今晚每一個字都放輕、放慢，只朝著第一排那一個人唱。】",
+     "emotion": "最認真一次",
+     "start": 160.7,
+     "end": 164.2,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "（唱）星星落下來的夜裡，我牽著你的手，不放開——",
+     "emotion": "歌唱溫柔",
+     "start": 164.5,
+     "end": 169.257,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "（唱）就算世界只剩下我們兩個，我也會唱到你聽見為止——",
+     "emotion": "歌唱哽咽",
+     "start": 169.957,
+     "end": 175.347,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：煙火升空的細嘯，停頓一拍，在夜空綻開，悶響滾過花園；第二朵、第三朵接連綻放，光落在泡泡上，細響與爆聲交錯。】",
+     "emotion": "煙火綻放",
+     "start": 175.747,
+     "end": 179.247,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：煙火一朵接一朵照亮花園；貞德手裡的螢光棒隨手輕輕晃動一下，塑膠細響幾乎被爆聲蓋過——是無意識，還是意識深處的回應，無從分辨。】",
+     "emotion": "螢光棒微動",
+     "start": 179.247,
+     "end": 182.747,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "不要奢望……她還沒有好起來。可是那一下晃動，我會記一輩子。",
+     "emotion": "壓低聲音自言自語、不敢奢望",
+     "start": 182.997,
+     "end": 189.632,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：歌聲收尾，伴奏餘音散去；腳步走下小舞台，草地沙沙，膝蓋跪在貞德面前的悶響。煙火的餘燼在遠處細響。】",
+     "emotion": "走下舞台",
+     "start": 190.082,
+     "end": 193.582,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，新年快樂。今年，我陪你一個人過。",
+     "emotion": "握手祝福",
+     "start": 193.832,
+     "end": 198.664,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "明年也陪你。後年也陪你。你不用打五百通電話，我就在這裡。",
+     "emotion": "日常承諾",
+     "start": 199.314,
+     "end": 205.618,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員・心聲",
+     "zh": "我知道她還沒有好起來，這份沉重的愛不會因為一場演唱會就變輕。她依然無法接受任何人親近我，依然需要隔離在孤兒區。可是這一次，我不再逃避。",
+     "emotion": "不逃避",
+     "start": 206.418,
+     "end": 220.675,
+     "image": "images/ch16_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我們慢慢來。",
+     "emotion": "額頭抵手背",
+     "start": 221.375,
+     "end": 223.508,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我不會再讓你一個人醒來，不會再錯過你的電話。",
+     "emotion": "不再錯過",
+     "start": 224.108,
+     "end": 227.831,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你的愛很沉重，我知道。可是我會學著接住它，一天一天，慢慢來。",
+     "emotion": "接住沉重",
+     "start": 228.431,
+     "end": 235.601,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：最後一朵煙火在頭頂綻放，爆聲後是長長的餘響，漸漸沉進夜色；泡泡在兩人身邊漂浮輕碰，結界低鳴在遠處，補給魔力的溪流聲貼著手心持續。】",
+     "emotion": "煙火與泡泡",
+     "start": 235.951,
+     "end": 239.451,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "貞德僵硬的笑容似乎柔和了一點點，也許只是煙火的光。她沒有康復，沒有醒來，依然人偶般生成泡泡，依然重複著那句話。",
+     "emotion": "未癒結尾",
+     "start": 239.951,
+     "end": 258.698,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複結尾",
+     "start": 259.598,
+     "end": 273.403,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "嗯。我在這裡，貞德。我聽見了。",
+     "emotion": "輕聲回應",
+     "start": 274.153,
+     "end": 278.111,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【SE：沉默三秒。只有泡泡生成聲、補給魔力的溪流聲，和她握著手的衣料細響。聲音不收束、不結束，緩緩淡出——像明天還會繼續一樣。】",
+     "emotion": "不收束淡出",
+     "start": 278.561,
+     "end": 281.561,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "title": "第十七章・MR日常《輪椅與櫻花林》",
+   "audio": "audio/ch17.mp3",
+   "duration": 356.711,
+   "images": [
+    "images/ch17_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・現實空曠】孤兒區白天。窗外沒有人聲、沒有車聲，只有遠處結界低鳴與室內泡泡輕碰；時鐘秒針清晰，沉默4秒後淡入。",
+     "emotion": "現實靜默",
+     "start": 0.0,
+     "end": 3.5,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "貞德依舊沒有好轉。她坐在窗邊，眼睛空空地望著前方，嘴角掛著僵硬的微笑，手指無意識地凝出泡泡，裡面全是標著未來日期的合照。",
+     "emotion": "無好轉",
+     "start": 4.0,
+     "end": 22.449,
+     "image": "images/ch17_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複",
+     "start": 23.349,
+     "end": 37.154,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】玄關門輕開又合上，鑰匙輕響；訓練員腳步穿過空走廊，回聲拉長，提袋放下，時長5秒。",
+     "emotion": "每日到訪",
+     "start": 37.654,
+     "end": 42.654,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我來了。今天也準時，沒有遲到哦。",
+     "emotion": "日常招呼",
+     "start": 42.979,
+     "end": 47.555,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你看，我把行程都推掉了。下午沒有彩排，晚上也沒有演出，今天一整天都是你的。",
+     "emotion": "自言自語式報告",
+     "start": 48.255,
+     "end": 56.745,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】補給魔力的溪流聲貼著手心響起，泡泡輕碰；訓練員呼吸放慢，衣料細響，持續4秒。",
+     "emotion": "補給魔力",
+     "start": 57.12,
+     "end": 61.12,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "先補給魔力，慢慢來。不要耗盡自己，知道嗎？",
+     "emotion": "照顧叮嚀",
+     "start": 61.395,
+     "end": 66.963,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "今天路上好安靜，孤兒區一個人都沒有。風有點涼，我帶了薄毯，待會兒給你蓋。",
+     "emotion": "絮語天氣",
+     "start": 67.663,
+     "end": 76.794,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你不回應也沒關係。我說，你聽。就當你還會點頭，好不好？",
+     "emotion": "壓抑溫柔",
+     "start": 77.494,
+     "end": 85.579,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】衣櫃打開，衣架輕碰；雪花短上衣與迷你裙布料展開，冰晶髮飾在掌心細響，時長4秒。",
+     "emotion": "日常衣",
+     "start": 86.054,
+     "end": 90.054,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "訓練員照著幻境的樣子做了那套日常衣：雪花短上衣、迷你裙、冰晶髮飾，和夢裡一模一樣。她每天親手為貞德換上，整理銀髮，扣好扣子。",
+     "emotion": "幻境日常衣",
+     "start": 90.554,
+     "end": 113.888,
+     "image": "images/ch17_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "來，手抬一下。對，就是這樣，乖。",
+     "emotion": "換衣日常",
+     "start": 114.713,
+     "end": 119.182,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "你看，是你喜歡的衣服哦。夢裡你每天穿這一套，我記得清清楚楚。",
+     "emotion": "輕聲哄",
+     "start": 119.932,
+     "end": 126.386,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "頭髮我幫你梳順。髮飾戴這邊，嗯，跟夢裡一樣好看。",
+     "emotion": "整理銀髮",
+     "start": 127.086,
+     "end": 134.563,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "人偶重複",
+     "start": 135.338,
+     "end": 149.143,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "嗯，我聽見了。我們會幸福的。",
+     "emotion": "每一次回應",
+     "start": 149.918,
+     "end": 154.089,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉場層】輪椅推近，輪子輕響；抱起時衣料摩擦，薄毯展開蓋好，扣帶輕扣，時長5秒。",
+     "emotion": "抱上輪椅",
+     "start": 154.464,
+     "end": 159.464,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "抱你上輪椅了，扶好我。毯子蓋腿上，風大，不要著涼。",
+     "emotion": "安置日常",
+     "start": 159.789,
+     "end": 167.565,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "今天去櫻花林。櫻花開了，我推你去看，慢慢推，不趕時間。",
+     "emotion": "邀請絮語",
+     "start": 168.265,
+     "end": 174.686,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【環境層・戶外空曠】輪椅碾過石板路輕響，節奏緩慢；孤兒區無人問津，只有風穿過空屋的低鳴，斜坡時腳步加重護著輪椅，持續6秒。",
+     "emotion": "石板路",
+     "start": 175.061,
+     "end": 181.061,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "斜坡了，我扶穩你。風把頭髮吹亂了，我幫你攏好。",
+     "emotion": "小心翼翼",
+     "start": 181.336,
+     "end": 187.149,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "這些你都感受不到，對不對……沒關係，我做給自己看，也做給醒來的你看。",
+     "emotion": "自言自語哽咽",
+     "start": 187.849,
+     "end": 196.744,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉場層・櫻花林】石板路聲漸遠，櫻花林風聲接續：花瓣沙沙、遠鳥一聲、泡泡穿過花枝輕碰，現實環境層淡入4秒。",
+     "emotion": "櫻花林轉場",
+     "start": 197.269,
+     "end": 201.269,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "現實裡有櫻花，幻境裡沒有——夢裡只有秋海棠、紫藤與黃玫瑰那些虛幻的花。如今真正的櫻花開滿枝頭，花瓣落在貞德的銀髮與裙襬上，她沒有抬頭，沒有眨眼。",
+     "emotion": "現實有櫻花",
+     "start": 201.769,
+     "end": 229.509,
+     "image": "images/ch17_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，你看，櫻花。真的櫻花哦，不是夢裡那種。",
+     "emotion": "指給她看",
+     "start": 230.284,
+     "end": 235.969,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "花瓣落在你臉上了，我幫你拂開。……你一點反應都沒有呢。",
+     "emotion": "拂花瓣",
+     "start": 236.619,
+     "end": 241.952,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】泡泡一個接一個升起穿過花枝，輕碰細響；封著未來婚禮合照的泡泡在櫻花間漂浮，風聲持續，時長5秒。",
+     "emotion": "泡泡穿櫻",
+     "start": 242.427,
+     "end": 247.427,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "望泡泡重複",
+     "start": 247.827,
+     "end": 261.632,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "嗯，我們會幸福的。我就在這裡，今天也在這裡。",
+     "emotion": "蹲下握手回應",
+     "start": 262.407,
+     "end": 268.765,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我現在真的每天都有時間，只看你一人。電話我隨身帶著，不會再響到第五百通才發現。",
+     "emotion": "只看一人",
+     "start": 269.415,
+     "end": 278.481,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "曬太陽，看櫻花，聽風。今天一整天的目光，都留給你。",
+     "emotion": "絮語承諾",
+     "start": 279.131,
+     "end": 286.075,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員・心聲",
+     "zh": "可是她的眼睛裡沒有我。那笑容不是對我笑的，那句話也不是說給眼前的我聽的——她完全感受不到，我真的只看她一人。",
+     "emotion": "感受不到",
+     "start": 286.875,
+     "end": 300.983,
+     "image": "images/ch17_1.webp",
+     "kind": "inner"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【靜默層】櫻花林風聲中留3秒沉默：只有泡泡輕碰與訓練員壓抑呼吸，輪椅輕輕轉向回程。",
+     "emotion": "靜默",
+     "start": 301.458,
+     "end": 304.458,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "我會每天陪你，直到你醒來那天。不管等多久我都來。",
+     "emotion": "回程承諾",
+     "start": 304.733,
+     "end": 309.8,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "春天看櫻花，夏天乘涼，秋冬也陪著你。你醒來第一眼要看見我，好不好？",
+     "emotion": "四季約定",
+     "start": 310.45,
+     "end": 318.173,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉場層】輪椅碾石板路回程，空屋風聲漸近，玄關門開合，室內時鐘聲接續，時長5秒。",
+     "emotion": "回屋轉場",
+     "start": 318.598,
+     "end": 323.598,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "到家了。日常衣換下來，睡衣穿好，被子蓋好。",
+     "emotion": "換衣蓋被",
+     "start": 323.873,
+     "end": 329.654,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】衣料輕響，被子展開；額頭輕吻一聲，泡泡仍在指尖升起，時鐘秒針持續，時長4秒。",
+     "emotion": "額頭吻",
+     "start": 330.029,
+     "end": 334.029,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "睡前重複",
+     "start": 334.429,
+     "end": 348.234,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "晚安，明天我還會來。明天也只看你一人。",
+     "emotion": "握手晚安",
+     "start": 349.009,
+     "end": 353.094,
+     "image": "images/ch17_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【不收束淡出】沉默3秒：泡泡生成聲、時鐘、結界遠鳴。聲音不結束，緩緩淡出——像明天還會繼續一樣。",
+     "emotion": "淡出",
+     "start": 353.569,
+     "end": 356.569,
+     "image": "images/ch17_1.webp",
+     "kind": "se"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "title": "第十八章・5★《每天的婚禮・全世界》",
+   "audio": "audio/ch18.mp3",
+   "duration": 429.309,
+   "images": [
+    "images/ch18_1.webp"
+   ],
+   "lines": [
+    {
+     "speaker": "SE",
+     "zh": "【環境層・幻想婚禮清晨】柔和晨鳥、窗簾輕拂、極淡泡泡泛音，夢境環境層淡入4秒；與現實空曠完全相反的溫暖底噪。",
+     "emotion": "幻想清晨",
+     "start": 0.0,
+     "end": 4.0,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "在貞德自己的幻想裡，她每天都醒在婚禮的清晨。銀髮的訓練員別著藍蝴蝶結站在床邊伸出手——今天，又是她公開嫁給訓練員的日子。",
+     "emotion": "幻想日常",
+     "start": 4.5,
+     "end": 24.293,
+     "image": "images/ch18_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "貞德，今天也要結婚哦。",
+     "emotion": "床邊伸手",
+     "start": 24.993,
+     "end": 27.949,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯！貞德早就醒了，一直在等你叫貞德起床哦。",
+     "emotion": "雀躍回應",
+     "start": 28.449,
+     "end": 38.177,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】冰雪婚紗布料展開，冰晶王冠與頭紗輕響，冰雪權杖握起的細鳴，鞋跟輕點地板，時長5秒。",
+     "emotion": "換婚紗",
+     "start": 38.352,
+     "end": 43.352,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "婚紗，穿好。王冠，戴好。權杖，拿好。訓練員，貞德好看嗎？",
+     "emotion": "轉圈確認",
+     "start": 43.552,
+     "end": 62.155,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "好看。今天的貞德，是全世界最美的新娘。",
+     "emotion": "理想投射讚美",
+     "start": 62.655,
+     "end": 68.459,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【轉場層・市區廣場】歡呼聲浪淡入，螢幕直播提示音，紫藤拱門下腳步，黃玫瑰紅毯衣料聲，聲音橋由臥室切到廣場，時長5秒。",
+     "emotion": "廣場轉場",
+     "start": 68.759,
+     "end": 73.759,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "司儀",
+     "zh": "各位來賓，今天市區廣場婚禮開始！紫藤拱門、黃玫瑰紅毯，全城直播，看新娘牽著訓練員走過來了！",
+     "emotion": "司儀開場",
+     "start": 74.009,
+     "end": 85.03,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "司儀",
+     "zh": "貞德小姐，你是否願意嫁給訓練員，一生只愛她一人？",
+     "emotion": "司儀提問",
+     "start": 85.555,
+     "end": 90.635,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "願意！貞德願意！一千次一萬次都願意！",
+     "emotion": "大聲回答",
+     "start": 91.235,
+     "end": 99.673,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "賓客",
+     "zh": "恭喜！新娘好漂亮！",
+     "emotion": "年輕賓客歡呼",
+     "start": 100.023,
+     "end": 102.113,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】戒指盒輕開，戒指滑上手指細響；掌聲與年輕賓客歡呼，香檳杯輕碰，時長4秒，笑聲為年輕女賓客群笑一款。",
+     "emotion": "戴戒指",
+     "start": 102.288,
+     "end": 106.288,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "貞德是我的妻子，唯一的妻子。我永遠只愛貞德一人。",
+     "emotion": "宣告唯一",
+     "start": 106.538,
+     "end": 112.78,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "聽見了嗎？全城都聽見了哦。訓練員只屬於貞德。",
+     "emotion": "得意確認",
+     "start": 113.33,
+     "end": 123.527,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【動作層】地圖攤開紙聲，手指點過一個個記號，筆尖畫愛心沙沙聲，時長4秒。",
+     "emotion": "攤地圖",
+     "start": 123.827,
+     "end": 127.827,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "可是還不夠哦。我們要在全世界每一處市區、每一處郊區都辦婚禮！",
+     "emotion": "興奮宣言",
+     "start": 128.027,
+     "end": 139.899,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "每個城市、每條街道、每個小鎮，都要看著貞德嫁給訓練員，都要知道訓練員只屬於貞德！",
+     "emotion": "執著宣言",
+     "start": 140.274,
+     "end": 156.21,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "好，一處一處去。貞德想去哪裡，我們就去哪裡結婚。",
+     "emotion": "從不拒絕",
+     "start": 156.585,
+     "end": 162.885,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "巡禮開始了哦！今天熱鬧的市區，明天安靜的郊區小鎮。海邊、山裡、雪國、花開原野，一處接一處，全部都要結婚！",
+     "emotion": "巡禮宣言",
+     "start": 163.385,
+     "end": 190.447,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "幻想裡的婚禮巡禮開始了：今天熱鬧的市區，明天安靜的郊區小鎮。海邊城市、山裡村莊、雪國小鎮、花開原野，一處接一處。",
+     "emotion": "巡禮開始",
+     "start": 191.122,
+     "end": 211.81,
+     "image": "images/ch18_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "郊區也辦哦。沒有廣場直播也沒關係，有草地、花拱門，還有村民看著就夠了。",
+     "emotion": "郊區婚禮",
+     "start": 212.51,
+     "end": 227.433,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "村民",
+     "zh": "新娘來了！大家快看，訓練員牽著貞德呢！",
+     "emotion": "村民圍觀",
+     "start": 227.858,
+     "end": 231.826,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "哪怕只有十個人看著，也要讓他們知道：訓練員是貞德的，誰也不許搶。",
+     "emotion": "宣示主權",
+     "start": 232.201,
+     "end": 243.956,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "司儀",
+     "zh": "貞德小姐，你是否願意——",
+     "emotion": "司儀再問",
+     "start": 244.456,
+     "end": 247.061,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "願意願意！每天都願意！快點戴戒指啦。",
+     "emotion": "搶答撒嬌",
+     "start": 247.561,
+     "end": 256.478,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】戒指串在胸前叮叮噹噹輕響，貞德轉圈婚紗布料聲，年輕少女輕笑一款，時長4秒。",
+     "emotion": "戒指串",
+     "start": 256.653,
+     "end": 260.653,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你看，每天的戒指貞德都串起來了。叮叮噹噹，全是幸福的聲音哦。",
+     "emotion": "炫耀戒指",
+     "start": 260.853,
+     "end": 273.259,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "我只愛貞德一人，永遠。沒有其他妻子，沒有舞台，也沒有無人接聽的電話。",
+     "emotion": "完美宣誓",
+     "start": 273.759,
+     "end": 281.739,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯！這樣就對了。訓練員每天準時站在床邊，只看著貞德。",
+     "emotion": "滿足確認",
+     "start": 282.289,
+     "end": 295.398,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【前景層】婚禮結束泡泡升起封存畫面：廣場、草地、海邊、雪國泡泡輕碰成串，慶典遠聲淡入，時長5秒。",
+     "emotion": "泡泡封存",
+     "start": 295.573,
+     "end": 300.573,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "你看，全世界都知道我們結婚了。泡泡上都標著地點和日期哦。",
+     "emotion": "捧泡泡轉圈",
+     "start": 300.773,
+     "end": 311.824,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "還有很多很多，我們要一直結婚下去哦。地圖上還沒畫愛心的地方，全部都要去。",
+     "emotion": "孩子氣笑",
+     "start": 312.224,
+     "end": 326.496,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・幻想切現實】慶典歡呼與泡泡聲被一聲關門切斷，瞬間落入現實靜默：時鐘秒針、櫻花林遠風、輪椅輕響，沉默3秒。",
+     "emotion": "切現實",
+     "start": 326.746,
+     "end": 330.246,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "而幻想之外，現實的貞德坐在輪椅上，眼睛空空地望著前方，無意識地凝出泡泡。她聽不見櫻花林的風，也感受不到訓練員握著她的手。",
+     "emotion": "現實對照",
+     "start": 330.746,
+     "end": 348.853,
+     "image": "images/ch18_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "訓練員",
+     "zh": "貞德，我在這裡。今天也只看你一人，你感受得到嗎……",
+     "emotion": "現實低語",
+     "start": 349.603,
+     "end": 354.862,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "現實重複",
+     "start": 355.712,
+     "end": 369.517,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【聲音橋・現實回幻想】時鐘聲淡出，夕陽紅毯慶典遠聲與泡泡泛音緩緩接續，夢境環境層回歸，時長4秒。",
+     "emotion": "回幻想",
+     "start": 370.017,
+     "end": 374.017,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    },
+    {
+     "speaker": "旁白",
+     "zh": "幻想裡，今天的婚禮又到尾聲。貞德挽著訓練員站在夕陽下的紅毯盡頭，望著滿天泡泡，幸福地笑了。",
+     "emotion": "夕陽尾聲",
+     "start": 374.517,
+     "end": 391.803,
+     "image": "images/ch18_1.webp",
+     "kind": "narration"
+    },
+    {
+     "speaker": "幻境中的訓練員",
+     "zh": "今天也辛苦了，貞德。明天，我們再結婚。",
+     "emotion": "幻想晚安",
+     "start": 392.553,
+     "end": 398.667,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "貞德",
+     "zh": "嗯，明天也結婚，後天也結婚。訓練員，我們會幸福的。貞德永遠愛你。",
+     "emotion": "結尾重複句",
+     "start": 399.517,
+     "end": 425.337,
+     "image": "images/ch18_1.webp",
+     "kind": "dialogue"
+    },
+    {
+     "speaker": "SE",
+     "zh": "【不收束淡出】滿天泡泡輕碰，慶典遠聲漸遠，夢境環境層不結束緩緩淡出；最後一秒只剩泡泡聲，與現實時鐘重疊一瞬。",
+     "emotion": "淡出",
+     "start": 425.837,
+     "end": 429.337,
+     "image": "images/ch18_1.webp",
+     "kind": "se"
+    }
+   ]
+  }
+ ],
+ "total_duration": 7055.586
+}
