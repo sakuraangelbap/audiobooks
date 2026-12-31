@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>有聲書</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,"Noto Sans TC",sans-serif;background:#17121c;color:#f5eef7}
+a{color:inherit}button{font:inherit;cursor:pointer}
+#home{max-width:720px;margin:auto;padding:24px 16px 48px}
+#home h1{font-size:28px;margin:12px 0 20px}
+.book{display:flex;gap:16px;background:#241a30;border-radius:16px;padding:16px;text-decoration:none}
+.book img{width:96px;height:128px;object-fit:cover;border-radius:10px}
+.book h2{font-size:20px;margin-bottom:6px}.book p{color:#cbb8d6;font-size:14px;line-height:1.6}
+#reader{display:none;position:fixed;inset:0;background:#000;overflow:hidden}
+#bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(24px) brightness(.55);transform:scale(1.15)}
+#stage{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#topbar{position:absolute;top:0;left:0;right:0;padding:10px 14px;display:flex;gap:10px;align-items:center;background:linear-gradient(rgba(20,12,28,.45),transparent);font-size:15px}
+#topbar button,#controls button{background:rgba(30,20,42,.42);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;backdrop-filter:blur(4px)}
+#dlg{position:absolute;left:12px;right:12px;bottom:86px;padding:14px 16px;border-radius:14px;background:linear-gradient(rgba(24,14,34,.42),rgba(24,14,34,.30));backdrop-filter:blur(3px);text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.8);min-height:96px}
+#speaker{font-weight:700;color:#ffd9ec;margin-bottom:6px}
+#dlg.narration #speaker{color:#bfe3ff}#dlg.inner #speaker{color:#ffe9a8}#dlg.se #speaker{color:#b8f0c8}
+#text{font-size:18px;line-height:1.65}
+#controls{position:absolute;left:0;right:0;bottom:0;padding:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:linear-gradient(transparent,rgba(20,12,28,.5))}
+#seek{flex:1;min-width:90px} #time{font-size:13px;text-shadow:0 1px 2px #000}
+#showBtn{display:none;position:absolute;right:14px;bottom:18px;background:rgba(30,20,42,.42);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px}
+#toc{display:none;position:fixed;inset:0;background:#17121c;overflow:auto;padding:20px 16px 48px;z-index:5}
+#toc h2{margin-bottom:14px}.chap{display:flex;justify-content:space-between;width:100%;text-align:left;background:#241a30;color:#fff;border:0;border-radius:12px;padding:14px;margin-bottom:8px}
+.attrib{margin-top:28px;font-size:12px;color:#9d8bab;line-height:1.8}.attrib a{color:#c9a8e0}
+</style></head><body>
+<div id="home"><h1>📚 有聲書</h1><div id="books"></div>
+<div class="attrib">音效來源 Freesound，CC0 及 CC BY：走廊奔跑 klankbeeld（CC BY 4.0）、強風 alanmckinney（CC BY 3.0）、心跳 shapingwaves（CC BY 4.0）、哭聲 FreyaMaluk（CC BY 3.0）。</div></div>
+<div id="toc"><h2 id="tocTitle"></h2><div id="chapList"></div><button class="chap" onclick="closeToc()">← 返回首頁</button></div>
+<div id="reader">
+<div id="bg"></div><img id="stage" alt="">
+<div id="topbar"><button onclick="openToc()">☰ 目錄</button><span id="chapTitle"></span></div>
+<div id="dlg"><div id="speaker"></div><div id="text"></div></div>
+<div id="controls">
+<button id="playBtn" onclick="togglePlay()">⏸</button>
+<button onclick="stepLine(-1)">⏮ 上一句</button>
+<button onclick="stepLine(1)">下一句 ⏭</button>
+<input id="seek" type="range" min="0" max="1000" value="0">
+<span id="time">0:00</span>
+<button id="speedBtn" onclick="cycleSpeed()">1×</button>
+<button id="autoBtn" onclick="toggleAuto()">自動下一章：開</button>
+<button onclick="hideUI()">隱藏對白</button>
+</div>
+<button id="showBtn" onclick="showUI()">顯示對白</button>
+<audio id="audio" preload="auto"></audio>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let book=null,slug='',chapIdx=0,lineIdx=-1,autoNext=localStorage.getItem('ab_auto')!=='0';
+const speeds=[0.9,1,1.15,1.3];let speedIdx=1;
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+async function init(){
+ const idx=await(await fetch('books/index.json')).json();
+ $('books').innerHTML=idx.books.map(b=>`<a class="book" href="#" onclick="openBook('${b.slug}');return false"><img src="${b.cover}"><div><h2>${b.title}</h2><p>${b.subtitle}<br>${b.chapters} 章・約 ${Math.round(b.duration/60)} 分鐘</p></div></a>`).join('');
+ const q=new URLSearchParams(location.search).get('book');
+ if(q) openBook(q);
+}
+async function openBook(s){
+ slug=s;book=await(await fetch(`books/${s}/manifest.json`)).json();
+ const saved=JSON.parse(localStorage.getItem('ab_'+s)||'{"chap":0,"line":0}');
+ openToc(saved);
+}
+function openToc(saved){
+ $('reader').style.display='none';$('home').style.display='none';$('toc').style.display='block';
+ $('tocTitle').textContent=book.title;
+ const prog=JSON.parse(localStorage.getItem('ab_'+slug)||'{"chap":0,"line":0}');
+ $('chapList').innerHTML=book.chapters.map((c,i)=>`<button class="chap" onclick="playChapter(${i},${i===prog.chap?prog.line:0})"><span>${i===prog.chap?'▶ 繼續 ':''}第${c.id}章 ${c.title}</span><span>${fmt(c.duration)}</span></button>`).join('');
+}
+function closeToc(){$('toc').style.display='none';$('home').style.display='block';$('audio').pause()}
+function playChapter(i,line=0){
+ chapIdx=i;const c=book.chapters[i];
+ $('toc').style.display='none';$('home').style.display='none';$('reader').style.display='block';showUI();
+ $('chapTitle').textContent=`第${c.id}章 ${c.title}`;
+ const a=$('audio');a.src=`books/${slug}/${c.audio}`;a.playbackRate=speeds[speedIdx];
+ lineIdx=-1;
+ a.onloadedmetadata=()=>{if(line>0&&c.lines[line])a.currentTime=c.lines[line].start+0.01;a.play()};
+ a.ontimeupdate=onTime;
+ a.onended=()=>{if(autoNext&&chapIdx<book.chapters.length-1)playChapter(chapIdx+1,0)};
+ $('playBtn').textContent='⏸';updateAutoBtn();
+}
+function onTime(){
+ const a=$('audio'),c=book.chapters[chapIdx],t=a.currentTime;
+ $('seek').value=c.duration?t/c.duration*1000:0;
+ $('time').textContent=fmt(t)+' / '+fmt(c.duration);
+ let li=c.lines.findIndex(l=>t>=l.start&&t<l.end);
+ if(li<0)li=c.lines.reduce((acc,l,i)=>t>=l.start?i:acc,0);
+ if(li!==lineIdx&&c.lines[li]){lineIdx=li;showLine(c.lines[li]);
+  localStorage.setItem('ab_'+slug,JSON.stringify({chap:chapIdx,line:li}));}
+}
+function showLine(l){
+ $('speaker').textContent=l.speaker==='SE'?'音效':l.speaker;
+ $('text').textContent=l.zh;
+ $('dlg').className=l.kind==='narration'?'narration':l.kind==='inner'?'inner':l.kind==='se'?'se':'';
+ const src=`books/${slug}/${l.image}`;
+ if($('stage').dataset.src!==src){$('stage').dataset.src=src;$('stage').src=src;$('bg').style.backgroundImage=`url(${src})`}
+}
+function togglePlay(){const a=$('audio');if(a.paused){a.play();$('playBtn').textContent='⏸'}else{a.pause();$('playBtn').textContent='▶'}}
+function stepLine(d){const c=book.chapters[chapIdx];const n=Math.min(c.lines.length-1,Math.max(0,lineIdx+d));$('audio').currentTime=c.lines[n].start+0.01;$('audio').play();$('playBtn').textContent='⏸'}
+$('seek').addEventListener('input',e=>{const c=book.chapters[chapIdx];$('audio').currentTime=e.target.value/1000*c.duration});
+function cycleSpeed(){speedIdx=(speedIdx+1)%speeds.length;$('audio').playbackRate=speeds[speedIdx];$('speedBtn').textContent=speeds[speedIdx]+'×'}
+function toggleAuto(){autoNext=!autoNext;localStorage.setItem('ab_auto',autoNext?'1':'0');updateAutoBtn()}
+function updateAutoBtn(){$('autoBtn').textContent='自動下一章：'+(autoNext?'開':'關')}
+function hideUI(){$('dlg').style.display='none';$('controls').style.display='none';$('topbar').style.display='none';$('showBtn').style.display='block'}
+function showUI(){$('dlg').style.display='block';$('controls').style.display='flex';$('topbar').style.display='flex';$('showBtn').style.display='none'}
+$('stage').addEventListener('click',()=>{$('dlg').style.display==='none'?showUI():hideUI()});
+init();
+</script></body></html>
