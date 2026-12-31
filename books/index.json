@@ -7,6 +7,14 @@
    "cover": "books/amour-flame-bride/images/portrait_daily.webp",
    "chapters": 16,
    "duration": 3212.697
+  },
+  {
+   "slug": "jeanne-first-orphan",
+   "title": "第一個孤兒",
+   "subtitle": "貞德・黛德金梅森 活動故事 有聲書",
+   "cover": "books/jeanne-first-orphan/images/portrait_original.webp",
+   "chapters": 16,
+   "duration": 3546.791
   }
  ]
 }
