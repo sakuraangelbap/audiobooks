@@ -14,7 +14,7 @@
    "subtitle": "9061 貞德・黛德金梅森 有聲書",
    "cover": "books/jeanne-first-orphan/images/portrait_original.webp",
    "chapters": 16,
-   "duration": 3310.779
+   "duration": 3703.342
   },
   {
    "slug": "jeanne-dream",
@@ -23,6 +23,14 @@
    "cover": "books/jeanne-dream/images/portrait_original.webp",
    "chapters": 18,
    "duration": 7055.586
+  },
+  {
+   "slug": "jeanne-destruction",
+   "title": "貞德的破滅櫻花婚禮",
+   "subtitle": "9067 貞德・黛德金梅森（破滅）MR 有聲書",
+   "cover": "books/jeanne-destruction/images/portrait_original.webp",
+   "chapters": 20,
+   "duration": 8173.038
   }
  ]
 }
