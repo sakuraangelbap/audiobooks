@@ -22,7 +22,7 @@
    "id": 1,
    "title": "漩渦洞口的尋人者",
    "audio": "audio/ch01.mp3",
-   "duration": 280.88,
+   "duration": 295.183,
    "images": [
     "images/ch01_1.webp"
    ],
@@ -31,253 +31,253 @@
      "speaker": "SE",
      "zh": "荒野山林的冷風穿過樹梢，磨破的鞋底踩碎枯枝，水藍旗布在背後輕輕拍打",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.63,
-     "image": "images/ch01_1.webp"
+     "start": 0.0,
+     "end": 5.37,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "花之國的第一公主貞德・黛德金梅森，本應在花海與祝福中長大，卻在父母被處刑那天人生崩塌。她被剝去尊嚴，跌進貧民窟的泥濘，靠撿拾殘羹、躲避拳腳活下去；銀色長髮沾滿灰塵，藍色眼睛卻始終不肯熄滅。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 5.97,
-     "end": 38.958,
-     "image": "images/ch01_1.webp"
+     "start": 5.645,
+     "end": 38.569,
+     "image": "images/ch01_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "鞋底都磨破了……沒關係，還能走。爸爸一定在前面等我。",
      "emotion": "疲憊自語",
-     "kind": "dialogue",
-     "start": 39.538,
-     "end": 57.566,
-     "image": "images/ch01_1.webp"
+     "start": 39.059,
+     "end": 54.899,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "衣角被荊棘撕了也沒關係。只要找到爸爸，這些都不算什麼。",
      "emotion": "忍痛堅持",
-     "kind": "dialogue",
-     "start": 57.836,
-     "end": 66.796,
-     "image": "images/ch01_1.webp"
+     "start": 55.279,
+     "end": 66.604,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "將她從泥濘中拉起來的，是黑騎士。她喚他爸爸，把全部依賴、感激與愛都綁在那一個人身上；只要爸爸在身邊，她就能握緊水之魔法的旗幟站起來。對貞德而言，爸爸不是稱呼，而是活下去的全部理由。",
      "emotion": "溫柔而執著",
-     "kind": "narration",
-     "start": 67.226,
-     "end": 90.743,
-     "image": "images/ch01_1.webp"
+     "start": 67.079,
+     "end": 94.494,
+     "image": "images/ch01_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德・心聲",
      "zh": "有人說他去了遠方，有人說他再也不會回來——我一句都不信。",
      "emotion": "堅定思念",
-     "kind": "inner",
-     "start": 91.323,
-     "end": 102.013,
-     "image": "images/ch01_1.webp"
+     "start": 95.044,
+     "end": 109.445,
+     "image": "images/ch01_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸，你到底去哪了？等我，我一定把你找回來。",
      "emotion": "思念呼喚",
-     "kind": "dialogue",
-     "start": 103.073,
-     "end": 111.869,
-     "image": "images/ch01_1.webp"
+     "start": 109.835,
+     "end": 122.785,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "夜裡密林的蟲鳴，少女抱著旗幟蜷在樹下，衣料與落葉輕輕摩擦",
      "emotion": "音效",
-     "kind": "se",
-     "start": 112.129,
-     "end": 116.649,
-     "image": "images/ch01_1.webp"
+     "start": 122.985,
+     "end": 127.635,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……別走……回頭看我一眼就好……",
      "emotion": "夢中呢喃",
-     "kind": "dialogue",
-     "start": 116.989,
-     "end": 127.433,
-     "image": "images/ch01_1.webp"
+     "start": 127.775,
+     "end": 138.047,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不行，不能再睡了！慢一步，爸爸的身影就會消失在霧裡！",
      "emotion": "驚醒急切",
-     "kind": "dialogue",
-     "start": 128.053,
-     "end": 134.613,
-     "image": "images/ch01_1.webp"
+     "start": 138.427,
+     "end": 149.488,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "山壁下碎石滾落，洞口落葉與塵土被無形氣流牽引，緩緩旋轉",
      "emotion": "音效",
-     "kind": "se",
-     "start": 134.873,
-     "end": 139.083,
-     "image": "images/ch01_1.webp"
+     "start": 149.688,
+     "end": 154.148,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "這洞口……光怎麼會這樣轉？落葉全被吸過去了……",
      "emotion": "警戒疑惑",
-     "kind": "dialogue",
-     "start": 139.423,
-     "end": 150.21,
-     "image": "images/ch01_1.webp"
+     "start": 154.288,
+     "end": 164.165,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德・心聲",
      "zh": "洞裡那個感覺……像爸爸披風掠過時留下的溫度，又像有人在黑暗裡喚我的名字。",
      "emotion": "思念動搖",
-     "kind": "inner",
-     "start": 150.83,
-     "end": 169.065,
-     "image": "images/ch01_1.webp"
+     "start": 164.605,
+     "end": 180.671,
+     "image": "images/ch01_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……？是你嗎？心跳得好快，掌心全是汗……",
      "emotion": "顫聲試探",
-     "kind": "dialogue",
-     "start": 169.585,
-     "end": 183.903,
-     "image": "images/ch01_1.webp"
+     "start": 181.101,
+     "end": 193.058,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "洞內不自然的光發出低沉嗡鳴，銀色長髮與衣袖被氣流一縷縷牽向洞內",
      "emotion": "音效",
-     "kind": "se",
-     "start": 184.163,
-     "end": 188.853,
-     "image": "images/ch01_1.webp"
+     "start": 193.298,
+     "end": 198.318,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "等一下……頭髮都被拉過去了。可是那個感覺，真的好像爸爸……",
      "emotion": "呼吸紊亂",
-     "kind": "dialogue",
-     "start": 189.193,
-     "end": 205.323,
-     "image": "images/ch01_1.webp"
+     "start": 198.458,
+     "end": 212.592,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "就看一眼。哪怕是陷阱，我也要看清光的盡頭有什麼。",
      "emotion": "咬唇決意",
-     "kind": "dialogue",
-     "start": 205.943,
-     "end": 214.477,
-     "image": "images/ch01_1.webp"
+     "start": 212.972,
+     "end": 223.084,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "漩渦猛地張開，強風呼嘯著捲起塵土與落葉",
      "emotion": "音效",
-     "kind": "se",
-     "start": 214.737,
-     "end": 220.107,
-     "image": "images/ch01_1.webp"
+     "start": 223.284,
+     "end": 228.964,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "呀啊——！放開我！旗幟……我的旗幟！",
      "emotion": "驚呼",
-     "kind": "dialogue",
-     "start": 220.447,
-     "end": 225.58,
-     "image": "images/ch01_1.webp"
+     "start": 229.104,
+     "end": 238.106,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "抓岩壁……快抓住！",
      "emotion": "慌亂掙扎",
-     "kind": "dialogue",
-     "start": 225.98,
-     "end": 229.759,
-     "image": "images/ch01_1.webp"
+     "start": 238.486,
+     "end": 243.169,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "指尖刮過岩壁，碎石崩落，衣袖被吸力拉扯作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 230.019,
-     "end": 234.579,
-     "image": "images/ch01_1.webp"
+     "start": 243.409,
+     "end": 248.269,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "抓不住……只刮下一把碎石！爸爸——！",
      "emotion": "絕望呼喊",
-     "kind": "dialogue",
-     "start": 234.919,
-     "end": 239.862,
-     "image": "images/ch01_1.webp"
+     "start": 248.409,
+     "end": 256.234,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不行……我還沒找到爸爸，不能就這樣消失！",
      "emotion": "不甘堅持",
-     "kind": "dialogue",
-     "start": 240.262,
-     "end": 247.343,
-     "image": "images/ch01_1.webp"
+     "start": 256.664,
+     "end": 265.357,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "旋轉的風聲吞沒呼喊，水藍色魔法光芒如薄冰般碎裂",
      "emotion": "音效",
-     "kind": "se",
-     "start": 247.603,
-     "end": 251.593,
-     "image": "images/ch01_1.webp"
+     "start": 265.597,
+     "end": 269.917,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "抱緊……只要抱緊旗幟，就不能昏過去……",
      "emotion": "死命抱緊",
-     "kind": "dialogue",
-     "start": 251.933,
-     "end": 262.199,
-     "image": "images/ch01_1.webp"
+     "start": 270.057,
+     "end": 278.718,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸的背影……我還沒有追上你啊……",
      "emotion": "墜落中思念",
-     "kind": "dialogue",
-     "start": 262.819,
-     "end": 267.906,
-     "image": "images/ch01_1.webp"
+     "start": 279.098,
+     "end": 284.57,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不能睡……絕對不能睡……",
      "emotion": "強撐意識",
-     "kind": "dialogue",
-     "start": 268.526,
-     "end": 275.43,
-     "image": "images/ch01_1.webp"
+     "start": 284.95,
+     "end": 290.23,
+     "image": "images/ch01_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "強光的嗡鳴與墜落的風聲交疊，天地翻轉般漸漸遠去",
      "emotion": "音效",
-     "kind": "se",
-     "start": 275.69,
-     "end": 280.11,
-     "image": "images/ch01_1.webp"
+     "start": 290.47,
+     "end": 295.15,
+     "image": "images/ch01_1.webp",
+     "kind": "se"
     }
    ]
   },
@@ -285,7 +285,7 @@
    "id": 2,
    "title": "石灘上的瀕死孤兒",
    "audio": "audio/ch02.mp3",
-   "duration": 194.471,
+   "duration": 195.099,
    "images": [
     "images/ch02_1.webp"
    ],
@@ -294,253 +294,253 @@
      "speaker": "SE",
      "zh": "冰冷海風掠過櫻境石灘，海浪拍打礁石，水花濺在濕冷砂石上",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.65,
-     "image": "images/ch02_1.webp"
+     "start": 0.0,
+     "end": 5.385,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "漩渦的盡頭沒有爸爸，只有冰冷的石灘與刺骨海風。貞德重重摔在礁石之間，旗幟脫手滾到一旁，銀色長髮被海水打濕、黏在蒼白臉頰上。她想撐起身體，手臂卻軟得使不上力，視野一點點暗下去；墜落震傷內臟，礁石劃開的傷口不斷滲血，每次呼吸都牽扯劇痛，連呼喚爸爸的聲音都發不出來。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 5.99,
-     "end": 45.88,
-     "image": "images/ch02_1.webp"
+     "start": 5.66,
+     "end": 45.56,
+     "image": "images/ch02_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "唔……",
      "emotion": "痛苦呻吟",
-     "kind": "dialogue",
-     "start": 46.46,
-     "end": 47.909,
-     "image": "images/ch02_1.webp"
+     "start": 46.05,
+     "end": 46.495,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "巡視海岸的腳步踩過濕砂石，忽然停住，衣襬被海風吹起",
      "emotion": "音效",
-     "kind": "se",
-     "start": 48.169,
-     "end": 51.969,
-     "image": "images/ch02_1.webp"
+     "start": 46.735,
+     "end": 50.72,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "巡到這段海岸……礁石那邊，怎麼有水藍色的光？",
      "emotion": "疑惑留意",
-     "kind": "dialogue",
-     "start": 52.309,
-     "end": 58.813,
-     "image": "images/ch02_1.webp"
+     "start": 50.86,
+     "end": 56.396,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "有人倒在那裡？喂，聽得到我說話嗎？",
      "emotion": "發現後急切",
-     "kind": "dialogue",
-     "start": 59.083,
-     "end": 61.96,
-     "image": "images/ch02_1.webp"
+     "start": 56.776,
+     "end": 60.467,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員蹲下身，濕衣料與砂石輕響，指尖小心探向少女的呼吸",
      "emotion": "音效",
-     "kind": "se",
-     "start": 62.22,
-     "end": 66.36,
-     "image": "images/ch02_1.webp"
+     "start": 60.667,
+     "end": 64.932,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "還有氣……撐住，我帶你回去。",
      "emotion": "低聲安撫",
-     "kind": "dialogue",
-     "start": 66.7,
-     "end": 70.373,
-     "image": "images/ch02_1.webp"
+     "start": 65.072,
+     "end": 68.73,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "好輕……身體冷得像冰。胸口還在動，太好了，還活著。",
      "emotion": "心驚擔憂",
-     "kind": "dialogue",
-     "start": 70.643,
-     "end": 76.08,
-     "image": "images/ch02_1.webp"
+     "start": 69.11,
+     "end": 76.129,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "抱起少女時濕衣料摩擦，順手拾起旗幟，急促腳步離開石灘",
      "emotion": "音效",
-     "kind": "se",
-     "start": 76.34,
-     "end": 80.53,
-     "image": "images/ch02_1.webp"
+     "start": 76.369,
+     "end": 80.734,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "嗯……",
      "emotion": "昏迷呻吟",
-     "kind": "dialogue",
-     "start": 80.87,
-     "end": 82.277,
-     "image": "images/ch02_1.webp"
+     "start": 80.874,
+     "end": 81.237,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "抓著我的衣襟沒關係，別鬆手。我們快回新家了。",
      "emotion": "邊走邊哄",
-     "kind": "dialogue",
-     "start": 82.897,
-     "end": 87.775,
-     "image": "images/ch02_1.webp"
+     "start": 81.617,
+     "end": 87.067,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "回家的路不短，我一步都不敢停。這樣的傷勢，她究竟是從哪裡來的？",
      "emotion": "焦急困惑",
-     "kind": "inner",
-     "start": 88.205,
-     "end": 94.611,
-     "image": "images/ch02_1.webp"
+     "start": 87.467,
+     "end": 95.672,
+     "image": "images/ch02_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "新家的門被推開，腳步踏進屋內，床墊輕輕下陷",
      "emotion": "音效",
-     "kind": "se",
-     "start": 94.871,
-     "end": 99.021,
-     "image": "images/ch02_1.webp"
+     "start": 95.922,
+     "end": 100.11,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "輕一點……好，躺好。清水、毛巾、藥……先拿這些。",
      "emotion": "小心安置",
-     "kind": "dialogue",
-     "start": 99.361,
-     "end": 105.744,
-     "image": "images/ch02_1.webp"
+     "start": 100.25,
+     "end": 106.884,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "水盆裡的水輕晃，毛巾被擰乾，水滴落回盆中",
      "emotion": "音效",
-     "kind": "se",
-     "start": 106.004,
-     "end": 110.514,
-     "image": "images/ch02_1.webp"
+     "start": 107.124,
+     "end": 111.632,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "砂石和血先清掉。我動作很輕，忍一下，好嗎？",
      "emotion": "溫柔處理傷口",
-     "kind": "dialogue",
-     "start": 110.854,
-     "end": 115.315,
-     "image": "images/ch02_1.webp"
+     "start": 111.772,
+     "end": 116.988,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "外傷可以包紮，內傷卻不是普通藥物能應付的。貞德的呼吸越來越弱，體溫低得嚇人；訓練員握住她冰冷的手，藍色眼睛裡滿是凝重，知道再拖下去，這條命恐怕救不回來。",
      "emotion": "凝重敘述",
-     "kind": "narration",
-     "start": 115.745,
-     "end": 144.435,
-     "image": "images/ch02_1.webp"
+     "start": 117.463,
+     "end": 145.625,
+     "image": "images/ch02_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "訓練員",
      "zh": "不行，呼吸越來越弱了……普通藥根本壓不住。",
      "emotion": "焦急判斷",
-     "kind": "dialogue",
-     "start": 145.015,
-     "end": 149.587,
-     "image": "images/ch02_1.webp"
+     "start": 146.115,
+     "end": 151.48,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "脈搏好弱，體溫也低得嚇人……再拖下去，真的會救不回來。",
      "emotion": "凝重擔憂",
-     "kind": "inner",
-     "start": 150.017,
-     "end": 157.959,
-     "image": "images/ch02_1.webp"
+     "start": 151.92,
+     "end": 158.14,
+     "image": "images/ch02_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "不管你是誰，先活下來再說。",
      "emotion": "輕聲決意",
-     "kind": "dialogue",
-     "start": 158.479,
-     "end": 162.247,
-     "image": "images/ch02_1.webp"
+     "start": 158.57,
+     "end": 162.666,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "被子輕輕蓋好，旗幟靠上床邊時木柄輕碰牆面",
      "emotion": "音效",
-     "kind": "se",
-     "start": 162.507,
-     "end": 166.577,
-     "image": "images/ch02_1.webp"
+     "start": 162.866,
+     "end": 166.939,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "旗就靠在床邊，你醒來第一眼就能看到，別怕。",
      "emotion": "安撫昏迷少女",
-     "kind": "dialogue",
-     "start": 166.917,
-     "end": 172.266,
-     "image": "images/ch02_1.webp"
+     "start": 167.079,
+     "end": 172.562,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "窗外隱隱海聲，屋內只剩一個微弱、一個急促的呼吸交錯",
      "emotion": "音效",
-     "kind": "se",
-     "start": 172.526,
-     "end": 176.116,
-     "image": "images/ch02_1.webp"
+     "start": 172.762,
+     "end": 176.4,
+     "image": "images/ch02_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "濕衣服換好了，頭髮也擦乾了。來，喝一點溫水。",
      "emotion": "守夜照料",
-     "kind": "dialogue",
-     "start": 176.456,
-     "end": 181.623,
-     "image": "images/ch02_1.webp"
+     "start": 176.54,
+     "end": 182.556,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "唔……",
      "emotion": "虛弱吞嚥",
-     "kind": "dialogue",
-     "start": 182.053,
-     "end": 183.128,
-     "image": "images/ch02_1.webp"
+     "start": 182.896,
+     "end": 183.269,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "慢慢吞，沒事的。我在這裡守著，不走。",
      "emotion": "耐心守候",
-     "kind": "dialogue",
-     "start": 183.748,
-     "end": 187.828,
-     "image": "images/ch02_1.webp"
+     "start": 183.649,
+     "end": 188.705,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "呼吸還在……脈搏也還在。今晚，我陪你撐過去。",
      "emotion": "夜深確認",
-     "kind": "dialogue",
-     "start": 188.638,
-     "end": 193.677,
-     "image": "images/ch02_1.webp"
+     "start": 189.045,
+     "end": 194.827,
+     "image": "images/ch02_1.webp",
+     "kind": "dialogue"
     }
    ]
   },
@@ -548,7 +548,7 @@
    "id": 3,
    "title": "像爸爸一樣的溫暖",
    "audio": "audio/ch03.mp3",
-   "duration": 236.648,
+   "duration": 263.37,
    "images": [
     "images/ch03_1.webp"
    ],
@@ -557,253 +557,253 @@
      "speaker": "SE",
      "zh": "安靜房間裡遠處海聲低低傳來，床上少女的呼吸微弱而紊亂",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.26,
-     "image": "images/ch03_1.webp"
+     "start": 0.0,
+     "end": 4.778,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "普通藥物壓不住傷勢，訓練員最終決定動用治癒魔法。她坐在床邊，雙手懸在傷口上方，柔和光芒自掌心流淌，如溫水覆上破碎肌膚；光芒所到之處血止住了，傷口以肉眼可見的速度緩緩癒合。",
      "emotion": "專注敘述",
-     "kind": "narration",
-     "start": 5.6,
-     "end": 30.14,
-     "image": "images/ch03_1.webp"
+     "start": 5.053,
+     "end": 36.196,
+     "image": "images/ch03_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "訓練員",
      "zh": "再堅持一下……光別斷，拜託，傷口一定要合起來。",
      "emotion": "專注施法",
-     "kind": "dialogue",
-     "start": 31.26,
-     "end": 36.012,
-     "image": "images/ch03_1.webp"
+     "start": 36.686,
+     "end": 42.488,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "治癒魔法柔和的嗡鳴，如溫水流過肌膚般細微水光聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 36.272,
-     "end": 40.192,
-     "image": "images/ch03_1.webp"
+     "start": 42.728,
+     "end": 46.626,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "內臟的傷也要修好，寒氣也要散掉……不能停。",
      "emotion": "咬牙堅持",
-     "kind": "dialogue",
-     "start": 40.532,
-     "end": 45.575,
-     "image": "images/ch03_1.webp"
+     "start": 46.766,
+     "end": 51.396,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "額角全是汗了……可是她的呼吸還沒穩，我不能收手，要一遍遍把魔力送進去。",
      "emotion": "耗神堅持",
-     "kind": "inner",
-     "start": 46.005,
-     "end": 57.296,
-     "image": "images/ch03_1.webp"
+     "start": 51.836,
+     "end": 60.659,
+     "image": "images/ch03_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "好，呼吸平穩一點了。臉色也回來了……太好了。",
      "emotion": "鬆一口氣",
-     "kind": "dialogue",
-     "start": 57.816,
-     "end": 62.964,
-     "image": "images/ch03_1.webp"
+     "start": 61.089,
+     "end": 66.422,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "魔法光芒漸漸散去，訓練員長長呼氣，椅子輕輕吱呀",
      "emotion": "音效",
-     "kind": "se",
-     "start": 63.224,
-     "end": 67.064,
-     "image": "images/ch03_1.webp"
+     "start": 66.662,
+     "end": 70.5,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "不知過了多久，貞德的睫毛輕輕顫動，在溫暖的光裡慢慢睜開眼睛。藍色瞳孔起初沒有焦距，只朦朧映著天花板與陌生房間；疼痛退去大半，取而代之的是久違的、被人守護著的暖意，從胸口蔓延到指尖，讓她幾乎想哭。她偏過頭，看見守在床邊、漸層淺紫長髮垂在肩頭的訓練員，藍色眼睛正關切地望著她。",
      "emotion": "甦醒敘述",
-     "kind": "narration",
-     "start": 67.404,
-     "end": 102.451,
-     "image": "images/ch03_1.webp"
+     "start": 70.775,
+     "end": 115.811,
+     "image": "images/ch03_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "這裡是……哪裡？身體……不那麼痛了……",
      "emotion": "初醒茫然",
-     "kind": "dialogue",
-     "start": 103.031,
-     "end": 112.693,
-     "image": "images/ch03_1.webp"
+     "start": 116.301,
+     "end": 125.528,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "好暖……胸口到指尖都暖暖的……",
      "emotion": "感受溫暖",
-     "kind": "dialogue",
-     "start": 113.313,
-     "end": 119.6,
-     "image": "images/ch03_1.webp"
+     "start": 125.908,
+     "end": 133.438,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "你醒了？身上還痛嗎？",
      "emotion": "俯身關切",
-     "kind": "dialogue",
-     "start": 120.22,
-     "end": 122.678,
-     "image": "images/ch03_1.webp"
+     "start": 133.818,
+     "end": 136.666,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "淺紫色的頭髮……藍色的眼睛……你的手，好暖。",
      "emotion": "朦朧凝視",
-     "kind": "dialogue",
-     "start": 123.108,
-     "end": 131.923,
-     "image": "images/ch03_1.webp"
+     "start": 137.006,
+     "end": 146.713,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員俯身時床單輕響，溫暖的手輕貼少女額頭",
      "emotion": "音效",
-     "kind": "se",
-     "start": 132.183,
-     "end": 136.113,
-     "image": "images/ch03_1.webp"
+     "start": 146.953,
+     "end": 150.846,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "額頭不燙了。先別亂動，你剛醒，慢慢來。",
      "emotion": "溫柔確認",
-     "kind": "dialogue",
-     "start": 136.453,
-     "end": 141.109,
-     "image": "images/ch03_1.webp"
+     "start": 150.986,
+     "end": 156.746,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德・心聲",
      "zh": "太像了……像當年爸爸把我從泥濘裡拉起來時，那隻向我伸來的手。可是面對爸爸時，心裡還有恨和復仇；望著她，卻一點都生不出來。那些陰暗的東西像被溫水洗淨，只剩下滿溢的愛。",
      "emotion": "愛意湧起",
-     "kind": "inner",
-     "start": 141.539,
-     "end": 173.146,
-     "image": "images/ch03_1.webp"
+     "start": 157.146,
+     "end": 193.014,
+     "image": "images/ch03_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "這裡是櫻境，你安全了。",
      "emotion": "柔聲安撫",
-     "kind": "dialogue",
-     "start": 173.666,
-     "end": 176.284,
-     "image": "images/ch03_1.webp"
+     "start": 193.444,
+     "end": 196.356,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "先好好休息，有什麼話等你恢復了再慢慢說，不用急。",
      "emotion": "輕聲叮囑",
-     "kind": "dialogue",
-     "start": 176.554,
-     "end": 182.02,
-     "image": "images/ch03_1.webp"
+     "start": 196.696,
+     "end": 202.648,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "櫻境……安全了……",
      "emotion": "低聲重複",
-     "kind": "dialogue",
-     "start": 182.45,
-     "end": 186.071,
-     "image": "images/ch03_1.webp"
+     "start": 202.988,
+     "end": 206.818,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不要走……再陪我一下，好不好？",
      "emotion": "依賴請求",
-     "kind": "dialogue",
-     "start": 186.691,
-     "end": 192.583,
-     "image": "images/ch03_1.webp"
+     "start": 207.198,
+     "end": 214.504,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我不走，就在床邊。你安心睡，醒來我還在。",
      "emotion": "溫柔承諾",
-     "kind": "dialogue",
-     "start": 193.013,
-     "end": 198.383,
-     "image": "images/ch03_1.webp"
+     "start": 214.884,
+     "end": 221.412,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "被角被輕輕掖好，少女虛弱的手攥住衣袖，布料微微發顫",
      "emotion": "音效",
-     "kind": "se",
-     "start": 198.643,
-     "end": 202.173,
-     "image": "images/ch03_1.webp"
+     "start": 221.612,
+     "end": 225.105,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "心跳好快……為什麼看著你，就捨不得移開眼睛？",
      "emotion": "心跳加快",
-     "kind": "dialogue",
-     "start": 203.053,
-     "end": 210.855,
-     "image": "images/ch03_1.webp"
+     "start": 225.245,
+     "end": 234.845,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "被你這樣盯著，我都有點不好意思了。剛醒還沒回過神吧？",
      "emotion": "有些不自在",
-     "kind": "dialogue",
-     "start": 211.285,
-     "end": 216.443,
-     "image": "images/ch03_1.webp"
+     "start": 235.225,
+     "end": 242.319,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "沒有……只是想記住你。每一點，都想記住。",
      "emotion": "專注依戀",
-     "kind": "dialogue",
-     "start": 216.873,
-     "end": 224.782,
-     "image": "images/ch03_1.webp"
+     "start": 242.659,
+     "end": 252.717,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "先閉眼休息，記住的事以後慢慢來。",
      "emotion": "哄她休息",
-     "kind": "dialogue",
-     "start": 225.212,
-     "end": 229.515,
-     "image": "images/ch03_1.webp"
+     "start": 253.097,
+     "end": 258.004,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……",
      "emotion": "氣若游絲、滿是依賴",
-     "kind": "dialogue",
-     "start": 229.945,
-     "end": 231.81,
-     "image": "images/ch03_1.webp"
+     "start": 258.344,
+     "end": 259.24,
+     "image": "images/ch03_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "房間忽然安靜下來，訓練員呼吸一滯，窗外海聲遠遠傳來",
      "emotion": "音效",
-     "kind": "se",
-     "start": 232.07,
-     "end": 235.92,
-     "image": "images/ch03_1.webp"
+     "start": 259.48,
+     "end": 263.338,
+     "image": "images/ch03_1.webp",
+     "kind": "se"
     }
    ]
   },
@@ -811,7 +811,7 @@
    "id": 4,
    "title": "拉衣之吻",
    "audio": "audio/ch04.mp3",
-   "duration": 176.249,
+   "duration": 206.75,
    "images": [
     "images/ch04_1.webp"
    ],
@@ -820,253 +820,253 @@
      "speaker": "SE",
      "zh": "床單被撐起的摩擦聲，銀色長髮滑落肩頭，衣料輕響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.05,
-     "image": "images/ch04_1.webp"
+     "start": 0.0,
+     "end": 4.633,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員還沒來得及糾正那聲「爸爸」，貞德已經撐著床沿坐了起來。傷勢初癒的身體仍有些發軟，她卻不管不顧，銀色長髮滑落肩頭，藍色眼睛直直望著訓練員，裡面燃著毫不掩飾的渴望，燙得令人心驚。",
      "emotion": "緊張敘述",
-     "kind": "narration",
-     "start": 5.39,
-     "end": 24.8,
-     "image": "images/ch04_1.webp"
+     "start": 4.908,
+     "end": 33.704,
+     "image": "images/ch04_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "訓練員",
      "zh": "等等，你才剛醒，不能亂動——",
      "emotion": "慌忙阻止",
-     "kind": "dialogue",
-     "start": 25.38,
-     "end": 28.098,
-     "image": "images/ch04_1.webp"
+     "start": 34.194,
+     "end": 37.287,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸，我想離你更近一點。",
      "emotion": "渴望靠近",
-     "kind": "dialogue",
-     "start": 28.528,
-     "end": 32.234,
-     "image": "images/ch04_1.webp"
+     "start": 37.627,
+     "end": 42.353,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "衣襟被拉下的布料滑動聲，床墊因身體靠近輕輕下陷",
      "emotion": "音效",
-     "kind": "se",
-     "start": 32.494,
-     "end": 36.234,
-     "image": "images/ch04_1.webp"
+     "start": 42.553,
+     "end": 46.291,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "你、你拉衣服做什麼？快穿好——",
      "emotion": "僵住驚慌",
-     "kind": "dialogue",
-     "start": 36.574,
-     "end": 39.846,
-     "image": "images/ch04_1.webp"
+     "start": 46.431,
+     "end": 50.473,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "看著我，爸爸。只看著我，好不好？",
      "emotion": "執拗凝視",
-     "kind": "dialogue",
-     "start": 40.276,
-     "end": 44.59,
-     "image": "images/ch04_1.webp"
+     "start": 50.813,
+     "end": 57.363,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "她才剛從死亡邊緣回來，醒來第一件事竟然是這樣……我完全沒料到，整個人都僵住了。",
      "emotion": "震驚無措",
-     "kind": "inner",
-     "start": 45.02,
-     "end": 52.877,
-     "image": "images/ch04_1.webp"
+     "start": 57.763,
+     "end": 67.13,
+     "image": "images/ch04_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "雙手捧住臉頰時衣袖摩擦，呼吸近得幾乎相觸",
      "emotion": "音效",
-     "kind": "se",
-     "start": 53.137,
-     "end": 57.217,
-     "image": "images/ch04_1.webp"
+     "start": 67.42,
+     "end": 71.538,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……",
      "emotion": "軟聲呼喚",
-     "kind": "dialogue",
-     "start": 57.557,
-     "end": 58.831,
-     "image": "images/ch04_1.webp"
+     "start": 71.678,
+     "end": 72.574,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "柔軟唇瓣相觸的輕響，急促呼吸與衣料摩擦交疊",
      "emotion": "音效",
-     "kind": "se",
-     "start": 59.091,
-     "end": 62.391,
-     "image": "images/ch04_1.webp"
+     "start": 72.814,
+     "end": 76.141,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "唔……！等、等一下……",
      "emotion": "被吻得措手不及",
-     "kind": "dialogue",
-     "start": 62.731,
-     "end": 64.154,
-     "image": "images/ch04_1.webp"
+     "start": 76.281,
+     "end": 79.097,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "那不是蜻蜓點水的觸碰。貞德緊緊貼著她，吻得又急又深，像要把滿腔愛意全都渡過去，還不滿足地輕咬她的下唇，喉間溢出細弱嗚咽，整個人幾乎要融進訓練員懷裡，尋求著更多、再多一點的親近。",
      "emotion": "親密暗示",
-     "kind": "narration",
-     "start": 64.774,
-     "end": 90.787,
-     "image": "images/ch04_1.webp"
+     "start": 79.612,
+     "end": 109.635,
+     "image": "images/ch04_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "還不夠……爸爸，再抱緊我一點……",
      "emotion": "喘息依戀",
-     "kind": "dialogue",
-     "start": 91.367,
-     "end": 97.206,
-     "image": "images/ch04_1.webp"
+     "start": 110.125,
+     "end": 117.272,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "先停一下，我腦子都亂了。你的身體還沒恢復——",
      "emotion": "慌亂勸停",
-     "kind": "dialogue",
-     "start": 97.826,
-     "end": 102.229,
-     "image": "images/ch04_1.webp"
+     "start": 117.652,
+     "end": 123.049,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "心跳亂成一團，雙手懸在半空，不知道該推開還是扶住。她隔著薄薄衣料貼上來，體溫高得驚人，那份毫不保留的熱情讓我震驚得連呼吸都忘了。我從未被人這樣毫無保留地渴求過。",
      "emotion": "心跳失序",
-     "kind": "inner",
-     "start": 102.659,
-     "end": 116.788,
-     "image": "images/ch04_1.webp"
+     "start": 123.449,
+     "end": 142.976,
+     "image": "images/ch04_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "臉好紅……爸爸也心跳得好快，對不對？",
      "emotion": "臉紅凝視",
-     "kind": "dialogue",
-     "start": 117.308,
-     "end": 122.795,
-     "image": "images/ch04_1.webp"
+     "start": 143.366,
+     "end": 149.542,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "那是因為你突然——先把衣服拉好，好嗎？",
      "emotion": "臉紅慌亂",
-     "kind": "dialogue",
-     "start": 123.225,
-     "end": 127.063,
-     "image": "images/ch04_1.webp"
+     "start": 149.922,
+     "end": 154.583,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "十指緊扣的輕響，手被牽引著探向衣物之下，床單被攥出褶皺",
      "emotion": "音效",
-     "kind": "se",
-     "start": 127.323,
-     "end": 131.093,
-     "image": "images/ch04_1.webp"
+     "start": 154.783,
+     "end": 158.581,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "牽著我，不要放開。我的手在這裡，你的手也要在這裡。",
      "emotion": "喘息乞求",
-     "kind": "dialogue",
-     "start": 131.973,
-     "end": 141.269,
-     "image": "images/ch04_1.webp"
+     "start": 158.721,
+     "end": 172.449,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "等一下，你要把我的手帶去哪裡？！",
      "emotion": "猛然驚醒",
-     "kind": "dialogue",
-     "start": 141.699,
-     "end": 144.459,
-     "image": "images/ch04_1.webp"
+     "start": 172.789,
+     "end": 176.053,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……就是那裡……不要抽回去……",
      "emotion": "顫抖催促",
-     "kind": "dialogue",
-     "start": 144.859,
-     "end": 152.9,
-     "image": "images/ch04_1.webp"
+     "start": 176.393,
+     "end": 183.092,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員想抽回手時衣料拉扯，貞德攥得死緊，身體輕顫伴著濕潤喘息",
      "emotion": "音效",
-     "kind": "se",
-     "start": 153.16,
-     "end": 156.75,
-     "image": "images/ch04_1.webp"
+     "start": 183.332,
+     "end": 186.97,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "你、你這是做什麼？！幾刻鐘前你還奄奄一息，怎麼一醒來就這樣？！",
      "emotion": "震驚質問",
-     "kind": "dialogue",
-     "start": 157.09,
-     "end": 162.432,
-     "image": "images/ch04_1.webp"
+     "start": 187.11,
+     "end": 194.36,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "因為是爸爸啊。貞德想把全部都給爸爸。",
      "emotion": "理所當然",
-     "kind": "dialogue",
-     "start": 162.832,
-     "end": 167.647,
-     "image": "images/ch04_1.webp"
+     "start": 194.7,
+     "end": 200.577,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "爸爸……",
      "emotion": "軟得化開",
-     "kind": "dialogue",
-     "start": 167.917,
-     "end": 169.159,
-     "image": "images/ch04_1.webp"
+     "start": 200.917,
+     "end": 201.813,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "……",
      "emotion": "僵住無言",
-     "kind": "dialogue",
-     "start": 169.779,
-     "end": 171.029,
-     "image": "images/ch04_1.webp"
+     "start": 202.193,
+     "end": 202.3,
+     "image": "images/ch04_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "安靜房間裡兩人交錯的喘息，衣料輕響，窗外海聲遠遠傳來",
      "emotion": "音效",
-     "kind": "se",
-     "start": 171.289,
-     "end": 175.449,
-     "image": "images/ch04_1.webp"
+     "start": 202.54,
+     "end": 206.718,
+     "image": "images/ch04_1.webp",
+     "kind": "se"
     }
    ]
   },
@@ -1074,7 +1074,7 @@
    "id": 5,
    "title": "比堅尼的眼淚請求",
    "audio": "audio/ch05.mp3",
-   "duration": 195.146,
+   "duration": 204.525,
    "images": [
     "images/ch05_1.webp"
    ],
@@ -1083,244 +1083,244 @@
      "speaker": "SE",
      "zh": "夜晚房間時鐘滴答，窗外一片寂靜，只剩急促呼吸聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.65,
-     "image": "images/ch05_1.webp"
+     "start": 0.0,
+     "end": 5.258,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "貞德抱著水藍色旗幟站在門邊，銀色長髮垂過腰際，藍眼睛一眨不眨望著訓練員，怕一移開視線她便會消失。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 5.99,
-     "end": 19.053,
-     "image": "images/ch05_1.webp"
+     "start": 5.533,
+     "end": 21.017,
+     "image": "images/ch05_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，今晚也讓貞德留在這裏，好不好？",
      "emotion": "輕聲懇求",
-     "kind": "dialogue",
-     "start": 19.633,
-     "end": 26.048,
-     "image": "images/ch05_1.webp"
+     "start": 21.507,
+     "end": 29.859,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德等了那麼久，不想再隔著距離看Papa了。",
      "emotion": "急切渴望",
-     "kind": "dialogue",
-     "start": 26.318,
-     "end": 31.447,
-     "image": "images/ch05_1.webp"
+     "start": 30.199,
+     "end": 37.452,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "旗幟輕靠椅背，衣物一件件落地，最後只剩比堅尼的細微衣料聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 31.707,
-     "end": 36.277,
-     "image": "images/ch05_1.webp"
+     "start": 37.652,
+     "end": 42.25,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "等等，貞德，你在做什麼？先停下來！",
      "emotion": "慌張制止",
-     "kind": "dialogue",
-     "start": 36.617,
-     "end": 39.879,
-     "image": "images/ch05_1.webp"
+     "start": 42.39,
+     "end": 46.881,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，你看，貞德都準備好了。",
      "emotion": "顫抖期待",
-     "kind": "dialogue",
-     "start": 40.279,
-     "end": 47.229,
-     "image": "images/ch05_1.webp"
+     "start": 47.221,
+     "end": 55.125,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "肩膀輕顫的抽泣聲，淚珠滴落，指尖在衣料邊緣發抖",
      "emotion": "音效",
-     "kind": "se",
-     "start": 47.489,
-     "end": 51.859,
-     "image": "images/ch05_1.webp"
+     "start": 55.325,
+     "end": 59.723,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "求求你，和貞德做那件貞德一直想要的事，好不好？",
      "emotion": "含淚請求",
-     "kind": "dialogue",
-     "start": 52.199,
-     "end": 60.826,
-     "image": "images/ch05_1.webp"
+     "start": 59.898,
+     "end": 68.918,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "只要是Papa，貞德什麼都願意，真的什麼都願意。",
      "emotion": "耳尖通紅",
-     "kind": "dialogue",
-     "start": 61.636,
-     "end": 68.19,
-     "image": "images/ch05_1.webp"
+     "start": 69.333,
+     "end": 77.973,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "拜託，Papa伸出手吧。哪怕只有一次，也好過無止境地等下去。",
      "emotion": "心聲祈求",
-     "kind": "inner",
-     "start": 68.46,
-     "end": 78.574,
-     "image": "images/ch05_1.webp"
+     "start": 78.313,
+     "end": 91.582,
+     "image": "images/ch05_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "指尖停在半空輕晃，袖口被微風拂動，又怕被推開般縮回",
      "emotion": "音效",
-     "kind": "se",
-     "start": 78.834,
-     "end": 82.674,
-     "image": "images/ch05_1.webp"
+     "start": 91.782,
+     "end": 95.62,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "貞德不退縮。Papa，看著貞德就好。",
      "emotion": "執著不退",
-     "kind": "dialogue",
-     "start": 83.014,
-     "end": 88.288,
-     "image": "images/ch05_1.webp"
+     "start": 95.76,
+     "end": 103.334,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "她銀髮散落肩背，藍眼睛盛滿淚水，像把心掏出來放在訓練員掌心，只等一句允許，便要把自己完全交出去。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 88.718,
-     "end": 104.32,
-     "image": "images/ch05_1.webp"
+     "start": 103.809,
+     "end": 118.695,
+     "image": "images/ch05_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，現在還不可以。",
      "emotion": "溫柔拒絕",
-     "kind": "dialogue",
-     "start": 104.9,
-     "end": 107.038,
-     "image": "images/ch05_1.webp"
+     "start": 119.185,
+     "end": 121.66,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我不是在推開你，但這件事，現在真的不可以。",
      "emotion": "清楚堅定",
-     "kind": "dialogue",
-     "start": 107.308,
-     "end": 111.814,
-     "image": "images/ch05_1.webp"
+     "start": 122.0,
+     "end": 127.131,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "為什麼……？貞德都做到這個地步了……",
      "emotion": "期待崩塌",
-     "kind": "dialogue",
-     "start": 112.244,
-     "end": 117.365,
-     "image": "images/ch05_1.webp"
+     "start": 127.471,
+     "end": 132.697,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "放聲大哭，蹲下抱住手臂，銀髮遮住臉，哭聲在房裏回盪",
      "emotion": "音效",
-     "kind": "se",
-     "start": 117.625,
-     "end": 121.505,
-     "image": "images/ch05_1.webp"
+     "start": 132.937,
+     "end": 136.855,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "為什麼Papa還是不肯碰貞德？",
      "emotion": "放聲哭問",
-     "kind": "dialogue",
-     "start": 121.845,
-     "end": 127.168,
-     "image": "images/ch05_1.webp"
+     "start": 137.03,
+     "end": 141.25,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa好冷淡。明明羞恥和自尊都丟開了，為什麼還是換不到一點親近？",
      "emotion": "心聲委屈",
-     "kind": "inner",
-     "start": 127.438,
-     "end": 140.076,
-     "image": "images/ch05_1.webp"
+     "start": 141.665,
+     "end": 152.375,
+     "image": "images/ch05_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "是貞德不夠好嗎？還是Papa根本不想要貞德？",
      "emotion": "喘不過氣",
-     "kind": "dialogue",
-     "start": 140.596,
-     "end": 149.247,
-     "image": "images/ch05_1.webp"
+     "start": 152.765,
+     "end": 160.371,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "哭得斷斷續續，衣袖擦淚的摩擦聲，呼吸幾次哽住",
      "emotion": "音效",
-     "kind": "se",
-     "start": 149.507,
-     "end": 154.167,
-     "image": "images/ch05_1.webp"
+     "start": 160.571,
+     "end": 165.249,
+     "image": "images/ch05_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "貞德要的不只是陪伴，是只屬於貞德的親近。",
      "emotion": "哭著堅持",
-     "kind": "dialogue",
-     "start": 154.507,
-     "end": 164.126,
-     "image": "images/ch05_1.webp"
+     "start": 165.424,
+     "end": 175.379,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "得不到，貞德就像被留在門外一樣。",
      "emotion": "淚眼死盯",
-     "kind": "dialogue",
-     "start": 164.396,
-     "end": 171.551,
-     "image": "images/ch05_1.webp"
+     "start": 175.829,
+     "end": 182.929,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "眼淚一直掉，貞德還是想看著Papa。",
      "emotion": "抽噎固執",
-     "kind": "dialogue",
-     "start": 171.821,
-     "end": 179.086,
-     "image": "images/ch05_1.webp"
+     "start": 183.379,
+     "end": 189.501,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "那扇門若始終不開，貞德便要一直哭著敲下去。",
      "emotion": "不肯放棄",
-     "kind": "dialogue",
-     "start": 179.356,
-     "end": 185.654,
-     "image": "images/ch05_1.webp"
+     "start": 189.916,
+     "end": 197.298,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，不要把貞德留在門外……",
      "emotion": "哭腔哀求",
-     "kind": "dialogue",
-     "start": 185.924,
-     "end": 194.309,
-     "image": "images/ch05_1.webp"
+     "start": 197.673,
+     "end": 204.178,
+     "image": "images/ch05_1.webp",
+     "kind": "dialogue"
     }
    ]
   },
@@ -1328,7 +1328,7 @@
    "id": 6,
    "title": "穿回衣服，慢慢來",
    "audio": "audio/ch06.mp3",
-   "duration": 187.49,
+   "duration": 205.043,
    "images": [
     "images/ch06_1.webp"
    ],
@@ -1337,244 +1337,244 @@
      "speaker": "SE",
      "zh": "蹲在地上的抽噎聲，肩膀一抽一抽，淚水沾濕銀髮貼在臉頰",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.52,
-     "image": "images/ch06_1.webp"
+     "start": 0.0,
+     "end": 5.098,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，先聽我說，好不好？",
      "emotion": "放輕聲音",
-     "kind": "dialogue",
-     "start": 5.86,
-     "end": 9.363,
-     "image": "images/ch06_1.webp"
+     "start": 5.238,
+     "end": 9.238,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德在聽，可是眼淚停不下來……",
      "emotion": "濃濃鼻音",
-     "kind": "dialogue",
-     "start": 9.793,
-     "end": 16.81,
-     "image": "images/ch06_1.webp"
+     "start": 9.578,
+     "end": 15.199,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我不是不照顧你，也不是不要你。",
      "emotion": "一字一句",
-     "kind": "dialogue",
-     "start": 17.43,
-     "end": 20.613,
-     "image": "images/ch06_1.webp"
+     "start": 15.579,
+     "end": 19.035,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "你留在這裏，我會陪著你。可是有些事，還是慢慢來比較好，不能這樣逼自己。",
      "emotion": "溫和堅定",
-     "kind": "dialogue",
-     "start": 21.423,
-     "end": 28.937,
-     "image": "images/ch06_1.webp"
+     "start": 19.375,
+     "end": 28.165,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "抽噎著搖頭，淚珠順著下巴滴落在衣襟上",
      "emotion": "音效",
-     "kind": "se",
-     "start": 29.197,
-     "end": 33.717,
-     "image": "images/ch06_1.webp"
+     "start": 28.365,
+     "end": 32.863,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "慢慢來……那到底要等到什麼時候？",
      "emotion": "哭著追問",
-     "kind": "dialogue",
-     "start": 34.057,
-     "end": 40.711,
-     "image": "images/ch06_1.webp"
+     "start": 33.038,
+     "end": 38.863,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德每天都想著Papa，想得睡不著。",
      "emotion": "哽咽坦白",
-     "kind": "dialogue",
-     "start": 40.981,
-     "end": 47.977,
-     "image": "images/ch06_1.webp"
+     "start": 39.353,
+     "end": 46.298,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa不和貞德親近，貞德就覺得自己離Papa好遠好遠。",
      "emotion": "聲音哽住",
-     "kind": "dialogue",
-     "start": 48.247,
-     "end": 55.441,
-     "image": "images/ch06_1.webp"
+     "start": 46.763,
+     "end": 54.709,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "不能改口。現在答應，只會讓她更逼自己。",
      "emotion": "心聲克制",
-     "kind": "inner",
-     "start": 55.871,
-     "end": 62.103,
-     "image": "images/ch06_1.webp"
+     "start": 55.049,
+     "end": 60.937,
+     "image": "images/ch06_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "想和一個人在一起，不一定要用那種方式證明。",
      "emotion": "輕嘆勸說",
-     "kind": "dialogue",
-     "start": 62.623,
-     "end": 67.535,
-     "image": "images/ch06_1.webp"
+     "start": 61.277,
+     "end": 66.675,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "你在我身邊，我看著你、陪著你，這些也都是真的，不會因為沒有那一步就變假。",
      "emotion": "慢慢解釋",
-     "kind": "dialogue",
-     "start": 68.345,
-     "end": 75.987,
-     "image": "images/ch06_1.webp"
+     "start": 67.015,
+     "end": 76.316,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "外衣抖開披回肩上，衣襬拉好，扣子一顆顆扣上的輕響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 76.247,
-     "end": 80.237,
-     "image": "images/ch06_1.webp"
+     "start": 76.516,
+     "end": 80.554,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員一件一件把剛才脫下的衣服重新替她穿回去，貞德怔怔任她擺布，呼吸也跟著一點點平復，仍緊盯著那雙手。",
      "emotion": "溫柔敘述",
-     "kind": "narration",
-     "start": 80.577,
-     "end": 93.565,
-     "image": "images/ch06_1.webp"
+     "start": 80.829,
+     "end": 96.004,
+     "image": "images/ch06_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "Papa的手好暖，貞德一直看著。",
      "emotion": "怔怔依賴",
-     "kind": "dialogue",
-     "start": 94.145,
-     "end": 99.323,
-     "image": "images/ch06_1.webp"
+     "start": 96.494,
+     "end": 103.619,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "手指梳理散亂銀髮，哭聲漸漸變小，只剩輕輕抽氣",
      "emotion": "音效",
-     "kind": "se",
-     "start": 99.583,
-     "end": 103.983,
-     "image": "images/ch06_1.webp"
+     "start": 103.819,
+     "end": 108.277,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "被Papa這樣照顧，貞德的心又熱起來了。",
      "emotion": "哭聲漸小",
-     "kind": "dialogue",
-     "start": 104.323,
-     "end": 111.742,
-     "image": "images/ch06_1.webp"
+     "start": 108.452,
+     "end": 116.382,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa真的會照顧貞德嗎？",
      "emotion": "含淚亮起",
-     "kind": "dialogue",
-     "start": 112.012,
-     "end": 116.498,
-     "image": "images/ch06_1.webp"
+     "start": 116.832,
+     "end": 121.092,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不會把貞德丟下，不會去照顧別人不管貞德，對不對？",
      "emotion": "急切確認",
-     "kind": "dialogue",
-     "start": 116.768,
-     "end": 124.382,
-     "image": "images/ch06_1.webp"
+     "start": 121.507,
+     "end": 134.051,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "袖口被緊緊抓住，指腹輕擦臉上淚痕",
      "emotion": "音效",
-     "kind": "se",
-     "start": 124.642,
-     "end": 128.502,
-     "image": "images/ch06_1.webp"
+     "start": 134.251,
+     "end": 138.129,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "會。我會照顧你，不會把你丟下。",
      "emotion": "溫和肯定",
-     "kind": "dialogue",
-     "start": 128.842,
-     "end": 131.951,
-     "image": "images/ch06_1.webp"
+     "start": 138.269,
+     "end": 142.322,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "真的？那貞德剛才的委屈，可以先吞回去了。",
      "emotion": "破涕微笑",
-     "kind": "dialogue",
-     "start": 132.381,
-     "end": 137.784,
-     "image": "images/ch06_1.webp"
+     "start": 142.662,
+     "end": 150.46,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "她眼眶還是紅的，模樣狼狽，嘴角卻一點點揚起，像重新抓住了什麼，亮得令人不忍移開目光。",
      "emotion": "心疼敘述",
-     "kind": "narration",
-     "start": 138.214,
-     "end": 150.648,
-     "image": "images/ch06_1.webp"
+     "start": 150.935,
+     "end": 163.229,
+     "image": "images/ch06_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "Papa親手照顧貞德，貞德好幸運。",
      "emotion": "帶淚笑意",
-     "kind": "dialogue",
-     "start": 151.228,
-     "end": 158.295,
-     "image": "images/ch06_1.webp"
+     "start": 163.754,
+     "end": 171.194,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "臉頰靠向手心，呼吸平復，未乾淚痕邊一聲輕輕吸鼻",
      "emotion": "音效",
-     "kind": "se",
-     "start": 158.555,
-     "end": 162.575,
-     "image": "images/ch06_1.webp"
+     "start": 171.469,
+     "end": 175.467,
+     "image": "images/ch06_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "慢慢來的事，貞德先不問了。現在Papa在身邊就好。",
      "emotion": "暫時壓下",
-     "kind": "dialogue",
-     "start": 162.915,
-     "end": 169.737,
-     "image": "images/ch06_1.webp"
+     "start": 175.607,
+     "end": 184.471,
+     "image": "images/ch06_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "其實貞德並沒有真正接受。只是被照顧的幸福太濃，先把渴望壓回心底。這份獨佔的溫暖，一分一秒也不想讓出去。",
      "emotion": "心聲執著",
-     "kind": "inner",
-     "start": 170.007,
-     "end": 186.681,
-     "image": "images/ch06_1.webp"
+     "start": 184.811,
+     "end": 204.811,
+     "image": "images/ch06_1.webp",
+     "kind": "inner"
     }
    ]
   },
@@ -1582,7 +1582,7 @@
    "id": 7,
    "title": "購物約會與透視裙",
    "audio": "audio/ch07.mp3",
-   "duration": 164.577,
+   "duration": 199.447,
    "images": [
     "images/ch07_1.webp"
    ],
@@ -1591,244 +1591,244 @@
      "speaker": "旁白",
      "zh": "過了兩天，訓練員看著貞德空蕩蕩的房間，才意識到她初來乍到，毛巾、睡衣、日常衣物樣樣都缺，不能再讓她將就下去。",
      "emotion": "日常敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 11.828,
-     "image": "images/ch07_1.webp"
+     "start": 0.275,
+     "end": 14.191,
+     "image": "images/ch07_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "購物清單在紙上逐項寫下，空抽屜拉開又推回",
      "emotion": "音效",
-     "kind": "se",
-     "start": 12.088,
-     "end": 16.008,
-     "image": "images/ch07_1.webp"
+     "start": 14.541,
+     "end": 18.469,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，今天跟我去逛街，買些你需要的東西。",
      "emotion": "日常邀請",
-     "kind": "dialogue",
-     "start": 16.348,
-     "end": 20.052,
-     "image": "images/ch07_1.webp"
+     "start": 18.609,
+     "end": 23.526,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "椅子輕響，猛地站起，銀髮晃動，屏住呼吸整理衣裙",
      "emotion": "音效",
-     "kind": "se",
-     "start": 20.312,
-     "end": 24.452,
-     "image": "images/ch07_1.webp"
+     "start": 23.726,
+     "end": 27.894,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "真的嗎？Papa只帶貞德一個人出門？",
      "emotion": "眼睛驟亮",
-     "kind": "dialogue",
-     "start": 24.792,
-     "end": 29.136,
-     "image": "images/ch07_1.webp"
+     "start": 28.034,
+     "end": 34.21,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "這根本不是採購，是約會。是Papa親自邀請貞德、只帶貞德的約會。",
      "emotion": "心聲雀躍",
-     "kind": "inner",
-     "start": 29.406,
-     "end": 37.482,
-     "image": "images/ch07_1.webp"
+     "start": 34.55,
+     "end": 46.86,
+     "image": "images/ch07_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "等貞德一下，貞德要好好準備，不能隨隨便便。",
      "emotion": "鄭重發誓",
-     "kind": "dialogue",
-     "start": 38.002,
-     "end": 44.533,
-     "image": "images/ch07_1.webp"
+     "start": 47.2,
+     "end": 56.053,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "房裏仔細打扮的衣料聲，十字架透視裙被輕輕摺好藏進隨身袋，拉鏈合上",
      "emotion": "音效",
-     "kind": "se",
-     "start": 44.793,
-     "end": 49.043,
-     "image": "images/ch07_1.webp"
+     "start": 56.253,
+     "end": 60.541,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "驚喜摺好了。時機終於到了。",
      "emotion": "小聲自語",
-     "kind": "dialogue",
-     "start": 49.383,
-     "end": 54.079,
-     "image": "images/ch07_1.webp"
+     "start": 60.681,
+     "end": 66.238,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "這不是普通衣物，是要獻給Papa的禮物。準備不足，便是辜負Papa難得的主動邀請。",
      "emotion": "心聲珍重",
-     "kind": "inner",
-     "start": 54.349,
-     "end": 66.884,
-     "image": "images/ch07_1.webp"
+     "start": 66.578,
+     "end": 81.437,
+     "image": "images/ch07_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "街道人聲、腳步交錯，店門鈴聲此起彼落",
      "emotion": "音效",
-     "kind": "se",
-     "start": 67.144,
-     "end": 71.604,
-     "image": "images/ch07_1.webp"
+     "start": 81.637,
+     "end": 86.252,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，你喜歡什麼顏色？還缺些什麼，慢慢挑。",
      "emotion": "認真挑選",
-     "kind": "dialogue",
-     "start": 71.944,
-     "end": 76.939,
-     "image": "images/ch07_1.webp"
+     "start": 86.392,
+     "end": 92.045,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，這個也好，那個也好，只要是Papa挑的，貞德都喜歡。",
      "emotion": "心不在焉",
-     "kind": "dialogue",
-     "start": 77.369,
-     "end": 86.942,
-     "image": "images/ch07_1.webp"
+     "start": 92.385,
+     "end": 106.22,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德再靠近一點。衣袖碰到，也沒關係。",
      "emotion": "悄悄靠近",
-     "kind": "dialogue",
-     "start": 87.212,
-     "end": 93.039,
-     "image": "images/ch07_1.webp"
+     "start": 106.56,
+     "end": 113.344,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "這條毛巾呢？你看看，合不合用？",
      "emotion": "詢問意見",
-     "kind": "dialogue",
-     "start": 93.469,
-     "end": 96.672,
-     "image": "images/ch07_1.webp"
+     "start": 113.684,
+     "end": 117.407,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "目光停在手上許久，慌忙點頭，袋子被抱得更緊",
      "emotion": "音效",
-     "kind": "se",
-     "start": 96.932,
-     "end": 101.012,
-     "image": "images/ch07_1.webp"
+     "start": 117.607,
+     "end": 121.862,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "好，就這個。Papa的手……啊，沒事，貞德喜歡。",
      "emotion": "慌忙掩飾",
-     "kind": "dialogue",
-     "start": 101.352,
-     "end": 108.857,
-     "image": "images/ch07_1.webp"
+     "start": 122.002,
+     "end": 135.463,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "等一下Papa看見袋子裏的裙子，會是什麼表情呢？",
      "emotion": "暗暗想像",
-     "kind": "dialogue",
-     "start": 109.667,
-     "end": 116.465,
-     "image": "images/ch07_1.webp"
+     "start": 135.843,
+     "end": 143.726,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "心跳加快，指尖在袋帶上發熱輕敲，腳步變輕，裙襬晃動",
      "emotion": "音效",
-     "kind": "se",
-     "start": 116.725,
-     "end": 121.175,
-     "image": "images/ch07_1.webp"
+     "start": 143.926,
+     "end": 148.521,
+     "image": "images/ch07_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "會不會終於只看著貞德？",
      "emotion": "興奮期待",
-     "kind": "dialogue",
-     "start": 121.515,
-     "end": 124.451,
-     "image": "images/ch07_1.webp"
+     "start": 148.661,
+     "end": 152.021,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員還在盤算下一家店要買什麼，完全沒有察覺身邊的人抱著一個只屬於兩人的秘密。",
      "emotion": "不知情敘述",
-     "kind": "narration",
-     "start": 124.881,
-     "end": 135.246,
-     "image": "images/ch07_1.webp"
+     "start": 152.496,
+     "end": 164.481,
+     "image": "images/ch07_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "訓練員",
      "zh": "下一家買睡衣，再看日常衣服，應該就齊了。",
      "emotion": "盤算清單",
-     "kind": "dialogue",
-     "start": 135.826,
-     "end": 140.363,
-     "image": "images/ch07_1.webp"
+     "start": 164.971,
+     "end": 169.206,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "你抱袋子抱得好緊，裏面有什麼嗎？",
      "emotion": "隨口詢問",
-     "kind": "dialogue",
-     "start": 140.633,
-     "end": 144.615,
-     "image": "images/ch07_1.webp"
+     "start": 169.546,
+     "end": 173.887,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "沒有，貞德只是抱緊一點。這是秘密，還不能說。",
      "emotion": "笑意壓不住",
-     "kind": "dialogue",
-     "start": 145.045,
-     "end": 150.701,
-     "image": "images/ch07_1.webp"
+     "start": 174.227,
+     "end": 184.211,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "好吧，跟緊一點，別在人群裏走散了。",
      "emotion": "日常叮囑",
-     "kind": "dialogue",
-     "start": 151.131,
-     "end": 154.558,
-     "image": "images/ch07_1.webp"
+     "start": 184.551,
+     "end": 188.455,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德跟著Papa，眼睛只看Papa就好。",
      "emotion": "偷看側臉",
-     "kind": "dialogue",
-     "start": 154.988,
-     "end": 160.495,
-     "image": "images/ch07_1.webp"
+     "start": 188.795,
+     "end": 195.43,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "今天，一定要給Papa一個驚喜。",
      "emotion": "滿心期待",
-     "kind": "dialogue",
-     "start": 160.765,
-     "end": 163.734,
-     "image": "images/ch07_1.webp"
+     "start": 195.77,
+     "end": 199.215,
+     "image": "images/ch07_1.webp",
+     "kind": "dialogue"
     }
    ]
   },
@@ -1836,7 +1836,7 @@
    "id": 8,
    "title": "特殊用品店的驚喜",
    "audio": "audio/ch08.mp3",
-   "duration": 149.027,
+   "duration": 172.455,
    "images": [
     "images/ch08_1.webp"
    ],
@@ -1845,244 +1845,244 @@
      "speaker": "SE",
      "zh": "提著大包小包走過小巷，腳步忽然停下，購物袋輕晃",
      "emotion": "音效",
-     "kind": "se",
-     "start": 0.45,
-     "end": 5.52,
-     "image": "images/ch08_1.webp"
+     "start": 0.0,
+     "end": 5.235,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "貞德盯著巷口一家招牌低調的店，藍眼睛亮得嚇人，像早已在心裏把這一幕演練過無數遍。",
      "emotion": "預感敘述",
-     "kind": "narration",
-     "start": 5.86,
-     "end": 18.55,
-     "image": "images/ch08_1.webp"
+     "start": 5.51,
+     "end": 20.407,
+     "image": "images/ch08_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，跟貞德來！",
      "emotion": "興奮發顫",
-     "kind": "dialogue",
-     "start": 19.13,
-     "end": 22.941,
-     "image": "images/ch08_1.webp"
+     "start": 20.897,
+     "end": 25.303,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德抓住Papa的手腕了，不會放手的。",
      "emotion": "力氣不容掙脫",
-     "kind": "dialogue",
-     "start": 23.341,
-     "end": 28.634,
-     "image": "images/ch08_1.webp"
+     "start": 25.643,
+     "end": 32.085,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德要給Papa一個驚喜，Papa一定會喜歡的，一定要看哦。",
      "emotion": "笑得燦爛",
-     "kind": "dialogue",
-     "start": 28.904,
-     "end": 35.19,
-     "image": "images/ch08_1.webp"
+     "start": 32.425,
+     "end": 41.919,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "等等，貞德，你拉我去哪裏？慢一點——",
      "emotion": "被拉踉蹌",
-     "kind": "dialogue",
-     "start": 35.62,
-     "end": 40.822,
-     "image": "images/ch08_1.webp"
+     "start": 42.259,
+     "end": 46.739,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "店門被推開，門鈴輕響，訓練員腳步僵住，呼吸一滯",
      "emotion": "音效",
-     "kind": "se",
-     "start": 41.082,
-     "end": 45.302,
-     "image": "images/ch08_1.webp"
+     "start": 46.939,
+     "end": 51.153,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "這裏是……特殊用品店？",
      "emotion": "僵在原地",
-     "kind": "dialogue",
-     "start": 45.642,
-     "end": 48.173,
-     "image": "images/ch08_1.webp"
+     "start": 51.293,
+     "end": 53.97,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，這裏不是我們該來的地方，我們先出去——",
      "emotion": "壓低聲音",
-     "kind": "dialogue",
-     "start": 48.443,
-     "end": 52.389,
-     "image": "images/ch08_1.webp"
+     "start": 54.35,
+     "end": 58.777,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa等貞德一下。",
      "emotion": "抱袋鑽入",
-     "kind": "dialogue",
-     "start": 52.819,
-     "end": 55.634,
-     "image": "images/ch08_1.webp"
+     "start": 59.117,
+     "end": 63.159,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "試衣間簾子合上，裏面衣料摩擦細響，袋子拉鏈拉開",
      "emotion": "音效",
-     "kind": "se",
-     "start": 55.894,
-     "end": 60.354,
-     "image": "images/ch08_1.webp"
+     "start": 63.359,
+     "end": 67.853,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "手裏還提著生活用品，心裏的不安一層層往上湧。每一聲衣料響，都讓人坐立不安。",
      "emotion": "心聲不安",
-     "kind": "inner",
-     "start": 60.694,
-     "end": 68.935,
-     "image": "images/ch08_1.webp"
+     "start": 67.993,
+     "end": 75.583,
+     "image": "images/ch08_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "試衣間簾子被掀開，腳步一步步走近，裙襬輕晃",
      "emotion": "音效",
-     "kind": "se",
-     "start": 69.195,
-     "end": 72.695,
-     "image": "images/ch08_1.webp"
+     "start": 75.783,
+     "end": 79.357,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "貞德換上了那件十字架透視裙，銀色長髮垂在肩頭，藍眼睛直勾勾望著訓練員，下巴微抬，像把自己當成禮物鄭重呈到Papa面前。",
      "emotion": "驚喜敘述",
-     "kind": "narration",
-     "start": 73.035,
-     "end": 85.01,
-     "image": "images/ch08_1.webp"
+     "start": 79.632,
+     "end": 96.076,
+     "image": "images/ch08_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，看貞德。驚喜就是這個。",
      "emotion": "又甜又執著",
-     "kind": "dialogue",
-     "start": 85.59,
-     "end": 90.795,
-     "image": "images/ch08_1.webp"
+     "start": 96.566,
+     "end": 103.98,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "鞭子從貨架取下，鞭柄在掌心輕輕晃動，劃過空氣的細響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 91.055,
-     "end": 94.725,
-     "image": "images/ch08_1.webp"
+     "start": 104.18,
+     "end": 107.869,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa是訓練賽馬孃的訓練員，一定很喜歡玩這個吧？",
      "emotion": "天真認真",
-     "kind": "dialogue",
-     "start": 95.605,
-     "end": 103.199,
-     "image": "images/ch08_1.webp"
+     "start": 108.009,
+     "end": 117.107,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，你手裏那個……先放下，好不好？",
      "emotion": "臉上一陣熱",
-     "kind": "dialogue",
-     "start": 103.629,
-     "end": 107.223,
-     "image": "images/ch08_1.webp"
+     "start": 117.447,
+     "end": 121.863,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "來嘛，Papa。",
      "emotion": "逼近一步",
-     "kind": "dialogue",
-     "start": 107.653,
-     "end": 109.999,
-     "image": "images/ch08_1.webp"
+     "start": 122.243,
+     "end": 125.475,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "就在這裏，現在就對貞德做吧。",
      "emotion": "眼神灼熱",
-     "kind": "dialogue",
-     "start": 110.269,
-     "end": 113.895,
-     "image": "images/ch08_1.webp"
+     "start": 125.815,
+     "end": 130.519,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德等這一刻已經等了好久好久。Papa一定不會拒絕這份邀請。",
      "emotion": "心聲認定",
-     "kind": "inner",
-     "start": 114.165,
-     "end": 122.231,
-     "image": "images/ch08_1.webp"
+     "start": 130.859,
+     "end": 139.681,
+     "image": "images/ch08_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "連退兩步，後背抵上貨架，購物袋嘩啦作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 122.491,
-     "end": 126.041,
-     "image": "images/ch08_1.webp"
+     "start": 139.881,
+     "end": 143.43,
+     "image": "images/ch08_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "等、等一下，我真的不可以這樣。",
      "emotion": "嚇得結巴",
-     "kind": "dialogue",
-     "start": 126.381,
-     "end": 129.328,
-     "image": "images/ch08_1.webp"
+     "start": 143.57,
+     "end": 147.271,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德等了好久好久，Papa不要退。",
      "emotion": "不眨眼睛",
-     "kind": "dialogue",
-     "start": 129.758,
-     "end": 134.92,
-     "image": "images/ch08_1.webp"
+     "start": 147.611,
+     "end": 155.472,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德一步一步走近了，Papa別移開眼睛。",
      "emotion": "步步逼近",
-     "kind": "dialogue",
-     "start": 135.19,
-     "end": 142.005,
-     "image": "images/ch08_1.webp"
+     "start": 155.812,
+     "end": 164.762,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，貞德就在這裏。",
      "emotion": "執著邀請",
-     "kind": "dialogue",
-     "start": 142.275,
-     "end": 145.805,
-     "image": "images/ch08_1.webp"
+     "start": 165.102,
+     "end": 169.838,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德……你先停下……",
      "emotion": "說不出完整話",
-     "kind": "dialogue",
-     "start": 146.235,
-     "end": 148.191,
-     "image": "images/ch08_1.webp"
+     "start": 170.178,
+     "end": 172.183,
+     "image": "images/ch08_1.webp",
+     "kind": "dialogue"
     }
    ]
   },
@@ -2090,7 +2090,7 @@
    "id": 9,
    "title": "跑回家與鞭子的邀請",
    "audio": "audio/ch09.mp3",
-   "duration": 227.898,
+   "duration": 279.989,
    "images": [
     "images/ch09_1.webp"
    ],
@@ -2099,262 +2099,262 @@
      "speaker": "旁白",
      "zh": "特殊用品店裡，貞德換上十字架透視裙，拿著鞭子一步步逼近，訓練員背靠貨架，退無可退。",
      "emotion": "緊張敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 10.558,
-     "image": "images/ch09_1.webp"
+     "start": 0.275,
+     "end": 14.575,
+     "image": "images/ch09_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "購物袋嘩啦作響、貨架商品輕輕碰撞的細碎聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 10.818,
-     "end": 14.548,
-     "image": "images/ch09_1.webp"
+     "start": 14.925,
+     "end": 18.659,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，怎麼一直往後退呀？貞德都換好衣服了，你不喜歡嗎？",
      "emotion": "甜膩逼近",
-     "kind": "dialogue",
-     "start": 14.888,
-     "end": 24.957,
-     "image": "images/ch09_1.webp"
+     "start": 18.799,
+     "end": 32.932,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞、貞德，你先停一下！這裡是店裡，旁邊還有人看著呢！",
      "emotion": "慌亂制止",
-     "kind": "dialogue",
-     "start": 25.387,
-     "end": 29.924,
-     "image": "images/ch09_1.webp"
+     "start": 33.272,
+     "end": 39.811,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "有人看又怎麼樣？貞德只想讓Papa看，只想讓Papa一個人看。",
      "emotion": "執著撒嬌",
-     "kind": "dialogue",
-     "start": 30.324,
-     "end": 38.056,
-     "image": "images/ch09_1.webp"
+     "start": 40.151,
+     "end": 50.391,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "不行不行，先跟我走！回家再說，聽話！",
      "emotion": "急切哄勸",
-     "kind": "dialogue",
-     "start": 38.486,
-     "end": 43.042,
-     "image": "images/ch09_1.webp"
+     "start": 50.731,
+     "end": 56.896,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "店門鈴急促叮噹、兩人衝出店門的腳步聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 43.302,
-     "end": 46.852,
-     "image": "images/ch09_1.webp"
+     "start": 57.096,
+     "end": 60.791,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "快點快點，別回頭了，我們直接回家！",
      "emotion": "邊跑邊催",
-     "kind": "dialogue",
-     "start": 47.192,
-     "end": 50.683,
-     "image": "images/ch09_1.webp"
+     "start": 60.931,
+     "end": 65.678,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "街道上兩人奔跑的腳步聲、衣裙與購物袋隨風晃動聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 50.943,
-     "end": 54.473,
-     "image": "images/ch09_1.webp"
+     "start": 65.878,
+     "end": 69.533,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "哇……Papa牽著貞德的手跑耶！牽得好緊好緊哦。",
      "emotion": "驚喜雀躍",
-     "kind": "dialogue",
-     "start": 55.453,
-     "end": 62.965,
-     "image": "images/ch09_1.webp"
+     "start": 69.673,
+     "end": 81.822,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "（心聲）Papa這麼急著拉貞德回家，一定是終於想通了……一定是迫不及待想對貞德做那件事了！",
      "emotion": "心聲・幸福誤會",
-     "kind": "inner",
-     "start": 63.235,
-     "end": 79.877,
-     "image": "images/ch09_1.webp"
+     "start": 82.202,
+     "end": 101.21,
+     "image": "images/ch09_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "Papa……Papa終於要了嗎？貞德等這一刻，等了好久好久了。",
      "emotion": "喘息甜膩",
-     "kind": "dialogue",
-     "start": 80.937,
-     "end": 94.412,
-     "image": "images/ch09_1.webp"
+     "start": 101.59,
+     "end": 117.921,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "不、不是你想的那樣！你先別亂想，跟緊我就是了！",
      "emotion": "頭皮發麻",
-     "kind": "dialogue",
-     "start": 94.842,
-     "end": 100.054,
-     "image": "images/ch09_1.webp"
+     "start": 118.301,
+     "end": 125.384,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "（心聲）完了，她完全誤會了……可是現在甩開她，只會更糟。先回家，關上門再慢慢解釋。",
      "emotion": "心聲・焦急盤算",
-     "kind": "inner",
-     "start": 100.454,
-     "end": 109.111,
-     "image": "images/ch09_1.webp"
+     "start": 125.724,
+     "end": 136.849,
+     "image": "images/ch09_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "嗯！貞德會跟緊Papa的，一步都不會落下哦。",
      "emotion": "歡喜應答",
-     "kind": "dialogue",
-     "start": 109.631,
-     "end": 116.237,
-     "image": "images/ch09_1.webp"
+     "start": 137.229,
+     "end": 149.581,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "家門被推開又反手鎖上的咔噠聲、玄關急促喘息聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 116.497,
-     "end": 120.597,
-     "image": "images/ch09_1.webp"
+     "start": 149.781,
+     "end": 153.969,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "呼……呼，總算到家了。貞德，你先在這裡站好，聽我說——",
      "emotion": "喘氣未定",
-     "kind": "dialogue",
-     "start": 121.577,
-     "end": 129.665,
-     "image": "images/ch09_1.webp"
+     "start": 154.109,
+     "end": 162.152,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa的臉好紅哦，心跳也好快。是不是和貞德一樣，已經等不及了？",
      "emotion": "灼熱期待",
-     "kind": "dialogue",
-     "start": 130.095,
-     "end": 140.551,
-     "image": "images/ch09_1.webp"
+     "start": 162.532,
+     "end": 177.401,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我是跑累的！你、你別靠這麼近，先去臥室……不對，你先冷靜一下！",
      "emotion": "慌忙澄清",
-     "kind": "dialogue",
-     "start": 140.981,
-     "end": 146.769,
-     "image": "images/ch09_1.webp"
+     "start": 177.741,
+     "end": 185.624,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德輕快走向臥室的腳步聲、裙襬擦過門框的窸窣聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 147.029,
-     "end": 150.639,
-     "image": "images/ch09_1.webp"
+     "start": 185.864,
+     "end": 189.442,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "貞德已經準備好了哦。Papa，你看，鞭子在這裡。",
      "emotion": "恭敬渴切",
-     "kind": "dialogue",
-     "start": 150.979,
-     "end": 159.698,
-     "image": "images/ch09_1.webp"
+     "start": 189.582,
+     "end": 203.032,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "鞭子被雙手捧起、皮革輕輕晃動的細響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 159.958,
-     "end": 163.598,
-     "image": "images/ch09_1.webp"
+     "start": 203.232,
+     "end": 206.87,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，請用它吧。請做您想對貞德做的事，貞德什麼都願意。",
      "emotion": "虔誠獻上",
-     "kind": "dialogue",
-     "start": 163.938,
-     "end": 174.119,
-     "image": "images/ch09_1.webp"
+     "start": 207.01,
+     "end": 220.877,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德等這一刻，已經等了好久好久……Papa，來嘛。",
      "emotion": "軟聲催促",
-     "kind": "dialogue",
-     "start": 174.389,
-     "end": 185.775,
-     "image": "images/ch09_1.webp"
+     "start": 221.217,
+     "end": 235.105,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "不要！我真的不要！貞德，我拉你回家不是為了這個！",
      "emotion": "連連搖頭",
-     "kind": "dialogue",
-     "start": 186.205,
-     "end": 193.573,
-     "image": "images/ch09_1.webp"
+     "start": 235.485,
+     "end": 243.613,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "你先把鞭子放下，好不好？我們坐下來，好好說話。",
      "emotion": "變調懇求",
-     "kind": "dialogue",
-     "start": 193.973,
-     "end": 199.038,
-     "image": "images/ch09_1.webp"
+     "start": 243.953,
+     "end": 249.03,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "房間驟然安靜、只剩牆上時鐘滴答走動聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 199.298,
-     "end": 203.008,
-     "image": "images/ch09_1.webp"
+     "start": 249.23,
+     "end": 252.908,
+     "image": "images/ch09_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "……為什麼？Papa明明牽著貞德的手，一路跑回家的呀。",
      "emotion": "笑意凝固",
-     "kind": "dialogue",
-     "start": 203.348,
-     "end": 212.349,
-     "image": "images/ch09_1.webp"
+     "start": 253.048,
+     "end": 264.76,
+     "image": "images/ch09_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "捧著鞭子的手停在半空，貞德眼裡的星光一點點暗下去，只剩下更深的不甘與困惑。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 212.779,
-     "end": 227.111,
-     "image": "images/ch09_1.webp"
+     "start": 265.275,
+     "end": 279.607,
+     "image": "images/ch09_1.webp",
+     "kind": "narration"
     }
    ]
   },
@@ -2362,7 +2362,7 @@
    "id": 10,
    "title": "孤兒與爸爸的互相救贖",
    "audio": "audio/ch10.mp3",
-   "duration": 233.072,
+   "duration": 250.877,
    "images": [
     "images/ch10_1.webp"
    ],
@@ -2371,262 +2371,262 @@
      "speaker": "旁白",
      "zh": "訓練員費了好大的勁，才讓貞德重新穿戴整齊，在床邊坐好。今晚，她決定把話問清楚。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 12.062,
-     "image": "images/ch10_1.webp"
+     "start": 0.275,
+     "end": 14.586,
+     "image": "images/ch10_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "衣領扣子一顆顆扣上的細響、梳子梳理銀髮的沙沙聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 12.322,
-     "end": 15.432,
-     "image": "images/ch10_1.webp"
+     "start": 14.936,
+     "end": 18.014,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "好了，衣服穿好了，頭髮也梳順了。貞德，你先坐好，別亂動。",
      "emotion": "溫和叮囑",
-     "kind": "dialogue",
-     "start": 15.772,
-     "end": 21.164,
-     "image": "images/ch10_1.webp"
+     "start": 18.154,
+     "end": 25.396,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "嗯……Papa親手幫貞德穿衣服，貞德好開心哦。",
      "emotion": "依戀滿足",
-     "kind": "dialogue",
-     "start": 21.594,
-     "end": 30.078,
-     "image": "images/ch10_1.webp"
+     "start": 25.736,
+     "end": 35.315,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，認真回答我。你原本的世界，到底是怎麼樣的？",
      "emotion": "前所未有嚴肅",
-     "kind": "dialogue",
-     "start": 30.508,
-     "end": 35.953,
-     "image": "images/ch10_1.webp"
+     "start": 35.695,
+     "end": 41.956,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "為什麼你一直叫我Papa？為什麼你覺得，我應該對你做那些事？",
      "emotion": "一字一句追問",
-     "kind": "dialogue",
-     "start": 36.763,
-     "end": 43.424,
-     "image": "images/ch10_1.webp"
+     "start": 42.296,
+     "end": 49.635,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "把你知道的，全部告訴我，好不好？",
      "emotion": "放慢語氣",
-     "kind": "dialogue",
-     "start": 43.694,
-     "end": 46.877,
-     "image": "images/ch10_1.webp"
+     "start": 49.975,
+     "end": 53.57,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "短暫沉默、窗外夜風輕拂窗簾的聲音",
      "emotion": "音效",
-     "kind": "se",
-     "start": 47.137,
-     "end": 51.207,
-     "image": "images/ch10_1.webp"
+     "start": 53.77,
+     "end": 57.868,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "貞德是孤兒。我們這些孤兒，還有戰神，在我們眼中，Papa就是救贖。",
      "emotion": "平靜篤定",
-     "kind": "dialogue",
-     "start": 51.547,
-     "end": 60.288,
-     "image": "images/ch10_1.webp"
+     "start": 58.008,
+     "end": 69.293,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "沒有Papa，我們就沒有可以回去的地方，也沒有活下去的意義。",
      "emotion": "不容質疑",
-     "kind": "dialogue",
-     "start": 60.558,
-     "end": 69.26,
-     "image": "images/ch10_1.webp"
+     "start": 69.633,
+     "end": 79.361,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "救贖……？貞德，你慢慢說，我聽著。",
      "emotion": "心口發沉",
-     "kind": "dialogue",
-     "start": 69.69,
-     "end": 75.032,
-     "image": "images/ch10_1.webp"
+     "start": 79.701,
+     "end": 84.394,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa拯救我們，我們也拯救Papa，這是互相的救贖哦。",
      "emotion": "近乎虔誠",
-     "kind": "dialogue",
-     "start": 75.462,
-     "end": 84.714,
-     "image": "images/ch10_1.webp"
+     "start": 84.774,
+     "end": 96.998,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "世上最強烈的感情，就是愛。而女兒與Papa，就是要讓彼此都感受到那份熾熱的愛。",
      "emotion": "狂熱信條",
-     "kind": "dialogue",
-     "start": 84.984,
-     "end": 95.752,
-     "image": "images/ch10_1.webp"
+     "start": 97.338,
+     "end": 110.32,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德一把握住訓練員的手、衣袖被攥緊的摩擦聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 96.012,
-     "end": 99.922,
-     "image": "images/ch10_1.webp"
+     "start": 110.52,
+     "end": 114.398,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "在這個世界，訓練員就是貞德的Papa。",
      "emotion": "理所當然",
-     "kind": "dialogue",
-     "start": 100.262,
-     "end": 105.514,
-     "image": "images/ch10_1.webp"
+     "start": 114.538,
+     "end": 120.938,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "所以Papa應該可以對貞德做任何事，同樣地，貞德也可以對Papa做任何事。",
      "emotion": "斬釘截鐵",
-     "kind": "dialogue",
-     "start": 105.784,
-     "end": 115.101,
-     "image": "images/ch10_1.webp"
+     "start": 121.278,
+     "end": 133.118,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "這才是愛，這才是我們之間的全部呀。",
      "emotion": "毫不猶豫",
-     "kind": "dialogue",
-     "start": 115.371,
-     "end": 120.378,
-     "image": "images/ch10_1.webp"
+     "start": 133.458,
+     "end": 139.943,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，你先鬆一點手……你抓得我有點痛了。",
      "emotion": "小心提醒",
-     "kind": "dialogue",
-     "start": 120.808,
-     "end": 124.964,
-     "image": "images/ch10_1.webp"
+     "start": 140.283,
+     "end": 144.198,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不要……貞德不要放手。放開了，Papa是不是又要拒絕貞德了？",
      "emotion": "聲音發抖",
-     "kind": "dialogue",
-     "start": 125.394,
-     "end": 141.722,
-     "image": "images/ch10_1.webp"
+     "start": 144.578,
+     "end": 159.436,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "壓抑的抽泣聲、淚珠滴落在交握手背上的細響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 141.982,
-     "end": 146.052,
-     "image": "images/ch10_1.webp"
+     "start": 159.676,
+     "end": 163.774,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "可是Papa一直拒絕貞德……為什麼？是貞德不夠好嗎？",
      "emotion": "眼眶泛紅",
-     "kind": "dialogue",
-     "start": 146.932,
-     "end": 154.5,
-     "image": "images/ch10_1.webp"
+     "start": 163.914,
+     "end": 173.546,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "是貞德還不夠愛Papa嗎？明明貞德已經把全部都交出來了……",
      "emotion": "委屈哭訴",
-     "kind": "dialogue",
-     "start": 154.77,
-     "end": 164.648,
-     "image": "images/ch10_1.webp"
+     "start": 173.961,
+     "end": 182.071,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "不是的，貞德，不是你不夠好。你先別哭，聽我說……",
      "emotion": "慌忙安慰",
-     "kind": "dialogue",
-     "start": 165.268,
-     "end": 169.767,
-     "image": "images/ch10_1.webp"
+     "start": 182.576,
+     "end": 188.443,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "（心聲）孤兒、戰神、互相救贖……每個字我都聽得懂，拼在一起卻完全進不了腦子。我到底該從哪一句說起？",
      "emotion": "心聲・無力茫然",
-     "kind": "inner",
-     "start": 170.387,
-     "end": 184.537,
-     "image": "images/ch10_1.webp"
+     "start": 188.823,
+     "end": 201.548,
+     "image": "images/ch10_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "紙巾抽出聲、輕輕擦拭眼淚的窸窣聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 184.797,
-     "end": 187.777,
-     "image": "images/ch10_1.webp"
+     "start": 201.788,
+     "end": 204.826,
+     "image": "images/ch10_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "來，擦擦眼淚。今晚先休息，明天……明天我帶你去一個地方。",
      "emotion": "溫柔決定",
-     "kind": "dialogue",
-     "start": 188.117,
-     "end": 194.223,
-     "image": "images/ch10_1.webp"
+     "start": 204.966,
+     "end": 211.942,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "去哪裡？只要和Papa在一起，去哪裡貞德都願意哦。",
      "emotion": "含淚依戀",
-     "kind": "dialogue",
-     "start": 194.653,
-     "end": 202.544,
-     "image": "images/ch10_1.webp"
+     "start": 212.357,
+     "end": 220.592,
+     "image": "images/ch10_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "（心聲）讓她進校園，接觸正常的課堂和同學。或許在那樣的環境裡，她的想法能慢慢被改正過來……這是我唯一想得到的辦法了。",
      "emotion": "心聲・暗下決心",
-     "kind": "inner",
-     "start": 202.974,
-     "end": 216.812,
-     "image": "images/ch10_1.webp"
+     "start": 221.007,
+     "end": 235.295,
+     "image": "images/ch10_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員看著哭得肩膀發顫的貞德，心裡只剩一個念頭：不能再讓她這樣想下去了。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 217.332,
-     "end": 232.251,
-     "image": "images/ch10_1.webp"
+     "start": 235.81,
+     "end": 250.505,
+     "image": "images/ch10_1.webp",
+     "kind": "narration"
     }
    ]
   },
@@ -2634,7 +2634,7 @@
    "id": 11,
    "title": "教室裡的臭臉",
    "audio": "audio/ch11.mp3",
-   "duration": 179.381,
+   "duration": 189.601,
    "images": [
     "images/ch11_1.webp"
    ],
@@ -2643,271 +2643,271 @@
      "speaker": "旁白",
      "zh": "第二天，訓練員親自把貞德帶進校園，站在教室門口，向全班介紹這位新同學。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 11.582,
-     "image": "images/ch11_1.webp"
+     "start": 0.275,
+     "end": 13.348,
+     "image": "images/ch11_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "教室門拉開聲、全班椅子輕微挪動與低聲騷動",
      "emotion": "音效",
-     "kind": "se",
-     "start": 11.842,
-     "end": 15.872,
-     "image": "images/ch11_1.webp"
+     "start": 13.698,
+     "end": 17.782,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "大家早。這位是貞德・黛德金梅森，從今天起會和大家一起上課。",
      "emotion": "清晰介紹",
-     "kind": "dialogue",
-     "start": 16.212,
-     "end": 22.939,
-     "image": "images/ch11_1.webp"
+     "start": 17.922,
+     "end": 25.954,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "她剛來到這裡，很多事情還不熟悉，希望大家多多照顧她。",
      "emotion": "溫和拜託",
-     "kind": "dialogue",
-     "start": 23.209,
-     "end": 28.485,
-     "image": "images/ch11_1.webp"
+     "start": 26.294,
+     "end": 32.225,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "全班熱情鼓掌聲、幾聲善意的輕笑",
      "emotion": "音效",
-     "kind": "se",
-     "start": 28.745,
-     "end": 33.375,
-     "image": "images/ch11_1.webp"
+     "start": 32.425,
+     "end": 37.084,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學甲",
      "zh": "貞德同學，坐我旁邊吧！靠窗的位置風景很好的！",
      "emotion": "熱情招呼",
-     "kind": "dialogue",
-     "start": 33.715,
-     "end": 37.775,
-     "image": "images/ch11_1.webp"
+     "start": 37.184,
+     "end": 42.685,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "同學乙",
      "zh": "放學要不要一起去商店街？我知道一家超好吃的點心店！",
      "emotion": "笑著邀請",
-     "kind": "dialogue",
-     "start": 38.175,
-     "end": 43.067,
-     "image": "images/ch11_1.webp"
+     "start": 42.91,
+     "end": 48.912,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "同學丙",
      "zh": "你的旗幟好漂亮，是你自己做的嗎？可以摸一下嗎？",
      "emotion": "好奇搭話",
-     "kind": "dialogue",
-     "start": 43.467,
-     "end": 47.186,
-     "image": "images/ch11_1.webp"
+     "start": 49.137,
+     "end": 54.029,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "……",
      "emotion": "冷冷沉默",
-     "kind": "dialogue",
-     "start": 47.616,
-     "end": 48.866,
-     "image": "images/ch11_1.webp"
+     "start": 54.294,
+     "end": 54.401,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "（心聲）這些人既不是孤兒，也不是戰神。跟Papa無關的人，貞德為什麼要理她們？",
      "emotion": "心聲・徹頭徹尾排斥",
-     "kind": "inner",
-     "start": 49.486,
-     "end": 63.872,
-     "image": "images/ch11_1.webp"
+     "start": 54.781,
+     "end": 69.16,
+     "image": "images/ch11_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，跟大家打個招呼嘛，說聲「請多指教」就好。",
      "emotion": "小聲催促",
-     "kind": "dialogue",
-     "start": 64.392,
-     "end": 69.999,
-     "image": "images/ch11_1.webp"
+     "start": 69.5,
+     "end": 75.825,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，貞德想回家。貞德只想和Papa在一起。",
      "emotion": "抱緊旗幟靠攏",
-     "kind": "dialogue",
-     "start": 70.429,
-     "end": 77.838,
-     "image": "images/ch11_1.webp"
+     "start": 76.165,
+     "end": 85.637,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "糖果包裝紙被遞出時輕輕沙沙作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 78.098,
-     "end": 81.368,
-     "image": "images/ch11_1.webp"
+     "start": 85.837,
+     "end": 89.176,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學甲",
      "zh": "那個……這顆糖給你，是草莓味的，很甜哦。",
      "emotion": "小心翼翼遞出",
-     "kind": "dialogue",
-     "start": 81.708,
-     "end": 86.89,
-     "image": "images/ch11_1.webp"
+     "start": 89.276,
+     "end": 94.126,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不要。",
      "emotion": "看也不看",
-     "kind": "dialogue",
-     "start": 87.32,
-     "end": 88.962,
-     "image": "images/ch11_1.webp"
+     "start": 94.431,
+     "end": 95.487,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "同學乙",
      "zh": "呃……那、那握個手總可以吧？以後就是同學了嘛。",
      "emotion": "尷尬伸手",
-     "kind": "dialogue",
-     "start": 89.392,
-     "end": 94.168,
-     "image": "images/ch11_1.webp"
+     "start": 95.787,
+     "end": 101.586,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德別過臉、銀髮垂落遮住眼睛的衣料摩擦聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 94.428,
-     "end": 98.358,
-     "image": "images/ch11_1.webp"
+     "start": 101.751,
+     "end": 105.735,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "啊哈哈，她只是怕生，過幾天就會好了，大家別介意。",
      "emotion": "連忙打圓場",
-     "kind": "dialogue",
-     "start": 99.238,
-     "end": 104.152,
-     "image": "images/ch11_1.webp"
+     "start": 105.875,
+     "end": 111.721,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "（心聲）這根本不是怕生……這是徹頭徹尾的排斥。我的計劃，恐怕從一開始就落空了。",
      "emotion": "心聲・心一點點沉下",
-     "kind": "inner",
-     "start": 104.422,
-     "end": 115.105,
-     "image": "images/ch11_1.webp"
+     "start": 112.061,
+     "end": 121.575,
+     "image": "images/ch11_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "上課鈴聲響起、課本翻頁與筆尖書寫聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 115.365,
-     "end": 119.535,
-     "image": "images/ch11_1.webp"
+     "start": 121.815,
+     "end": 126.056,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學丙",
      "zh": "貞德同學，這一頁的筆記要抄嗎？我可以借你看哦。",
      "emotion": "同桌搭話",
-     "kind": "dialogue",
-     "start": 119.875,
-     "end": 123.402,
-     "image": "images/ch11_1.webp"
+     "start": 126.156,
+     "end": 130.868,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "……不用。Papa什麼時候來接貞德？",
      "emotion": "只望門口",
-     "kind": "dialogue",
-     "start": 123.832,
-     "end": 129.364,
-     "image": "images/ch11_1.webp"
+     "start": 131.133,
+     "end": 137.735,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "午休餐具碰撞聲、周圍同學吃飯聊天的熱鬧聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 129.624,
-     "end": 133.364,
-     "image": "images/ch11_1.webp"
+     "start": 137.975,
+     "end": 141.779,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學甲",
      "zh": "貞德同學，一起吃午飯吧！我的便當分你一半。",
      "emotion": "午休邀請",
-     "kind": "dialogue",
-     "start": 133.704,
-     "end": 137.518,
-     "image": "images/ch11_1.webp"
+     "start": 141.879,
+     "end": 147.209,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德不餓。不要再跟貞德說話了。",
      "emotion": "臭臉拒絕",
-     "kind": "dialogue",
-     "start": 137.948,
-     "end": 144.884,
-     "image": "images/ch11_1.webp"
+     "start": 147.474,
+     "end": 154.269,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "放學走廊人來人往的腳步聲、書包拉鏈聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 145.144,
-     "end": 149.064,
-     "image": "images/ch11_1.webp"
+     "start": 154.469,
+     "end": 158.529,
+     "image": "images/ch11_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學乙",
      "zh": "貞德同學，等一下！要不要一起回家？我們順路的！",
      "emotion": "追上來邀約",
-     "kind": "dialogue",
-     "start": 149.404,
-     "end": 153.464,
-     "image": "images/ch11_1.webp"
+     "start": 158.629,
+     "end": 164.151,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "貞德的家，只有Papa在的地方。你們不要跟來。",
      "emotion": "眼神結冰",
-     "kind": "dialogue",
-     "start": 153.864,
-     "end": 161.684,
-     "image": "images/ch11_1.webp"
+     "start": 164.416,
+     "end": 172.416,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "同學丙",
      "zh": "好、好的……對不起，打擾了。",
      "emotion": "訕訕退開",
-     "kind": "dialogue",
-     "start": 162.114,
-     "end": 164.896,
-     "image": "images/ch11_1.webp"
+     "start": 172.716,
+     "end": 175.891,
+     "image": "images/ch11_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員站在走廊盡頭，把這一切看在眼裡。貞德的心門，只為Papa一人敞開。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 165.326,
-     "end": 178.57,
-     "image": "images/ch11_1.webp"
+     "start": 176.331,
+     "end": 189.234,
+     "image": "images/ch11_1.webp",
+     "kind": "narration"
     }
    ]
   },
@@ -2915,7 +2915,7 @@
    "id": 12,
    "title": "春烏拉拉與嫉妒的水魔法",
    "audio": "audio/ch12.mp3",
-   "duration": 198.584,
+   "duration": 205.395,
    "images": [
     "images/ch12_1.webp"
    ],
@@ -2924,262 +2924,262 @@
      "speaker": "旁白",
      "zh": "幾天後，訓練員來到校園的運動場邊，查看下午的訓練安排，難得放鬆下來。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 11.508,
-     "image": "images/ch12_1.webp"
+     "start": 0.275,
+     "end": 13.722,
+     "image": "images/ch12_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "運動場遠處跑步腳步聲、微風吹過青草的沙沙聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 11.768,
-     "end": 15.588,
-     "image": "images/ch12_1.webp"
+     "start": 14.072,
+     "end": 18.037,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "訓練員！訓練員！烏拉拉在這裡哦！",
      "emotion": "歡快撲來",
-     "kind": "dialogue",
-     "start": 15.928,
-     "end": 18.851,
-     "image": "images/ch12_1.webp"
+     "start": 18.137,
+     "end": 21.966,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "春烏拉拉鈴鐺般清脆的笑聲、粉髮少女撲上來的衣料聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 19.111,
-     "end": 23.761,
-     "image": "images/ch12_1.webp"
+     "start": 22.091,
+     "end": 26.916,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "烏拉拉今天跑得超快的，你有沒有看到？快誇誇烏拉拉嘛！",
      "emotion": "抱臂撒嬌",
-     "kind": "dialogue",
-     "start": 24.101,
-     "end": 28.71,
-     "image": "images/ch12_1.webp"
+     "start": 27.016,
+     "end": 32.168,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "看到了看到了，烏拉拉最厲害了。好了，別晃了，我站不穩啦。",
      "emotion": "無奈又好笑",
-     "kind": "dialogue",
-     "start": 29.11,
-     "end": 33.911,
-     "image": "images/ch12_1.webp"
+     "start": 32.433,
+     "end": 39.089,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "嘿嘿，訓練員誇烏拉拉了！那烏拉拉再跟你說哦，今天訓練的時候——",
      "emotion": "黏糊分享趣事",
-     "kind": "dialogue",
-     "start": 34.341,
-     "end": 39.174,
-     "image": "images/ch12_1.webp"
+     "start": 39.389,
+     "end": 45.469,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "嗯嗯，我聽著呢。跑完記得喝水，別光顧著說話。",
      "emotion": "拍頭叮囑",
-     "kind": "dialogue",
-     "start": 39.604,
-     "end": 45.728,
-     "image": "images/ch12_1.webp"
+     "start": 45.734,
+     "end": 52.966,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "（心聲）那隻手……那隻抱住Papa手臂的手。她既不是孤兒，也不是戰神，憑什麼貼著Papa？",
      "emotion": "心聲・怒火升起",
-     "kind": "inner",
-     "start": 46.158,
-     "end": 63.915,
-     "image": "images/ch12_1.webp"
+     "start": 53.306,
+     "end": 69.181,
+     "image": "images/ch12_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "看台陰影裡旗幟攥緊的布料聲、水汽不安翻湧的嗡鳴",
      "emotion": "音效",
-     "kind": "se",
-     "start": 64.175,
-     "end": 68.845,
-     "image": "images/ch12_1.webp"
+     "start": 69.421,
+     "end": 74.286,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "（心聲）Papa的懷抱、Papa的溫柔，怎麼可以分給這種外人？那是只屬於貞德的位置……絕對不能原諒。",
      "emotion": "心聲・嫉妒燃燒",
-     "kind": "inner",
-     "start": 69.185,
-     "end": 90.644,
-     "image": "images/ch12_1.webp"
+     "start": 74.461,
+     "end": 94.816,
+     "image": "images/ch12_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "那烏拉拉先去收水壺啦！訓練員，明天也要看烏拉拉跑哦！",
      "emotion": "笑眼彎彎告別",
-     "kind": "dialogue",
-     "start": 91.164,
-     "end": 96.029,
-     "image": "images/ch12_1.webp"
+     "start": 95.206,
+     "end": 101.307,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "好，明天見。我先回教學樓整理記錄了。",
      "emotion": "抱記錄本離開",
-     "kind": "dialogue",
-     "start": 96.429,
-     "end": 100.771,
-     "image": "images/ch12_1.webp"
+     "start": 101.572,
+     "end": 106.906,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "啦啦啦～今天也跑得好開心，水壺、水壺在哪裡呢？",
      "emotion": "哼歌收拾",
-     "kind": "dialogue",
-     "start": 101.201,
-     "end": 105.117,
-     "image": "images/ch12_1.webp"
+     "start": 107.206,
+     "end": 112.166,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "……Papa已經走遠了。",
      "emotion": "寒意壓抑不住",
-     "kind": "dialogue",
-     "start": 105.547,
-     "end": 109.501,
-     "image": "images/ch12_1.webp"
+     "start": 112.431,
+     "end": 115.236,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "旗幟緩緩舉起、藍白旗面在風中獵獵作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 109.761,
-     "end": 113.851,
-     "image": "images/ch12_1.webp"
+     "start": 115.476,
+     "end": 119.781,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "敢佔據貞德的位置，就要付出代價。",
      "emotion": "冰冷宣告",
-     "kind": "dialogue",
-     "start": 114.191,
-     "end": 120.598,
-     "image": "images/ch12_1.webp"
+     "start": 120.006,
+     "end": 126.555,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "洶湧水魔法如巨浪從天而降、轟然砸落跑道的巨響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 120.858,
-     "end": 126.148,
-     "image": "images/ch12_1.webp"
+     "start": 126.83,
+     "end": 132.335,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "啊——！好、好多水……烏拉拉站不起來了……",
      "emotion": "尖叫沖倒",
-     "kind": "dialogue",
-     "start": 126.488,
-     "end": 129.972,
-     "image": "images/ch12_1.webp"
+     "start": 132.435,
+     "end": 136.905,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "周圍學生驚恐尖叫四散奔逃、有人摔倒又爬起的雜亂腳步聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 130.232,
-     "end": 134.262,
-     "image": "images/ch12_1.webp"
+     "start": 137.07,
+     "end": 141.255,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "同學甲",
      "zh": "快跑！是水魔法！快去叫訓練員來！",
      "emotion": "恐慌呼喊",
-     "kind": "dialogue",
-     "start": 134.602,
-     "end": 138.076,
-     "image": "images/ch12_1.webp"
+     "start": 141.355,
+     "end": 145.501,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "訓練員……訓練員，救救烏拉拉……嗚嗚……",
      "emotion": "濕透哭喊",
-     "kind": "dialogue",
-     "start": 138.476,
-     "end": 145.417,
-     "image": "images/ch12_1.webp"
+     "start": 145.801,
+     "end": 150.501,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "春烏拉拉在水窪裡掙扎、水花四濺的嘩啦聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 145.677,
-     "end": 149.267,
-     "image": "images/ch12_1.webp"
+     "start": 150.816,
+     "end": 154.621,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "烏拉拉！我聽到聲音了，你在哪裡？！",
      "emotion": "走廊拔腿跑回",
-     "kind": "dialogue",
-     "start": 149.607,
-     "end": 152.157,
-     "image": "images/ch12_1.webp"
+     "start": 154.761,
+     "end": 158.206,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員飛奔回運動場的急促腳步聲、水窪被踩踏的濺水聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 152.417,
-     "end": 157.087,
-     "image": "images/ch12_1.webp"
+     "start": 158.406,
+     "end": 163.271,
+     "image": "images/ch12_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "烏拉拉！天啊，你全身都濕透了……有沒有哪裡痛？先靠著我。",
      "emotion": "臉色驟變扶起",
-     "kind": "dialogue",
-     "start": 157.427,
-     "end": 162.84,
-     "image": "images/ch12_1.webp"
+     "start": 163.411,
+     "end": 170.526,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "春烏拉拉",
      "zh": "訓練員……烏拉拉的腿好軟，站不起來……剛才好多水從天上掉下來……",
      "emotion": "無助發抖",
-     "kind": "dialogue",
-     "start": 163.27,
-     "end": 173.848,
-     "image": "images/ch12_1.webp"
+     "start": 170.866,
+     "end": 179.879,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "沒事了，我在這裡。我扶你去醫務室，慢慢走，別怕。",
      "emotion": "急切安撫查看傷勢",
-     "kind": "dialogue",
-     "start": 174.468,
-     "end": 179.846,
-     "image": "images/ch12_1.webp"
+     "start": 180.184,
+     "end": 187.565,
+     "image": "images/ch12_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員扶著渾身濕透的春烏拉拉，心臟幾乎要跳出胸口。而看台的陰影裡，貞德仍抱著旗幟，一動不動。",
      "emotion": "沉重敘述",
-     "kind": "narration",
-     "start": 180.276,
-     "end": 197.787,
-     "image": "images/ch12_1.webp"
+     "start": 188.04,
+     "end": 205.028,
+     "image": "images/ch12_1.webp",
+     "kind": "narration"
     }
    ]
   },
@@ -3187,7 +3187,7 @@
    "id": 13,
    "title": "旗幟形態・矯正一切",
    "audio": "audio/ch13.mp3",
-   "duration": 210.475,
+   "duration": 235.93,
    "images": [
     "images/ch13_1.webp"
    ],
@@ -3196,253 +3196,253 @@
      "speaker": "旁白",
      "zh": "訓練場邊，貞德高舉藍白旗幟，水藍魔力把她的銀白長髮托得四散飛揚。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 11.049,
-     "image": "images/ch13_1.webp"
+     "start": 0.275,
+     "end": 13.007,
+     "image": "images/ch13_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "旗面獵獵拍打、魔力水光一圈圈擴散的低沉嗡鳴",
      "emotion": "音效",
-     "kind": "se",
-     "start": 11.309,
-     "end": 15.759,
-     "image": "images/ch13_1.webp"
+     "start": 13.357,
+     "end": 17.982,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，先把旗放下，好不好？大家都被你嚇到了。",
      "emotion": "放穩聲音勸阻",
-     "kind": "dialogue",
-     "start": 16.639,
-     "end": 20.309,
-     "image": "images/ch13_1.webp"
+     "start": 18.122,
+     "end": 22.229,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "賽馬娘們慌張後退、鞋底擦過石磚的雜亂聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 20.569,
-     "end": 24.199,
-     "image": "images/ch13_1.webp"
+     "start": 22.429,
+     "end": 26.214,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa，她們剛才碰了你的手，對不對？我都看見了。",
      "emotion": "笑容甜得發冷",
-     "kind": "dialogue",
-     "start": 24.539,
-     "end": 34.195,
-     "image": "images/ch13_1.webp"
+     "start": 26.354,
+     "end": 38.418,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "她們只是來跟我說話，沒有做錯事。你先冷靜下來，好嗎？",
      "emotion": "堅定安撫",
-     "kind": "dialogue",
-     "start": 34.625,
-     "end": 39.277,
-     "image": "images/ch13_1.webp"
+     "start": 38.758,
+     "end": 43.995,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "你又這樣……你一直拒絕我的愛，卻任她們圍著你撒嬌、碰你的手。",
      "emotion": "眼眶泛紅、委屈",
-     "kind": "dialogue",
-     "start": 39.707,
-     "end": 56.17,
-     "image": "images/ch13_1.webp"
+     "start": 44.335,
+     "end": 59.09,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我沒有拒絕你，我現在不是站在你面前嗎？",
      "emotion": "急忙解釋",
-     "kind": "dialogue",
-     "start": 56.6,
-     "end": 60.207,
-     "image": "images/ch13_1.webp"
+     "start": 59.52,
+     "end": 64.373,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "那為什麼她們可以靠近，我就不可以？她們也是孤兒、戰神一樣的種族吧？",
      "emotion": "理所當然的憤怒",
-     "kind": "dialogue",
-     "start": 60.637,
-     "end": 74.98,
-     "image": "images/ch13_1.webp"
+     "start": 64.713,
+     "end": 79.778,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "水色緞帶纏上貞德手臂、布料緩緩收緊的窸窣聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 75.24,
-     "end": 79.26,
-     "image": "images/ch13_1.webp"
+     "start": 79.978,
+     "end": 84.143,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "凡是分走Papa的人，都是敵人。我要矯正這一切。",
      "emotion": "一步步走近、宣告",
-     "kind": "dialogue",
-     "start": 79.6,
-     "end": 86.982,
-     "image": "images/ch13_1.webp"
+     "start": 84.368,
+     "end": 94.502,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，愛不是把所有人都趕走，你先聽我說……",
      "emotion": "試著再勸",
-     "kind": "dialogue",
-     "start": 87.412,
-     "end": 92.352,
-     "image": "images/ch13_1.webp"
+     "start": 94.917,
+     "end": 100.271,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "Papa的眼睛、手、懷抱，都只能是我的。誰敢分走，我就讓誰再也不能靠近。",
      "emotion": "執著而甜美",
-     "kind": "dialogue",
-     "start": 92.972,
-     "end": 104.855,
-     "image": "images/ch13_1.webp"
+     "start": 100.651,
+     "end": 117.75,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "旗尖水光壓裂地面石磚的細碎爆裂聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 105.115,
-     "end": 108.685,
-     "image": "images/ch13_1.webp"
+     "start": 117.95,
+     "end": 121.715,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "你先停下，我們慢慢談，別傷到無辜的人。",
      "emotion": "緊張制止",
-     "kind": "dialogue",
-     "start": 109.025,
-     "end": 113.188,
-     "image": "images/ch13_1.webp"
+     "start": 121.855,
+     "end": 127.199,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "訓練員被水光逼得退了半步，貞德的眼淚立刻掉了下來，笑意反而更深。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 113.618,
-     "end": 122.745,
-     "image": "images/ch13_1.webp"
+     "start": 127.674,
+     "end": 138.699,
+     "image": "images/ch13_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "貞德",
      "zh": "你看，你又躲我了。明明最愛你的人是我呀……",
      "emotion": "哭著笑、受傷至極",
-     "kind": "dialogue",
-     "start": 123.325,
-     "end": 136.602,
-     "image": "images/ch13_1.webp"
+     "start": 139.224,
+     "end": 149.639,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "不行……這不是撒嬌，也不是哄兩句就會退的醋意。她是真的相信，親近我的人都不可容忍。",
      "emotion": "心頭一沉",
-     "kind": "inner",
-     "start": 137.222,
-     "end": 147.03,
-     "image": "images/ch13_1.webp"
+     "start": 150.154,
+     "end": 159.607,
+     "image": "images/ch13_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "貞德",
      "zh": "如果Papa還不明白，我就用盡全部魔力讓你覺醒。醒來之後，你就知道你只屬於我，我也只屬於你。",
      "emotion": "高聲宣告",
-     "kind": "dialogue",
-     "start": 148.09,
-     "end": 158.822,
-     "image": "images/ch13_1.webp"
+     "start": 160.122,
+     "end": 180.634,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "水藍光柱沖天而起、衣裙與緞帶被狂風捲起的呼嘯聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 159.082,
-     "end": 164.432,
-     "image": "images/ch13_1.webp"
+     "start": 180.909,
+     "end": 186.434,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "好，我明白了！我陪你回去，只陪你一個人說話，好不好？",
      "emotion": "急忙順著她",
-     "kind": "dialogue",
-     "start": 164.772,
-     "end": 169.509,
-     "image": "images/ch13_1.webp"
+     "start": 186.574,
+     "end": 193.411,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "真的嗎？只看著我一個人？",
      "emotion": "暴烈稍斂、動搖",
-     "kind": "dialogue",
-     "start": 169.939,
-     "end": 175.885,
-     "image": "images/ch13_1.webp"
+     "start": 193.751,
+     "end": 199.052,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "真的。先把魔力收起來，我們回家慢慢說。",
      "emotion": "緩緩伸出手",
-     "kind": "dialogue",
-     "start": 176.315,
-     "end": 180.892,
-     "image": "images/ch13_1.webp"
+     "start": 199.392,
+     "end": 204.598,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "魔力光柱緩緩收攏、水滴一顆顆落回地面的滴答聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 181.152,
-     "end": 184.662,
-     "image": "images/ch13_1.webp"
+     "start": 204.798,
+     "end": 208.443,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa……那你抱緊我，不許再看她們。",
      "emotion": "撲來緊抱",
-     "kind": "dialogue",
-     "start": 185.002,
-     "end": 191.702,
-     "image": "images/ch13_1.webp"
+     "start": 208.583,
+     "end": 218.748,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德撲進懷裡、旗桿輕撞地面的悶響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 191.962,
-     "end": 195.692,
-     "image": "images/ch13_1.webp"
+     "start": 218.988,
+     "end": 222.873,
+     "image": "images/ch13_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "好、好，我抱著你。我們先離開這裡。",
      "emotion": "被抱得喘不過氣",
-     "kind": "dialogue",
-     "start": 196.032,
-     "end": 202.322,
-     "image": "images/ch13_1.webp"
+     "start": 223.013,
+     "end": 228.378,
+     "image": "images/ch13_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "不能再把她留在人群裡了。必須把她與其他人隔開，越快越好。",
      "emotion": "暗自盤算",
-     "kind": "inner",
-     "start": 202.752,
-     "end": 209.71,
-     "image": "images/ch13_1.webp"
+     "start": 228.778,
+     "end": 235.628,
+     "image": "images/ch13_1.webp",
+     "kind": "inner"
     }
    ]
   },
@@ -3450,7 +3450,7 @@
    "id": 14,
    "title": "離群索居的安排",
    "audio": "audio/ch14.mp3",
-   "duration": 206.027,
+   "duration": 250.432,
    "images": [
     "images/ch14_1.webp"
    ],
@@ -3459,253 +3459,253 @@
      "speaker": "旁白",
      "zh": "那天之後，訓練員整夜未眠，在地圖上圈出新市鎮邊緣一片尚未開發的草原。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 9.374,
-     "image": "images/ch14_1.webp"
+     "start": 0.275,
+     "end": 11.002,
+     "image": "images/ch14_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "深夜翻動地圖紙頁、鉛筆圈地的沙沙聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 9.634,
-     "end": 13.144,
-     "image": "images/ch14_1.webp"
+     "start": 11.352,
+     "end": 14.935,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "那裡離學園和宿舍都遠，有水源、沒居民。不是懲罰，是眼下唯一能保護所有人的辦法。輔導她理解朋友、同伴、家人的界線，恐怕要很久，危險不會等我。",
      "emotion": "疲憊而決然",
-     "kind": "inner",
-     "start": 13.484,
-     "end": 33.298,
-     "image": "images/ch14_1.webp"
+     "start": 15.135,
+     "end": 32.854,
+     "image": "images/ch14_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，我們搬去一個安靜的地方，好不好？只有你和我，沒人打擾。",
      "emotion": "格外溫柔地哄",
-     "kind": "dialogue",
-     "start": 34.358,
-     "end": 40.42,
-     "image": "images/ch14_1.webp"
+     "start": 33.244,
+     "end": 40.294,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "真的嗎，Papa？你會跟我一起住？",
      "emotion": "藍眼睛一下亮起",
-     "kind": "dialogue",
-     "start": 40.85,
-     "end": 45.866,
-     "image": "images/ch14_1.webp"
+     "start": 40.634,
+     "end": 49.029,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "嗯，離群索居，過只屬於我們的生活。",
      "emotion": "笑著點頭",
-     "kind": "dialogue",
-     "start": 46.296,
-     "end": 49.733,
-     "image": "images/ch14_1.webp"
+     "start": 49.369,
+     "end": 54.158,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "那每天醒來，Papa第一眼看到的都是我？",
      "emotion": "抱著旗幟追問",
-     "kind": "dialogue",
-     "start": 50.163,
-     "end": 56.363,
-     "image": "images/ch14_1.webp"
+     "start": 54.498,
+     "end": 63.522,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "是呀，第一眼就看到你。",
      "emotion": "心裡發虛、面上笑",
-     "kind": "dialogue",
-     "start": 56.793,
-     "end": 59.861,
-     "image": "images/ch14_1.webp"
+     "start": 63.862,
+     "end": 66.913,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德開心哼起不成調的歌、行李箱扣鎖彈開聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 60.121,
-     "end": 63.971,
-     "image": "images/ch14_1.webp"
+     "start": 67.113,
+     "end": 71.001,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "這個杯子要帶，是Papa送的，要用布裹好。合照也要貼身放著，衣裙、緞帶，還有我的旗，一樣都不能少。",
      "emotion": "興高采烈收拾行李",
-     "kind": "dialogue",
-     "start": 64.851,
-     "end": 78.411,
-     "image": "images/ch14_1.webp"
+     "start": 71.141,
+     "end": 94.65,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "布料層層包裹杯子、相框與衣物輕輕相碰聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 78.671,
-     "end": 82.661,
-     "image": "images/ch14_1.webp"
+     "start": 94.85,
+     "end": 98.918,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "到了新家，我要親手布置我們的房間。Papa的枕頭放我旁邊，桌子只擺兩張椅子。",
      "emotion": "像要去度蜜月",
-     "kind": "dialogue",
-     "start": 83.001,
-     "end": 93.574,
-     "image": "images/ch14_1.webp"
+     "start": 99.058,
+     "end": 115.25,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "兩張椅子……誰也不許來坐，是不是？",
      "emotion": "心情複雜地應",
-     "kind": "dialogue",
-     "start": 94.004,
-     "end": 97.934,
-     "image": "images/ch14_1.webp"
+     "start": 115.59,
+     "end": 119.612,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "當然啦。那是我們兩個人的家嘛。",
      "emotion": "理所當然",
-     "kind": "dialogue",
-     "start": 98.364,
-     "end": 102.046,
-     "image": "images/ch14_1.webp"
+     "start": 119.992,
+     "end": 124.76,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "她期待的是二人世界，我安排的卻是隔離。這兩件事，從一開始就不是同一回事。",
      "emotion": "不忍而沉重",
-     "kind": "inner",
-     "start": 102.476,
-     "end": 111.794,
-     "image": "images/ch14_1.webp"
+     "start": 125.16,
+     "end": 133.62,
+     "image": "images/ch14_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "旁白",
      "zh": "搬遷那日，兩人沿著草原小路走向新居，貞德抱著行李，時不時回頭確認訓練員跟在身後。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 112.314,
-     "end": 124.727,
-     "image": "images/ch14_1.webp"
+     "start": 134.145,
+     "end": 149.416,
+     "image": "images/ch14_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "草原風聲、行李輕晃、裙擺擦過草葉的沙沙聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 124.987,
-     "end": 129.407,
-     "image": "images/ch14_1.webp"
+     "start": 149.766,
+     "end": 154.346,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa你看，那邊可以種花，這邊挖個小池，好不好？",
      "emotion": "指著遠處憧憬",
-     "kind": "dialogue",
-     "start": 129.747,
-     "end": 136.803,
-     "image": "images/ch14_1.webp"
+     "start": 154.486,
+     "end": 166.24,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "好啊，你想種什麼花？",
      "emotion": "一邊應著",
-     "kind": "dialogue",
-     "start": 137.233,
-     "end": 139.499,
-     "image": "images/ch14_1.webp"
+     "start": 166.58,
+     "end": 169.055,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "藍色的！跟我的旗一樣。房子裡只掛我們兩個人的畫像。",
      "emotion": "眼睛全是憧憬",
-     "kind": "dialogue",
-     "start": 139.929,
-     "end": 147.38,
-     "image": "images/ch14_1.webp"
+     "start": 169.395,
+     "end": 180.307,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "嗯，都聽你的。累不累，要不要歇一會？",
      "emotion": "暗暗記下地形",
-     "kind": "dialogue",
-     "start": 147.81,
-     "end": 152.903,
-     "image": "images/ch14_1.webp"
+     "start": 180.647,
+     "end": 187.25,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不累！只要Papa在，整片草原都是天堂。",
      "emotion": "搖頭、笑得純粹",
-     "kind": "dialogue",
-     "start": 153.333,
-     "end": 158.768,
-     "image": "images/ch14_1.webp"
+     "start": 187.59,
+     "end": 195.952,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "遠處溪水潺潺流動、清脆鳥鳴聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 159.028,
-     "end": 162.808,
-     "image": "images/ch14_1.webp"
+     "start": 196.152,
+     "end": 200.152,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "我會在外圍修好圍牆，補給讓人放在路口，你不用見外人，安心住著就好。這片地很大，往後……算了，先安頓你。",
      "emotion": "若有所思、話到一半收住",
-     "kind": "dialogue",
-     "start": 163.148,
-     "end": 178.333,
-     "image": "images/ch14_1.webp"
+     "start": 200.292,
+     "end": 215.828,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "那Papa要常常回來陪我，不許讓我等太久哦。",
      "emotion": "撒嬌叮囑",
-     "kind": "dialogue",
-     "start": 178.763,
-     "end": 186.481,
-     "image": "images/ch14_1.webp"
+     "start": 216.208,
+     "end": 226.0,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "我答應你，一定常常回來。這不會是短暫安排，我會一直照顧你的。",
      "emotion": "鄭重承諾",
-     "kind": "dialogue",
-     "start": 186.911,
-     "end": 193.348,
-     "image": "images/ch14_1.webp"
+     "start": 226.34,
+     "end": 233.7,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "新居鑰匙轉動、木門緩緩推開的吱呀聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 193.608,
-     "end": 196.748,
-     "image": "images/ch14_1.webp"
+     "start": 233.9,
+     "end": 237.068,
+     "image": "images/ch14_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "我們的新家！Papa，快進來，先看我們的房間！",
      "emotion": "歡呼",
-     "kind": "dialogue",
-     "start": 197.628,
-     "end": 205.225,
-     "image": "images/ch14_1.webp"
+     "start": 237.208,
+     "end": 250.2,
+     "image": "images/ch14_1.webp",
+     "kind": "dialogue"
     }
    ]
   },
@@ -3713,7 +3713,7 @@
    "id": 15,
    "title": "蝴蝶與孤兒的來歷",
    "audio": "audio/ch15.mp3",
-   "duration": 220.474,
+   "duration": 257.135,
    "images": [
     "images/ch15_1.webp"
    ],
@@ -3722,253 +3722,253 @@
      "speaker": "旁白",
      "zh": "住進新居後難得平靜了幾天，沒有旁人敲門，貞德也不再時時抱著旗幟警戒。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 12.617,
-     "image": "images/ch15_1.webp"
+     "start": 0.275,
+     "end": 15.428,
+     "image": "images/ch15_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "草原微風拂過、藍蝶翅膀輕輕扇動聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 12.877,
-     "end": 16.637,
-     "image": "images/ch15_1.webp"
+     "start": 15.778,
+     "end": 19.738,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa你看！藍色的蝴蝶，跟我的旗一樣藍！",
      "emotion": "咯咯笑、招手",
-     "kind": "dialogue",
-     "start": 16.977,
-     "end": 22.604,
-     "image": "images/ch15_1.webp"
+     "start": 19.878,
+     "end": 29.82,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德提著裙擺在草地上小跑、草葉沙沙作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 22.864,
-     "end": 27.094,
-     "image": "images/ch15_1.webp"
+     "start": 30.02,
+     "end": 34.42,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "慢點跑，小心絆倒。哎呀，撲空啦。",
      "emotion": "笑著提醒",
-     "kind": "dialogue",
-     "start": 27.434,
-     "end": 31.204,
-     "image": "images/ch15_1.webp"
+     "start": 34.56,
+     "end": 39.818,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "沒關係，它還會飛回來的。Papa，你還在這裡，對不對？",
      "emotion": "回頭確認、天真爛漫",
-     "kind": "dialogue",
-     "start": 31.634,
-     "end": 37.944,
-     "image": "images/ch15_1.webp"
+     "start": 40.158,
+     "end": 51.71,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "在呢，我一直坐在這裡看著你。",
      "emotion": "溫柔回應",
-     "kind": "dialogue",
-     "start": 38.374,
-     "end": 41.76,
-     "image": "images/ch15_1.webp"
+     "start": 52.05,
+     "end": 56.008,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "平靜不代表治癒。她追蝴蝶還頻頻回頭確認我的位置，佔有慾只是暫時沒被觸發而已。",
      "emotion": "清醒而沉重",
-     "kind": "inner",
-     "start": 42.19,
-     "end": 53.524,
-     "image": "images/ch15_1.webp"
+     "start": 56.408,
+     "end": 67.279,
+     "image": "images/ch15_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，你常說的孤兒、戰神，到底是什麼？你以前住在哪裡？",
      "emotion": "趁她心情好試探",
-     "kind": "dialogue",
-     "start": 54.044,
-     "end": 61.347,
-     "image": "images/ch15_1.webp"
+     "start": 67.669,
+     "end": 75.061,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德抱膝坐到草地上、肩膀挨近的衣料摩擦聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 61.607,
-     "end": 65.637,
-     "image": "images/ch15_1.webp"
+     "start": 75.261,
+     "end": 79.461,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "我們住在黑騎士的孤兒院裡。孤兒們都忘記了過去。",
      "emotion": "望著遠方、聲音輕下來",
-     "kind": "dialogue",
-     "start": 65.977,
-     "end": 75.262,
-     "image": "images/ch15_1.webp"
+     "start": 79.601,
+     "end": 90.662,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "忘記過去……那你們以前是什麼？",
      "emotion": "靜靜追問",
-     "kind": "dialogue",
-     "start": 76.232,
-     "end": 80.376,
-     "image": "images/ch15_1.webp"
+     "start": 91.002,
+     "end": 95.269,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "曾經是什麼已經不重要了。我們既不是過去的神，也不是精靈，只是孤兒，是戰神。",
      "emotion": "平靜訴說",
-     "kind": "dialogue",
-     "start": 80.806,
-     "end": 93.452,
-     "image": "images/ch15_1.webp"
+     "start": 95.649,
+     "end": 113.046,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "那黑騎士呢？他是你們的什麼人？",
      "emotion": "不打斷地聽",
-     "kind": "dialogue",
-     "start": 93.882,
-     "end": 97.546,
-     "image": "images/ch15_1.webp"
+     "start": 113.386,
+     "end": 117.514,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "他是拯救我們的人，給了我們容身之處和活下去的意義，是我們唯一可以依靠的救贖者。",
      "emotion": "近乎虔誠",
-     "kind": "dialogue",
-     "start": 97.976,
-     "end": 107.464,
-     "image": "images/ch15_1.webp"
+     "start": 117.854,
+     "end": 129.822,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "所以你們把全部信賴和愛都獻給他？",
      "emotion": "輕聲確認",
-     "kind": "dialogue",
-     "start": 107.894,
-     "end": 112.23,
-     "image": "images/ch15_1.webp"
+     "start": 130.162,
+     "end": 134.727,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "對，一分都不許別人分走。就像我對Papa一樣。",
      "emotion": "握緊她的手",
-     "kind": "dialogue",
-     "start": 112.66,
-     "end": 119.982,
-     "image": "images/ch15_1.webp"
+     "start": 135.067,
+     "end": 144.966,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德的手覆上訓練員手背、衣袖輕響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 120.242,
-     "end": 124.012,
-     "image": "images/ch15_1.webp"
+     "start": 145.166,
+     "end": 149.146,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "後來呢？你為什麼會一個人來到這裡找他？",
      "emotion": "小心追問",
-     "kind": "dialogue",
-     "start": 124.352,
-     "end": 129.042,
-     "image": "images/ch15_1.webp"
+     "start": 149.286,
+     "end": 153.521,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "原來的世界出了問題。傳說黑騎士消失了，失去了氣息，再也沒有回孤兒院。",
      "emotion": "眼神黯淡",
-     "kind": "dialogue",
-     "start": 129.472,
-     "end": 145.577,
-     "image": "images/ch15_1.webp"
+     "start": 153.861,
+     "end": 169.509,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "我找了他很久很久……幸好，我找到了Papa。你才是真正的救贖。",
      "emotion": "藍眼睛重新亮起",
-     "kind": "dialogue",
-     "start": 145.847,
-     "end": 155.996,
-     "image": "images/ch15_1.webp"
+     "start": 169.849,
+     "end": 185.699,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "忘記過去的神與精靈、消失的黑騎士……我其實完全聽不懂，也分不清那是傳說還是真實。她把我放上了救贖者的神壇，那位置不容分享。",
      "emotion": "愈發沉重",
-     "kind": "inner",
-     "start": 156.426,
-     "end": 174.566,
-     "image": "images/ch15_1.webp"
+     "start": 186.139,
+     "end": 202.701,
+     "image": "images/ch15_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "嗯，我聽懂了。來，靠著我歇一會。",
      "emotion": "裝作聽懂、點頭",
-     "kind": "dialogue",
-     "start": 175.086,
-     "end": 179.038,
-     "image": "images/ch15_1.webp"
+     "start": 203.131,
+     "end": 208.262,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德靠上訓練員肩膀、銀髮滑過衣料的輕響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 179.298,
-     "end": 182.988,
-     "image": "images/ch15_1.webp"
+     "start": 208.462,
+     "end": 212.382,
+     "image": "images/ch15_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "Papa你看，蝴蝶停在我指尖了……噓，別嚇走它。",
      "emotion": "屏住呼吸、歡喜小聲",
-     "kind": "dialogue",
-     "start": 183.868,
-     "end": 196.46,
-     "image": "images/ch15_1.webp"
+     "start": 212.522,
+     "end": 227.775,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "真漂亮。它也喜歡你呢。",
      "emotion": "笑著誇她",
-     "kind": "dialogue",
-     "start": 196.89,
-     "end": 200.148,
-     "image": "images/ch15_1.webp"
+     "start": 228.155,
+     "end": 232.208,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "因為Papa在身邊呀。只要你在，我什麼都不怕。",
      "emotion": "幸福依賴",
-     "kind": "dialogue",
-     "start": 200.578,
-     "end": 207.688,
-     "image": "images/ch15_1.webp"
+     "start": 232.548,
+     "end": 241.796,
+     "image": "images/ch15_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "旁白",
      "zh": "蝴蝶停在貞德指尖，草原一片寧靜；可訓練員心裡清楚，這份愛不會因溫柔而鬆動。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 208.118,
-     "end": 219.687,
-     "image": "images/ch15_1.webp"
+     "start": 242.271,
+     "end": 256.753,
+     "image": "images/ch15_1.webp",
+     "kind": "narration"
     }
    ]
   },
@@ -3976,7 +3976,7 @@
    "id": 16,
    "title": "婚紗與第一個孤兒",
    "audio": "audio/ch16.mp3",
-   "duration": 250.38,
+   "duration": 292.111,
    "images": [
     "images/ch16_1.webp"
    ],
@@ -3985,256 +3985,256 @@
      "speaker": "旁白",
      "zh": "訓練員在新居陪了整整一星期，第七天傍晚，她站在客廳裡，盤算著回學園的藉口。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 0.45,
-     "end": 11.7,
-     "image": "images/ch16_1.webp"
+     "start": 0.275,
+     "end": 13.935,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
     },
     {
      "speaker": "SE",
      "zh": "客廳時鐘滴答、訓練員不安踱步的腳步聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 11.96,
-     "end": 15.47,
-     "image": "images/ch16_1.webp"
+     "start": 14.285,
+     "end": 17.793,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "陪她布置房子、看蝴蝶、吃她做的飯，表面平靜……可學園不能永遠放著，我必須回去。一句話說錯，她若暴走，該怎麼開口？",
      "emotion": "斟酌措辭、發愁",
-     "kind": "inner",
-     "start": 15.81,
-     "end": 32.914,
-     "image": "images/ch16_1.webp"
+     "start": 17.993,
+     "end": 32.949,
+     "image": "images/ch16_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "SE",
      "zh": "樓梯上雪白婚紗裙擺拖地、輕盈下樓的腳步聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 33.174,
-     "end": 37.444,
-     "image": "images/ch16_1.webp"
+     "start": 33.239,
+     "end": 37.694,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "訓練員，我準備好了。",
      "emotion": "又甜又鄭重",
-     "kind": "dialogue",
-     "start": 37.784,
-     "end": 42.714,
-     "image": "images/ch16_1.webp"
+     "start": 37.834,
+     "end": 44.938,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德？你這身婚紗是……",
      "emotion": "僵在原地、愣住",
-     "kind": "dialogue",
-     "start": 43.144,
-     "end": 45.806,
-     "image": "images/ch16_1.webp"
+     "start": 45.278,
+     "end": 48.009,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "現在，我可以做你的新娘了。你說過，在這個世界，親密的愛不能是父女關係，那我就做你的妻子。",
      "emotion": "捧著水藍花束、認真",
-     "kind": "dialogue",
-     "start": 46.426,
-     "end": 61.958,
-     "image": "images/ch16_1.webp"
+     "start": 48.389,
+     "end": 70.032,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "從今以後我叫你訓練員，不叫Papa了。只要訓練員喜歡，我什麼都可以獻給你。",
      "emotion": "甜美而堅定",
-     "kind": "dialogue",
-     "start": 62.768,
-     "end": 74.503,
-     "image": "images/ch16_1.webp"
+     "start": 70.372,
+     "end": 85.742,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員・心聲",
      "zh": "不能拒絕。她魔力一旦失控，這個世界都可能被大幅摧毀，那面旗、那片怒海般的水光，我親眼見過……我只能先點頭。",
      "emotion": "心裡發抖",
-     "kind": "inner",
-     "start": 74.933,
-     "end": 91.355,
-     "image": "images/ch16_1.webp"
+     "start": 86.142,
+     "end": 99.584,
+     "image": "images/ch16_1.webp",
+     "kind": "inner"
     },
     {
      "speaker": "訓練員",
      "zh": "好……好啊，貞德。你今天真美。",
      "emotion": "擠出笑容",
-     "kind": "dialogue",
-     "start": 91.875,
-     "end": 96.606,
-     "image": "images/ch16_1.webp"
+     "start": 100.014,
+     "end": 105.017,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "真的嗎？那我們現在就結婚，就在我們的家裡！",
      "emotion": "歡喜得眼淚直掉",
-     "kind": "dialogue",
-     "start": 97.036,
-     "end": 105.007,
-     "image": "images/ch16_1.webp"
+     "start": 105.432,
+     "end": 114.527,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "魔力泡泡一串串冒出、輕輕碰撞的叮鈴聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 105.267,
-     "end": 108.967,
-     "image": "images/ch16_1.webp"
+     "start": 114.802,
+     "end": 118.717,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "你看，每個泡泡裡都是我們相擁、貼臉、牽手的樣子。這就是永恆的證明！",
      "emotion": "興奮揮動魔力",
-     "kind": "dialogue",
-     "start": 109.847,
-     "end": 120.099,
-     "image": "images/ch16_1.webp"
+     "start": 118.857,
+     "end": 137.107,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "沒有賓客、沒有證婚人，就我們兩個……也好。",
      "emotion": "硬著頭皮應和",
-     "kind": "dialogue",
-     "start": 120.499,
-     "end": 126.318,
-     "image": "images/ch16_1.webp"
+     "start": 137.447,
+     "end": 142.471,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "訓練員，我發誓永遠只愛你一個人。你也只愛我，好不好？",
      "emotion": "交換誓言、哽咽幸福",
-     "kind": "dialogue",
-     "start": 126.748,
-     "end": 138.922,
-     "image": "images/ch16_1.webp"
+     "start": 142.886,
+     "end": 156.506,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "好，我答應你。從今天起，你就是我的妻子了。",
      "emotion": "強作鎮定",
-     "kind": "dialogue",
-     "start": 139.352,
-     "end": 144.542,
-     "image": "images/ch16_1.webp"
+     "start": 156.971,
+     "end": 162.326,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "合照泡泡漂浮填滿客廳、偶爾輕輕破裂的啵啵聲",
      "emotion": "音效",
-     "kind": "se",
-     "start": 144.802,
-     "end": 148.832,
-     "image": "images/ch16_1.webp"
+     "start": 162.526,
+     "end": 166.701,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "貞德，婚後我必須離開一陣子，回學園處理事情。",
      "emotion": "斟酌著開口",
-     "kind": "dialogue",
-     "start": 149.172,
-     "end": 156.961,
-     "image": "images/ch16_1.webp"
+     "start": 166.841,
+     "end": 174.809,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "好呀。以前黑騎士也是這樣的。反正你要常常跟我聯絡，偶爾回來找我。",
      "emotion": "一口答應、毫無芥蒂",
-     "kind": "dialogue",
-     "start": 157.391,
-     "end": 167.59,
-     "image": "images/ch16_1.webp"
+     "start": 175.149,
+     "end": 190.466,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "不然，我就自己去找訓練員哦。",
      "emotion": "笑得天真",
-     "kind": "dialogue",
-     "start": 167.86,
-     "end": 173.483,
-     "image": "images/ch16_1.webp"
+     "start": 190.806,
+     "end": 198.54,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員倒抽一口氣、椅腳在地板上輕響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 173.743,
-     "end": 176.933,
-     "image": "images/ch16_1.webp"
+     "start": 198.74,
+     "end": 202.135,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "訓練員",
      "zh": "不用不用，我一定經常回來、保持聯絡，絕不讓你等太久。",
      "emotion": "背脊發涼、急忙握住她的手",
-     "kind": "dialogue",
-     "start": 177.273,
-     "end": 182.836,
-     "image": "images/ch16_1.webp"
+     "start": 202.275,
+     "end": 209.827,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "貞德",
      "zh": "說好了哦。訓練員要是騙我，我可是會去找你的。",
      "emotion": "滿意撒嬌",
-     "kind": "dialogue",
-     "start": 183.266,
-     "end": 192.228,
-     "image": "images/ch16_1.webp"
+     "start": 210.167,
+     "end": 222.252,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "貞德撲進懷裡、婚紗紗料沙沙作響",
      "emotion": "音效",
-     "kind": "se",
-     "start": 192.488,
-     "end": 196.198,
-     "image": "images/ch16_1.webp"
+     "start": 222.452,
+     "end": 226.287,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "貞德",
      "zh": "訓練員，離開之前……要不要先做一次，婚後想做的事？",
      "emotion": "紅著臉、耳語般輕聲",
-     "kind": "dialogue",
-     "start": 197.078,
-     "end": 207.437,
-     "image": "images/ch16_1.webp"
+     "start": 226.427,
+     "end": 238.694,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "訓練員",
      "zh": "時、時間來不及了！下次回來再說，好不好？我先走了！",
      "emotion": "心跳如鼓、慌忙移開目光",
-     "kind": "dialogue",
-     "start": 207.867,
-     "end": 212.907,
-     "image": "images/ch16_1.webp"
+     "start": 239.074,
+     "end": 246.455,
+     "image": "images/ch16_1.webp",
+     "kind": "dialogue"
     },
     {
      "speaker": "SE",
      "zh": "訓練員匆匆出門、門扉合上、腳步聲漸漸遠去",
      "emotion": "音效",
-     "kind": "se",
-     "start": 213.167,
-     "end": 217.207,
-     "image": "images/ch16_1.webp"
+     "start": 246.655,
+     "end": 250.85,
+     "image": "images/ch16_1.webp",
+     "kind": "se"
     },
     {
      "speaker": "旁白",
      "zh": "窗裡泡泡仍在閃爍，貞德穿著婚紗揮手，執念絲毫未改，婚禮並未讓她痊癒。隔離將繼續，訓練員必須定期秘密回訪，絕不能讓她主動找上門；若日後再有同類來到，或許真需要一座豪華宅邸般的孤兒院集中安置他們——而貞德，將會是第一個孤兒。",
      "emotion": "平靜敘述",
-     "kind": "narration",
-     "start": 217.547,
-     "end": 249.586,
-     "image": "images/ch16_1.webp"
+     "start": 251.125,
+     "end": 291.729,
+     "image": "images/ch16_1.webp",
+     "kind": "narration"
     }
    ]
   }
  ],
- "total_duration": 3310.779
+ "total_duration": 3703.342
 }
