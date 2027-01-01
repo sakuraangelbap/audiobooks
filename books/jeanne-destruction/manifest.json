@@ -576,7 +576,7 @@
      "emotion": "動作",
      "start": 123.833,
      "end": 127.333,
-     "image": "images/ch02_1.webp",
+     "image": "images/ch02_2.webp",
      "kind": "se"
     },
     {
@@ -585,7 +585,7 @@
      "emotion": "驚訝",
      "start": 127.483,
      "end": 130.737,
-     "image": "images/ch02_1.webp",
+     "image": "images/ch02_2.webp",
      "kind": "dialogue"
     },
     {
@@ -3685,7 +3685,7 @@
      "emotion": "路人經過・前景腳步由遠至近",
      "start": 482.835,
      "end": 487.835,
-     "image": "images/ch08_1.webp",
+     "image": "images/ch08_2.webp",
      "kind": "se"
     },
     {
@@ -3694,7 +3694,7 @@
      "emotion": "記憶訓練員對路人稱學生・否認妻子身分",
      "start": 488.01,
      "end": 496.815,
-     "image": "images/ch08_1.webp",
+     "image": "images/ch08_2.webp",
      "kind": "dialogue"
     },
     {
@@ -3703,7 +3703,7 @@
      "emotion": "笑著向路人圓場・學生稱呼都接受",
      "start": 497.215,
      "end": 528.895,
-     "image": "images/ch08_1.webp",
+     "image": "images/ch08_2.webp",
      "kind": "dialogue"
     },
     {
@@ -3712,7 +3712,7 @@
      "emotion": "記憶訓練員迴避推責・冷淡",
      "start": 529.295,
      "end": 539.815,
-     "image": "images/ch08_1.webp",
+     "image": "images/ch08_2.webp",
      "kind": "dialogue"
     },
     {
@@ -3721,7 +3721,7 @@
      "emotion": "笑著幫訓練員找藉口・解釋麻煩係自己不要",
      "start": 540.14,
      "end": 565.015,
-     "image": "images/ch08_1.webp",
+     "image": "images/ch08_2.webp",
      "kind": "dialogue"
     },
     {
@@ -3730,7 +3730,7 @@
      "emotion": "笑著跟緊・不牽手都得",
      "start": 565.415,
      "end": 591.58,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3739,7 +3739,7 @@
      "emotion": "笑著找藉口・婚前婚後痛感靠停頓",
      "start": 591.98,
      "end": 621.21,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3748,7 +3748,7 @@
      "emotion": "怪自己數據同提咖啡・強迫溫柔",
      "start": 621.735,
      "end": 646.812,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3757,7 +3757,7 @@
      "emotion": "記憶訓練員斬斷請求・禮物被拒",
      "start": 647.657,
      "end": 657.522,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3766,7 +3766,7 @@
      "emotion": "禮物未送・笑著話改天睇都一樣",
      "start": 657.922,
      "end": 682.925,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3775,7 +3775,7 @@
      "emotion": "抱緊禮物・前景絲帶背景腳步",
      "start": 683.15,
      "end": 687.15,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "se"
     },
     {
@@ -3784,7 +3784,7 @@
      "emotion": "訓練員先行離開・前景腳步遠去",
      "start": 687.15,
      "end": 692.15,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "se"
     },
     {
@@ -3793,7 +3793,7 @@
      "emotion": "旁白・鏡前承接，背影不回頭",
      "start": 692.375,
      "end": 710.205,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "narration"
     },
     {
@@ -3802,7 +3802,7 @@
      "emotion": "鏡前停步・前景玻璃背景咖啡店門鈴",
      "start": 710.505,
      "end": 714.505,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "se"
     },
     {
@@ -3811,7 +3811,7 @@
      "emotion": "鏡前強迫笑容・學生樣都接受",
      "start": 714.68,
      "end": 740.728,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3820,7 +3820,7 @@
      "emotion": "鏡前整理狼狽・笑著跟上",
      "start": 741.128,
      "end": 765.171,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3829,7 +3829,7 @@
      "emotion": "對背影笑著話跟得上・痛感靠停頓",
      "start": 765.571,
      "end": 790.321,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3838,7 +3838,7 @@
      "emotion": "記憶退場・前景泡泡裂聲",
      "start": 790.761,
      "end": 795.761,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "se"
     },
     {
@@ -3847,7 +3847,7 @@
      "emotion": "旁白・記憶外承接，笑容未卸",
      "start": 795.986,
      "end": 816.536,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "narration"
     },
     {
@@ -3856,7 +3856,7 @@
      "emotion": "記憶外坦白真相・不洗白，逃避",
      "start": 817.011,
      "end": 830.44,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3865,7 +3865,7 @@
      "emotion": "記憶外克制找藉口・學生稱呼留傷痕",
      "start": 830.94,
      "end": 865.415,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3874,7 +3874,7 @@
      "emotion": "旁白・記憶外房間，禮物盒仍在",
      "start": 865.865,
      "end": 878.703,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "narration"
     },
     {
@@ -3883,7 +3883,7 @@
      "emotion": "記憶外承認推責與學生稱呼",
      "start": 879.178,
      "end": 892.031,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3892,7 +3892,7 @@
      "emotion": "克制找藉口・髮夾未送留傷痕",
      "start": 892.531,
      "end": 921.996,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3901,7 +3901,7 @@
      "emotion": "記憶外承認咖啡店推責",
      "start": 922.396,
      "end": 933.564,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3910,7 +3910,7 @@
      "emotion": "記憶外承擔具體傷害",
      "start": 934.064,
      "end": 945.119,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3919,7 +3919,7 @@
      "emotion": "未完全原諒・克制留傷痕",
      "start": 945.619,
      "end": 971.109,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3928,7 +3928,7 @@
      "emotion": "克制要求・叫名不要叫學生",
      "start": 971.509,
      "end": 997.624,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3937,7 +3937,7 @@
      "emotion": "記憶外不求原諒・歸責自己",
      "start": 998.114,
      "end": 1007.534,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3946,7 +3946,7 @@
      "emotion": "章末克制・不當學生就好",
      "start": 1008.034,
      "end": 1032.258,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3955,7 +3955,7 @@
      "emotion": "記憶外總結承擔・不洗白",
      "start": 1032.658,
      "end": 1043.634,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     },
     {
@@ -3964,7 +3964,7 @@
      "emotion": "禮物保留・克制未完全原諒",
      "start": 1044.134,
      "end": 1068.977,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_1.webp",
      "kind": "dialogue"
     }
    ]
@@ -4255,7 +4255,7 @@
      "emotion": "環境・分層（環境・レイヤー）",
      "start": 460.826,
      "end": 465.826,
-     "image": "images/ch09_1.webp",
+     "image": "images/ch09_2.webp",
      "kind": "se"
     },
     {
@@ -4264,7 +4264,7 @@
      "emotion": "旁白・沉重（ナレーション・重い）",
      "start": 466.051,
      "end": 483.106,
-     "image": "images/ch09_1.webp",
+     "image": "images/ch09_2.webp",
      "kind": "narration"
     },
     {
@@ -4273,7 +4273,7 @@
      "emotion": "練習・執念（練習・執念）",
      "start": 483.706,
      "end": 504.495,
-     "image": "images/ch09_1.webp",
+     "image": "images/ch09_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4282,7 +4282,7 @@
      "emotion": "主動・靠近（積極的・近づく）",
      "start": 504.895,
      "end": 526.431,
-     "image": "images/ch09_1.webp",
+     "image": "images/ch09_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4291,7 +4291,7 @@
      "emotion": "疲倦・敷衍（疲れ・適当）",
      "start": 526.831,
      "end": 535.402,
-     "image": "images/ch09_1.webp",
+     "image": "images/ch09_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4798,7 +4798,7 @@
      "emotion": "環境・分層（環境・レイヤー）",
      "start": 416.997,
      "end": 421.997,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "se"
     },
     {
@@ -4807,7 +4807,7 @@
      "emotion": "旁白・沉重（ナレーション・重い）",
      "start": 422.222,
      "end": 440.207,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "narration"
     },
     {
@@ -4816,7 +4816,7 @@
      "emotion": "提議・期待（提案・期待）",
      "start": 440.807,
      "end": 459.079,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4825,7 +4825,7 @@
      "emotion": "命令・冷淡（命令・冷たい）",
      "start": 459.479,
      "end": 470.974,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4834,7 +4834,7 @@
      "emotion": "錯愕・請求（驚き・お願い）",
      "start": 471.299,
      "end": 493.704,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4843,7 +4843,7 @@
      "emotion": "委屈・請求（悔しさ・お願い）",
      "start": 494.104,
      "end": 515.959,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4852,7 +4852,7 @@
      "emotion": "緊張・道歉（緊張・謝る）",
      "start": 516.634,
      "end": 546.719,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -4861,7 +4861,7 @@
      "emotion": "強烈怪罪（強く責める）",
      "start": 547.334,
      "end": 555.35,
-     "image": "images/ch10_1.webp",
+     "image": "images/ch10_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5134,7 +5134,7 @@
      "emotion": "定格・審判（静止・審判）",
      "start": 0.0,
      "end": 4.0,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "se"
     },
     {
@@ -5143,7 +5143,7 @@
      "emotion": "揭示・表裡（開示・表裏）",
      "start": 4.3,
      "end": 20.669,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "narration"
     },
     {
@@ -5152,7 +5152,7 @@
      "emotion": "沙啞・逼問（かすれ声・問い詰める）",
      "start": 21.219,
      "end": 36.224,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5161,7 +5161,7 @@
      "emotion": "自嘲・哭腔（自嘲・泣き声）",
      "start": 36.699,
      "end": 50.359,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5170,7 +5170,7 @@
      "emotion": "震驚・急切（衝撃・切迫）",
      "start": 50.734,
      "end": 57.059,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5224,7 +5224,7 @@
      "emotion": "日常・耗損（日常・消耗）",
      "start": 97.88,
      "end": 101.88,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "se"
     },
     {
@@ -5233,7 +5233,7 @@
      "emotion": "疲憊・自述（疲労・自述）",
      "start": 102.08,
      "end": 121.755,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5242,7 +5242,7 @@
      "emotion": "迷失・顫抖（喪失・震え）",
      "start": 122.23,
      "end": 131.775,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5251,7 +5251,7 @@
      "emotion": "內心・身份崩解（内心・自己崩壊）",
      "start": 132.25,
      "end": 141.915,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "inner"
     },
     {
@@ -5260,7 +5260,7 @@
      "emotion": "哽咽・堅定（嗚咽・決意）",
      "start": 142.365,
      "end": 149.938,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5269,7 +5269,7 @@
      "emotion": "表裡・撕扯（表裏・引き裂かれる）",
      "start": 150.288,
      "end": 153.288,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "se"
     },
     {
@@ -5278,7 +5278,7 @@
      "emotion": "疲憊至極（疲れ果てて）",
      "start": 153.488,
      "end": 174.238,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5287,7 +5287,7 @@
      "emotion": "崩潰・哭喊（崩壊・泣き叫ぶ）",
      "start": 174.638,
      "end": 190.838,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5296,7 +5296,7 @@
      "emotion": "心痛・安撫（胸痛・なだめる）",
      "start": 191.313,
      "end": 197.373,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5305,7 +5305,7 @@
      "emotion": "記憶・刺痛（記憶・痛み）",
      "start": 197.573,
      "end": 201.573,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "se"
     },
     {
@@ -5314,7 +5314,7 @@
      "emotion": "控訴・沙啞（訴え・かすれ声）",
      "start": 201.773,
      "end": 216.098,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
@@ -5323,7 +5323,7 @@
      "emotion": "絕望・控訴（絶望・訴え）",
      "start": 216.573,
      "end": 235.688,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_2.webp",
      "kind": "dialogue"
     },
     {
