@@ -3685,7 +3685,7 @@
      "emotion": "路人經過・前景腳步由遠至近",
      "start": 482.835,
      "end": 487.835,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_alley_fans.webp",
      "kind": "se"
     },
     {
@@ -3694,7 +3694,7 @@
      "emotion": "記憶訓練員對路人稱學生・否認妻子身分",
      "start": 488.01,
      "end": 496.815,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_alley_fans.webp",
      "kind": "dialogue"
     },
     {
@@ -3703,7 +3703,7 @@
      "emotion": "笑著向路人圓場・學生稱呼都接受",
      "start": 497.215,
      "end": 528.895,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_alley_fans.webp",
      "kind": "dialogue"
     },
     {
@@ -3712,7 +3712,7 @@
      "emotion": "記憶訓練員迴避推責・冷淡",
      "start": 529.295,
      "end": 539.815,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_alley_fans.webp",
      "kind": "dialogue"
     },
     {
@@ -3721,7 +3721,7 @@
      "emotion": "笑著幫訓練員找藉口・解釋麻煩係自己不要",
      "start": 540.14,
      "end": 565.015,
-     "image": "images/ch08_2.webp",
+     "image": "images/ch08_alley_fans.webp",
      "kind": "dialogue"
     },
     {
@@ -5179,7 +5179,7 @@
      "emotion": "回憶・錯位（回想・ずれ）",
      "start": 57.319,
      "end": 60.319,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_alley_fans_daily.webp",
      "kind": "se"
     },
     {
@@ -5188,7 +5188,7 @@
      "emotion": "轉場音效",
      "start": 60.319,
      "end": 63.319,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_alley_fans_daily.webp",
      "kind": "se"
     },
     {
@@ -5197,7 +5197,7 @@
      "emotion": "苦笑・質問（苦笑・問い）",
      "start": 63.444,
      "end": 76.565,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_alley_fans_daily.webp",
      "kind": "dialogue"
     },
     {
@@ -5206,7 +5206,7 @@
      "emotion": "羞愧・低聲（羞恥・小声）",
      "start": 76.99,
      "end": 84.225,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_alley_fans_daily.webp",
      "kind": "dialogue"
     },
     {
@@ -5215,7 +5215,7 @@
      "emotion": "平靜・絕望（静か・絶望）",
      "start": 84.685,
      "end": 97.53,
-     "image": "images/ch11_1.webp",
+     "image": "images/ch11_alley_fans_daily.webp",
      "kind": "dialogue"
     },
     {
